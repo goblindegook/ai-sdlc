@@ -6,16 +6,17 @@
       "looping",
       "measuring"
     ],
-    "summary": "Each agent change on top of earlier agent changes adds a little duplication and complexity. Better prompts set a better starting point but don't stop the slide; only refactoring and review do. Whether newer models maintain code better is disputed: one measure shows fast gains, another the same decay across model tiers. In a controlled hand-off, code written with AI assistants was no harder for the next developer to change, so the slide may come from volume and repeated agent edits rather than any single change. Features keep landing at a steady pace, but breakage of earlier work does not fall, and early breakage compounds.",
+    "summary": "Each agent change on top of earlier agent changes adds a little duplication and complexity. Better prompts set a better starting point but don't stop the slide; only refactoring and review do. Whether newer models maintain code better is disputed: one measure shows fast gains, another the same decay across model tiers. In a controlled hand-off, code written with AI assistants was no harder for the next developer to change, so the slide may come from volume and repeated agent edits rather than any single change. Features keep landing at a steady pace, but breakage of earlier work does not fall, and early breakage compounds. Across many companies' commits, duplicated blocks and swallowed errors rose and refactoring fell as AI use grew, but nobody has split this by who wrote the code.",
     "evidence": [
       "slopcodebench",
       "swe-ci",
       "borg-et-al-emse-2026",
       "deng-et-al-arxiv-2026",
-      "humanlayer-slopcodebench-update-2026"
+      "humanlayer-slopcodebench-update-2026",
+      "gitclear-maintainability-gap-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-26T12:20:00Z"
+    "updated": "2026-12-01T10:44:00Z"
   },
   {
     "id": "you-cant-tell-from-a-task-how-well-the-agent-will-do",
@@ -81,7 +82,7 @@
       "reviewing",
       "teamwork"
     ],
-    "summary": "PR volume has grown several times over while reviewer numbers haven't, so the extra review falls on the few people trusted to approve. Some teams move trust into tests and production checks and auto-merge part of their changes instead (one open-source maintainer says tests and scanners sort the pull requests); whether that holds up isn't known yet.",
+    "summary": "PR volume has grown several times over while reviewer numbers haven't, so the extra review falls on the few people trusted to approve. Some teams move trust into tests and production checks and auto-merge part of their changes instead (one open-source maintainer says tests and scanners sort the pull requests); whether that holds up isn't known yet. Others go further and say no person should read agent code at all: one team checks agents against scenarios kept outside the repository, and one vendor argues for layered machine checks plus human-written acceptance criteria. Neither reports defects or incidents, and the vendor's own product still keeps a person approving the result.",
     "evidence": [
       "orosz-what-is-happening-with-code-reviews",
       "baltes-et-al",
@@ -89,10 +90,12 @@
       "honeycomb-2",
       "stenberg-end-of-the-curl-bug-bounty-2026",
       "no-ai-slop-manifesto-2026",
-      "swyx-ai-engineer-code-summit-2025"
+      "swyx-ai-engineer-code-summit-2025",
+      "willison-strongdm-software-factory-2026",
+      "jain-how-to-kill-the-code-review-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-25T23:12:00Z"
+    "updated": "2026-12-01T10:44:00Z"
   },
   {
     "id": "people-follow-ai-advice-they-know-is-wrong",
@@ -278,10 +281,11 @@
     "evidence": [
       "dora-2025",
       "faros-22k-devs",
-      "bache-it-doesnt-help-to-push-ai-into-a-crappy-process"
+      "bache-it-doesnt-help-to-push-ai-into-a-crappy-process",
+      "faros-ai-productivity-paradox-2025"
     ],
     "added": "2026-11-04T15:59:57Z",
-    "updated": "2026-11-04T15:43:00Z"
+    "updated": "2026-12-01T10:44:00Z"
   },
   {
     "id": "nobody-knows-how-much-to-specify-up-front",

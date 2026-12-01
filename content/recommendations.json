@@ -1548,10 +1548,12 @@
     ],
     "evidence": [
       "humanlayer-software-factory-write-up",
-      "orosz-what-is-happening-with-code-reviews"
+      "orosz-what-is-happening-with-code-reviews",
+      "jain-how-to-kill-the-code-review-2026",
+      "aviator-verify-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-03T17:17:00Z"
+    "updated": "2026-12-01T10:44:00Z"
   },
   {
     "id": "run-two-ai-reviewers-in-parallel",
@@ -1609,10 +1611,11 @@
     ],
     "evidence": [
       "evil-martians-ten-anti-ai-slop-moves",
-      "osmani-claude-code-verification-2026"
+      "osmani-claude-code-verification-2026",
+      "gitclear-maintainability-gap-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-19T11:44:00Z"
+    "updated": "2026-12-01T10:44:00Z"
   },
   {
     "id": "write-a-review-policy",
@@ -2242,10 +2245,11 @@
     "evidence": [
       "faros-22k-devs",
       "he-et-al-via-ehsani-et-al",
-      "baltes-et-al"
+      "baltes-et-al",
+      "faros-ai-productivity-paradox-2025"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-03T17:17:00Z"
+    "updated": "2026-12-01T10:44:00Z"
   },
   {
     "id": "red-team-our-agents-with-seeded-injections",
@@ -2825,10 +2829,11 @@
     "evidence": [
       "approved-scenarios-pattern",
       "vaccari-acceptance-tests-for-ai-assisted-development",
-      "farley-the-industry-is-catching-up"
+      "farley-the-industry-is-catching-up",
+      "willison-strongdm-software-factory-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-04T14:31:00Z"
+    "updated": "2026-12-01T10:44:00Z"
   },
   {
     "id": "add-fix-it-guidance-to-lint-messages",
@@ -4377,10 +4382,11 @@
       "Review comments per PR, self-reviewed vs not"
     ],
     "evidence": [
-      "baltes-et-al"
+      "baltes-et-al",
+      "faros-ai-productivity-paradox-2025"
     ],
     "added": "2026-11-12T16:38:50Z",
-    "updated": "2026-11-12T16:36:00Z"
+    "updated": "2026-12-01T10:44:00Z"
   },
   {
     "id": "check-agent-written-tests-against-the-real-system-first",
@@ -5059,5 +5065,46 @@
     ],
     "added": "2026-11-27T11:33:00Z",
     "updated": "2026-11-27T11:33:00Z"
+  },
+  {
+    "id": "track-duplication-and-consolidation-alongside-output",
+    "title": "Track duplication and consolidation alongside output",
+    "ring": "trial",
+    "topics": [
+      "measuring",
+      "delivery"
+    ],
+    "summary": "Next to output, chart how much new code duplicates existing code and how much of each change consolidates or revisits old code. Agents make adding code cheap and skip the tidying that keeps a codebase whole, so volume alone hides the slide.",
+    "signals": [
+      "Duplicated blocks of 5+ lines per 1,000 changed lines, by month",
+      "Share of changed lines that move or merge existing code",
+      "Changes touching code older than a year",
+      "New code calling existing functions vs adding its own"
+    ],
+    "evidence": [
+      "gitclear-maintainability-gap-2026"
+    ],
+    "added": "2026-12-01T10:44:00Z",
+    "updated": "2026-12-01T10:44:00Z"
+  },
+  {
+    "id": "treat-broad-catch-blocks-and-silent-fallbacks-as-review-smells",
+    "title": "Treat broad catch blocks and silent fallbacks as review smells",
+    "ring": "trial",
+    "topics": [
+      "reviewing",
+      "testing"
+    ],
+    "summary": "In agent PRs, ask of every new catch block, rescue or null-safe chain whether it handles a real, expected case or hides a failure. Swallowed errors make code look robust and are hard to remove later, especially when a test was written just to justify them.",
+    "signals": [
+      "New catch/rescue blocks per 1,000 changed lines, by month",
+      "Merged catch blocks that only log or do nothing",
+      "Tests whose only purpose is an error the code never meets"
+    ],
+    "evidence": [
+      "gitclear-maintainability-gap-2026"
+    ],
+    "added": "2026-12-01T10:44:00Z",
+    "updated": "2026-12-01T10:44:00Z"
   }
 ]

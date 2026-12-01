@@ -4717,5 +4717,81 @@
     ],
     "added": "2026-11-27T11:33:00Z",
     "updated": "2026-11-27T11:33:00Z"
+  },
+  {
+    "id": "gitclear-maintainability-gap-2026",
+    "title": "Harding (GitClear), The maintainability gap, 2026",
+    "url": "https://gitclear-public.s3.us-west-2.amazonaws.com/The_Maintainability_Gap_August_2026_GitClear_AI_Research.pdf",
+    "kind": "vendor",
+    "era": null,
+    "caveat": "vendor self-report; trends not split by who wrote the code",
+    "finding": "Across 623M changes from 2023 to mid-2026, duplicated blocks rose 81%, error-masking constructs 47% and within-commit copy/paste 41%, while moved (refactored) lines fell from 12.7% to 3.8% of changes and updates to year-old code fell 74%, as commits with measurable AI assistance rose from 0.5% to 24%.",
+    "topics": [
+      "measuring",
+      "reviewing",
+      "delivery"
+    ],
+    "added": "2026-12-01T10:44:00Z",
+    "updated": "2026-12-01T10:44:00Z"
+  },
+  {
+    "id": "faros-ai-productivity-paradox-2025",
+    "title": "Faros, AI productivity paradox, 2025",
+    "url": "https://www.faros.ai/blog/ai-software-engineering",
+    "kind": "vendor",
+    "era": "early-2025",
+    "caveat": "vendor correlation",
+    "finding": "Telemetry from over 10,000 developers in 1,255 teams: high-AI-adoption teams completed 21% more tasks and merged 98% more PRs, but review time rose 91%, PRs were 154% larger and bugs per developer rose 9%, with no company-level gain in throughput, DORA metrics or quality.",
+    "topics": [
+      "measuring",
+      "reviewing",
+      "delivery"
+    ],
+    "added": "2026-12-01T10:44:00Z",
+    "updated": "2026-12-01T10:44:00Z"
+  },
+  {
+    "id": "jain-how-to-kill-the-code-review-2026",
+    "title": "Jain (Aviator), How to kill the code review, 2026",
+    "url": "https://latent.space/p/reviews-dead/",
+    "kind": "essay",
+    "era": null,
+    "caveat": "author sells a review replacement",
+    "finding": "Argues human review of agent diffs can't keep up and should move to human review of specs and acceptance criteria plus layered machine checks; no measurement of any layer.",
+    "topics": [
+      "reviewing",
+      "specification"
+    ],
+    "added": "2026-12-01T10:44:00Z",
+    "updated": "2026-12-01T10:44:00Z"
+  },
+  {
+    "id": "aviator-verify-2026",
+    "title": "Aviator, Verify product page and acceptance-criteria guide",
+    "url": "https://verify.aviator.co/",
+    "kind": "vendor",
+    "era": null,
+    "finding": "Agents check each PR against human-written acceptance criteria and team invariants and a reviewer approves intent and evidence; the guide says vague, subjective or compound criteria can't be verified.",
+    "topics": [
+      "reviewing",
+      "specification"
+    ],
+    "added": "2026-12-01T10:44:00Z",
+    "updated": "2026-12-01T10:44:00Z"
+  },
+  {
+    "id": "willison-strongdm-software-factory-2026",
+    "title": "Willison, How StrongDM's AI team build serious software without even looking at the code, 2026",
+    "url": "https://simonwillison.net/2026/Feb/7/software-factory/",
+    "kind": "practitioner",
+    "era": null,
+    "caveat": "secondhand",
+    "finding": "A three-person team forbids humans from writing or reviewing code, checks agents against end-to-end scenarios kept outside the codebase as a holdout and scored as a satisfaction rate, and runs them against clones of third-party services; no defect or incident figures.",
+    "topics": [
+      "reviewing",
+      "testing"
+    ],
+    "added": "2026-12-01T10:44:00Z",
+    "updated": "2026-12-01T10:44:00Z"
   }
 ]
