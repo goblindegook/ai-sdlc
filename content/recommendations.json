@@ -934,7 +934,7 @@
     "topics": [
       "specification"
     ],
-    "summary": "Don't let the agent write its own context file. Generated files restate what the agent can already read, so they raise cost without making tasks succeed more often.",
+    "summary": "Don't let the agent write its own context file for a repository that already has documentation. Generated files restate what the agent can already read, so they raise cost without making tasks succeed more often; in a repository with little documentation they may help.",
     "signals": [
       "Context files committed by an agent without human edits",
       "Agent spend per task rising after a context file change",
@@ -944,7 +944,7 @@
       "gloaguen-et-al"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-03T17:17:00Z"
+    "updated": "2026-12-01T09:19:35Z"
   },
   {
     "id": "keep-context-lean",
@@ -3808,9 +3808,9 @@
     "topics": [
       "delivery"
     ],
-    "summary": "Don't expect agents to restructure code on their own. They rename and tidy but rarely change the structure, so a person has to choose the refactoring and let the agent carry it out.",
+    "summary": "Don't count on agents' own refactoring to improve your design. They refactor about as often at the design level as people do, but the code's design problems stay the same and the changes often ride along unannounced in other commits, so a person should choose what to restructure and check the result.",
     "signals": [
-      "Agent refactoring PRs that only rename or retype",
+      "Refactoring inside agent commits whose message doesn't mention it",
       "Largest files growing release after release",
       "Duplicate code rising in agent-heavy areas"
     ],
@@ -3820,7 +3820,7 @@
       "saba-et-al"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-03T17:17:00Z"
+    "updated": "2026-12-01T09:19:35Z"
   },
   {
     "id": "write-a-test-list-before-the-first-test",

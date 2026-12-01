@@ -133,7 +133,7 @@
     "url": "https://arxiv.org/abs/2405.15793",
     "kind": "benchmark",
     "era": "older",
-    "finding": "Failed runs cost twice as much as successful ones and more budget rarely rescued them, while collapsing old observations and adding a lint guardrail each lifted solve rate from 15% to 18% (GPT-4 Turbo).",
+    "finding": "Unresolved runs cost more and took more steps than resolved ones (mean $2.52 and 21 steps against a median $1.21 and 12, as printed), and the authors suspected more budget would not help much but did not test it; collapsing old observations and adding a lint guardrail each lifted solve rate from 15% to 18% in single ablation runs (GPT-4 Turbo), and after one failed edit 42.8% of runs never recovered.",
     "topics": [
       "looping",
       "specification",
@@ -141,7 +141,7 @@
       "security"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-04T17:05:00Z"
+    "updated": "2026-12-01T09:19:35Z"
   },
   {
     "id": "metr-research-update-2025-08",
@@ -216,14 +216,14 @@
     "kind": "benchmark",
     "era": null,
     "caveat": "preprint",
-    "finding": "The best result on 112 long tasks was 25.0% resolved (Opus 4.7 in Claude Code with an outer continuation loop, 17.0% without), regressions occurred in all four loop profiles, and the same model (gpt-5.4) scored from 18.75% in Codex down to 7.14% in mini-swe-agent, with the Ralph loop at 7.84% against 24.11% for dynamic workflows; Microsoft authors, tasks built with Claude Code.",
+    "finding": "The best result on 112 long tasks was 25.0% resolved (Opus 4.7 in Claude Code with an outer continuation loop, 17.0% without, single trials), the same model (gpt-5.4) scored from 18.75% in Codex down to 7.14% in mini-swe-agent, and resolved tasks came mostly from short course labs while pull-request sequences were almost never resolved; regressions occurred in all four loop profiles, whose rates (Ralph loop 7.84%, dynamic workflows 24.11%) come from different models and are not a controlled comparison; Microsoft authors, tasks built with Claude Code.",
     "topics": [
       "looping",
       "testing",
       "measuring"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-04T17:05:00Z"
+    "updated": "2026-12-01T09:19:35Z"
   },
   {
     "id": "swe-gym-icml-2025",
@@ -1000,14 +1000,14 @@
     "kind": "benchmark",
     "era": null,
     "caveat": "preprint",
-    "finding": "LLM-generated context files lowered success slightly and raised cost 20-23%, hand-written ones gave +2.4% over no file (p=0.21) with cost up to 19%, repo overviews did not help agents find files, and tools named in a context file were used 1.6 times per task against under 0.01 otherwise, with reasoning tokens up 10-22% (GPT-5.x and Sonnet 4.5).",
+    "finding": "LLM-generated context files lowered success slightly and raised cost 20-23%, hand-written ones gave +2.4% over no file (p=0.21) with cost up to 19%, repo overviews did not help agents find files, and tools named in a context file were used 1.6 times per task against under 0.01 otherwise, with reasoning tokens up 10-22% (GPT-5.x and Sonnet 4.5, one run per setting); with the repository's other documentation removed, generated files raised success by 2.7% and beat hand-written ones, so they mostly repeat documentation that already exists.",
     "topics": [
       "specification",
       "understanding",
       "delivery"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-04T17:05:00Z"
+    "updated": "2026-12-01T09:19:35Z"
   },
   {
     "id": "lulla-et-al-icse-workshop-2026",
@@ -2718,16 +2718,16 @@
   },
   {
     "id": "horikawa-et-al-preprint",
-    "title": "Horikawa et al., arXiv 2025",
+    "title": "Horikawa et al., TOSEM 2026",
     "url": "https://arxiv.org/pdf/2511.04824",
     "kind": "study",
     "era": null,
-    "finding": "Across 14,998 agentic commits (89.3% Codex-authored), low-level refactors were 35.8% vs a 24.4% human baseline and architectural refactors 43.0% vs 54.9%; design-smell counts showed no practically meaningful change (Cohen's d about -0.03).",
+    "finding": "Across 14,998 agentic commits (89.3% Codex-authored), agents refactored at about the same abstraction levels as people (high-level 52.4% vs 54.9%, low-level 27.6% vs 24.4%; the preprint had reported a stronger low-level skew), design-smell counts showed no practically meaningful change (rank-biserial r about -0.03), 36.6% of refactoring instances sat in commits that did not mention refactoring, and metric gains were measured on the refactored class only, not the whole project.",
     "topics": [
       "delivery"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-04T17:05:00Z"
+    "updated": "2026-12-01T09:19:35Z"
   },
   {
     "id": "saba-et-al",
@@ -4025,13 +4025,13 @@
     "kind": "study",
     "era": null,
     "caveat": "preprint; authors evaluate a layer over their employer's tool",
-    "finding": "With a supervision layer over Copilot CLI showing every agent's status, questions and conflicts, 16 developers finished more tickets (5.69 vs 4.19 of 6), ran more agents at peak (3.25 vs 2.31) and reported less tracking effort (2.75 vs 4.63 of 7); perceived control and trust did not change. The tool also isolated each agent's directory, which the baseline did not.",
+    "finding": "With a supervision layer over Copilot CLI showing every agent's status, questions and conflicts, 16 developers finished more tickets (5.69 vs 4.19 of 6), ran more agents at peak (3.25 vs 2.31) and reported less tracking effort (2.75 vs 4.63 of 7); perceived control and trust did not change. The tool also set up each agent's isolated directory and launch files automatically, where baseline participants had to create worktrees themselves.",
     "topics": [
       "teamwork",
       "looping"
     ],
     "added": "2026-11-19T11:47:25Z",
-    "updated": "2026-11-19T11:44:00Z"
+    "updated": "2026-12-01T09:19:35Z"
   },
   {
     "id": "chou-et-al-arxiv-2026",
