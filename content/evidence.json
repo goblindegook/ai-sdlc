@@ -4793,5 +4793,81 @@
     ],
     "added": "2026-12-01T10:44:00Z",
     "updated": "2026-12-01T10:44:00Z"
+  },
+  {
+    "id": "vella-the-middle-loop-2026",
+    "title": "Vella, The middle loop, 2026",
+    "url": "https://annievella.com/posts/the-middle-loop/",
+    "kind": "survey",
+    "era": null,
+    "caveat": "self-reported; paper under review",
+    "finding": "Two survey rounds six months apart, 95 matched engineers in 28 countries: perceived time fell on five of six tasks, writing code most (82% reported less) and design too, while the balance shifted toward verification (p = 0.006). 84% reported productivity gains while the share reporting a negative developer experience rose from 14% to 27%. Names the work of directing, evaluating and correcting agent output supervisory engineering work, done in a middle loop between the inner and outer loops.",
+    "topics": [
+      "teamwork",
+      "understanding"
+    ],
+    "added": "2026-12-02T09:41:00Z",
+    "updated": "2026-12-02T09:41:00Z"
+  },
+  {
+    "id": "thoughtworks-retreat-findings-2026",
+    "title": "Thoughtworks, The future of software engineering: retreat findings, 2026",
+    "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/report/tw_future%20_of_software_development_retreat_%20key_takeaways.pdf",
+    "kind": "practitioner",
+    "era": null,
+    "caveat": "unattributed workshop summary; consultancy",
+    "finding": "Unattributed consensus of senior practitioners: rigor moves into specifications, tests, constraints, risk tiering by blast radius and continuous comprehension; test-first is called the strongest way to steer agents; larger AI-generated batches are said to reverse the small-batch finding; an agent met a file-length limit by making lines longer; email access is enough for account takeover; output rises while developer experience falls, and some propose funding 'agent experience'; supervision skills rarely appear in career ladders. No data.",
+    "topics": [
+      "reviewing",
+      "testing",
+      "teamwork"
+    ],
+    "added": "2026-12-02T09:41:00Z",
+    "updated": "2026-12-02T09:41:00Z"
+  },
+  {
+    "id": "emrich-ade-agentic-coding-lab",
+    "title": "Emrich & Ade (codecentric), Agentic coding lab",
+    "url": "https://github.com/marcoemrich/agentic_coding_lab",
+    "kind": "benchmark",
+    "era": null,
+    "caveat": "authors test their own method",
+    "finding": "On new katas graded by hidden acceptance suites, prompts written as example maps raised correctness by 14 to 76 points over prose, with no effect on the weakest model. Plain inline test-first reached the correctness ceiling at a fifth to a thirtieth of the cost of the structured workflow, which roughly halved code complexity. An isolated refactoring subagent added code (+87% lines) and made results more consistent at about three times the price. Third-party test-first skills matched on correctness at a third of the cost.",
+    "topics": [
+      "testing",
+      "looping"
+    ],
+    "added": "2026-12-02T09:41:00Z",
+    "updated": "2026-12-02T09:41:00Z"
+  },
+  {
+    "id": "bache-exact-coding-2026",
+    "title": "Bache, How to use test-driven development with AI agents, 2026",
+    "url": "https://coding-is-like-cooking.info/2026/11/how-to-use-test-driven-development-with-ai-agents-without-lowering-code-quality/",
+    "kind": "practitioner",
+    "era": null,
+    "caveat": "interviewees sell the method",
+    "finding": "Describes a workflow of example mapping with people, then a test list built with the model, which checks it for missing cases, then red-green-refactor with the expected outcome predicted at each step. Reported to beat plain test-first on complexity and mutation score at 7 to 8 times the cost.",
+    "topics": [
+      "testing",
+      "specification"
+    ],
+    "added": "2026-12-02T09:41:00Z",
+    "updated": "2026-12-02T09:41:00Z"
+  },
+  {
+    "id": "bache-wynne-dark-factories-2026",
+    "title": "Bache, We tested fully automated AI development, 2026",
+    "url": "https://www.youtube.com/watch?v=V4i2FQRTZJU",
+    "kind": "practitioner",
+    "era": null,
+    "caveat": "both sell training",
+    "finding": "A practitioner trained in a no-review agent factory calls a fully unattended one a fantasy. He keeps a product backlog and a separate backlog for improving the factory, alternating between them; factory fixes dominate early commits, product work later ones. He pins behaviour in Gherkin and architecture in ADRs, reads every word of those, and reads code early on to judge the factory. No measurements.",
+    "topics": [
+      "looping",
+      "delivery"
+    ],
+    "added": "2026-12-02T09:41:00Z",
+    "updated": "2026-12-02T09:41:00Z"
   }
 ]

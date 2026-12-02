@@ -104,10 +104,11 @@
       "circleci-28-million-workflows",
       "faros-22k-devs",
       "robbes-et-al-tosem-2026",
-      "milanese-et-al-arxiv-2026"
+      "milanese-et-al-arxiv-2026",
+      "thoughtworks-retreat-findings-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-06T15:45:00Z"
+    "updated": "2026-12-02T09:41:00Z"
   },
   {
     "id": "sandbox-anything-unattended",
@@ -459,10 +460,11 @@
     ],
     "evidence": [
       "morris-humans-and-agents",
-      "laycock-thoughtworks-2026"
+      "laycock-thoughtworks-2026",
+      "bache-wynne-dark-factories-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-08T16:55:00Z"
+    "updated": "2026-12-02T09:41:00Z"
   },
   {
     "id": "try-a-local-mid-size-model-on-small-pre-planned-tasks",
@@ -1490,10 +1492,11 @@
       "orosz-what-is-happening-with-code-reviews",
       "anthropic-solving-code-review-at-anthropic",
       "uber-on-pragmatic-engineer",
-      "lesse-pragmatic-engineer-podcast-2026"
+      "lesse-pragmatic-engineer-podcast-2026",
+      "thoughtworks-retreat-findings-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-26T12:20:00Z"
+    "updated": "2026-12-02T09:41:00Z"
   },
   {
     "id": "add-an-intake-gate-to-the-agent-pr-template",
@@ -1550,10 +1553,11 @@
       "humanlayer-software-factory-write-up",
       "orosz-what-is-happening-with-code-reviews",
       "jain-how-to-kill-the-code-review-2026",
-      "aviator-verify-2026"
+      "aviator-verify-2026",
+      "thoughtworks-retreat-findings-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-12-01T10:44:00Z"
+    "updated": "2026-12-02T09:41:00Z"
   },
   {
     "id": "run-two-ai-reviewers-in-parallel",
@@ -1756,10 +1760,11 @@
       "pinecoder",
       "kunal-resisting-cognitive-surrender-2026",
       "no-ai-slop-manifesto-2026",
-      "lesse-pragmatic-engineer-podcast-2026"
+      "lesse-pragmatic-engineer-podcast-2026",
+      "thoughtworks-retreat-findings-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-25T23:12:00Z"
+    "updated": "2026-12-02T09:41:00Z"
   },
   {
     "id": "give-reviewers-time-and-authority-to-reject",
@@ -2006,10 +2011,11 @@
     "evidence": [
       "owasp-llm062025-excessive-agency",
       "cursor-telemetry-via-orosz",
-      "anthropic-ai-native-sdlc-playbook"
+      "anthropic-ai-native-sdlc-playbook",
+      "thoughtworks-retreat-findings-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-13T14:20:00Z"
+    "updated": "2026-12-02T09:41:00Z"
   },
   {
     "id": "deny-secrets-to-agents-and-force-the-sandbox",
@@ -2637,10 +2643,11 @@
       "boeckeler-tdd-in-the-agent-loop",
       "bdfinst-tdd-vs-non-tdd-report",
       "bache-the-last-year-changed-everything-about-tdd",
-      "boeckeler-tdd-comparisons-repository"
+      "boeckeler-tdd-comparisons-repository",
+      "emrich-ade-agentic-coding-lab"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-04T14:31:00Z"
+    "updated": "2026-12-02T09:41:00Z"
   },
   {
     "id": "give-the-agent-test-impact-context-not-a-tdd-procedure",
@@ -3106,10 +3113,11 @@
     ],
     "evidence": [
       "storey-cognitive-debt-revisited",
-      "augmented-coding-patterns-catalog"
+      "augmented-coding-patterns-catalog",
+      "bache-wynne-dark-factories-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-03T17:17:00Z"
+    "updated": "2026-12-02T09:41:00Z"
   },
   {
     "id": "compare-mobbing-with-an-agent-against-solo-work-plus-review",
@@ -3127,10 +3135,11 @@
     "evidence": [
       "goblindegook",
       "james",
-      "bache-agentic-ai-breaks-mob-programming"
+      "bache-agentic-ai-breaks-mob-programming",
+      "thoughtworks-retreat-findings-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-04T14:31:00Z"
+    "updated": "2026-12-02T09:41:00Z"
   },
   {
     "id": "pair-juniors-with-seniors-on-agent-assisted-work",
@@ -3505,10 +3514,11 @@
     ],
     "evidence": [
       "vaccari-acceptance-tests-for-ai-assisted-development",
-      "farley-the-industry-is-catching-up"
+      "farley-the-industry-is-catching-up",
+      "bache-wynne-dark-factories-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-04T14:31:00Z"
+    "updated": "2026-12-02T09:41:00Z"
   },
   {
     "id": "split-the-largest-files-with-human-chosen-refactorings",
@@ -3846,10 +3856,11 @@
       "boeckeler-tdd-comparisons-repository",
       "bache-it-doesnt-help-to-push-ai-into-a-crappy-process",
       "tufano-et-al-specops-2026",
-      "shi-kristensson-tochi-2026"
+      "shi-kristensson-tochi-2026",
+      "bache-exact-coding-2026"
     ],
     "added": "2026-11-04T14:38:26Z",
-    "updated": "2026-11-06T15:45:00Z"
+    "updated": "2026-12-02T09:41:00Z"
   },
   {
     "id": "write-prompts-silently-together-before-a-mob-sends-them",
@@ -5106,5 +5117,67 @@
     ],
     "added": "2026-12-01T10:44:00Z",
     "updated": "2026-12-01T10:44:00Z"
+  },
+  {
+    "id": "write-a-worked-example-for-each-open-question-in-the-spec",
+    "title": "Write a worked example for each open question in the spec",
+    "ring": "trial",
+    "topics": [
+      "specification",
+      "testing"
+    ],
+    "summary": "Before handing a task to an agent, answer each ambiguous rule with a concrete input and expected output. Agents get the behaviour right far more often when the open questions are answered as examples.",
+    "signals": [
+      "Review comments asking about cases the ticket left open",
+      "Agent PRs reworked because an edge case was read differently",
+      "First-push CI failures on tickets with and without examples"
+    ],
+    "evidence": [
+      "emrich-ade-agentic-coding-lab",
+      "bache-exact-coding-2026"
+    ],
+    "added": "2026-12-02T09:41:00Z",
+    "updated": "2026-12-02T09:41:00Z"
+  },
+  {
+    "id": "check-whether-a-separate-refactoring-agent-simplifies-code",
+    "title": "Check whether a separate refactoring agent simplifies code or just adds it",
+    "ring": "trial",
+    "topics": [
+      "testing",
+      "looping",
+      "measuring"
+    ],
+    "summary": "If you add an isolated refactoring step, compare code size, function length and cost with and without it. It can make results more consistent while adding code and costing several times more.",
+    "signals": [
+      "Lines added per change with and without the refactor step",
+      "Longest function per PR",
+      "Agent cost per merged change"
+    ],
+    "evidence": [
+      "emrich-ade-agentic-coding-lab"
+    ],
+    "added": "2026-12-02T09:41:00Z",
+    "updated": "2026-12-02T09:41:00Z"
+  },
+  {
+    "id": "keep-a-backlog-for-the-agent-setup-beside-the-product-backlog",
+    "title": "Keep a backlog for the agent setup beside the product backlog",
+    "ring": "trial",
+    "topics": [
+      "looping",
+      "delivery"
+    ],
+    "summary": "Log every recurring agent mistake as an item for fixing prompts, skills or checks, and alternate between shipping and working that list. The setup improves as tracked work, not as ad-hoc tweaks.",
+    "signals": [
+      "Commits that change prompts, skills or checks vs product commits, per week",
+      "Recurring agent mistakes with no setup item",
+      "Setup items open longer than a month"
+    ],
+    "evidence": [
+      "bache-wynne-dark-factories-2026"
+    ],
+    "added": "2026-12-02T09:41:00Z",
+    "updated": "2026-12-02T09:41:00Z"
   }
 ]

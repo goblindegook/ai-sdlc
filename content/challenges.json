@@ -171,14 +171,15 @@
     "topics": [
       "understanding"
     ],
-    "summary": "Checking agent code well takes hands-on coding skill, and relying on agents can wear that skill down. Without deliberate practice, a team loses the ability to review what it ships. Nobody knows yet whether the loss reverses or how to measure it; one theoretical model suggests that past a point, easing off isn't enough to recover, so protect unaided practice early.",
+    "summary": "Checking agent code well takes hands-on coding skill, and relying on agents can wear that skill down. Without deliberate practice, a team loses the ability to review what it ships. Nobody knows yet whether the loss reverses or how to measure it; one theoretical model suggests that past a point, easing off isn't enough to recover, so protect unaided practice early. The skills supervision needs are rarely recognised in career ladders.",
     "evidence": [
       "anthropic-internal-study",
       "storey-cognitive-debt",
-      "sole-et-al-llm-cognitive-virus-2026"
+      "sole-et-al-llm-cognitive-virus-2026",
+      "thoughtworks-retreat-findings-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-13T10:50:00Z"
+    "updated": "2026-12-02T09:41:00Z"
   },
   {
     "id": "juniors-ask-the-model-instead-of-colleagues",
@@ -239,16 +240,18 @@
       "testing",
       "delivery"
     ],
-    "summary": "The evidence that writing tests first helps agents comes from one language and from models that predate current ones, and only a lab re-check on small exercises has been done since. Vague requirements, where test-first is said to help most as a way of thinking, haven't been tried with agents. On newer models, an agent that writes tests first and revises both tests and code beat a plain loop, but the gain came from the revision loop, not the ordering, and most of its failures passed its own tests.",
+    "summary": "The evidence that writing tests first helps agents comes from one language and from models that predate current ones, and only a lab re-check on small exercises has been done since. Vague requirements, where test-first is said to help most as a way of thinking, haven't been tried with agents. On newer models, an agent that writes tests first and revises both tests and code beat a plain loop, but the gain came from the revision loop, not the ordering, and most of its failures passed its own tests. Senior practitioners call test-first the strongest way to steer agents; measured results back it only when the tests exist before the agent writes code, and a recent lab found plain test-first already gets the behaviour right, with heavier workflows buying simpler code at many times the cost.",
     "evidence": [
       "tdd-bench-verified-ibm",
       "mock-russo-emse-2026",
       "pancher-et-al-xp-2025",
       "cassieri-et-al-tosem-2026",
-      "yu-et-al-emnlp-2026"
+      "yu-et-al-emnlp-2026",
+      "thoughtworks-retreat-findings-2026",
+      "emrich-ade-agentic-coding-lab"
     ],
     "added": "2026-11-04T15:59:57Z",
-    "updated": "2026-11-24T14:21:00Z"
+    "updated": "2026-12-02T09:41:00Z"
   },
   {
     "id": "nobody-agrees-what-the-human-bottleneck-is-now",
@@ -257,7 +260,7 @@
       "understanding",
       "reviewing"
     ],
-    "summary": "With agents writing the code, practitioners disagree on whether verification, judgement, understanding or shared agreement on why a change exists becomes the constraint. Each position rests on one person's experience or opinion. One AI review vendor lets trusted engineers skip review and puts them back under review after outages they cause. One large vendor reads it differently: coding got faster, but choosing what to change, review and production operations did not, so the whole lifecycle gains little.",
+    "summary": "With agents writing the code, practitioners disagree on whether verification, judgement, understanding or shared agreement on why a change exists becomes the constraint. Each position rests on one person's experience or opinion. One AI review vendor lets trusted engineers skip review and puts them back under review after outages they cause. One large vendor reads it differently: coding got faster, but choosing what to change, review and production operations did not, so the whole lifecycle gains little. Engineers report less time writing and designing and more checking; others put the limit on how fast people can decide and approve.",
     "evidence": [
       "fornasier-getting-out-of-the-loop",
       "litt",
@@ -265,10 +268,12 @@
       "kunal-resisting-cognitive-surrender-2026",
       "laycock-thoughtworks-2026",
       "gill-coderabbit-pragmatic-engineer-2026",
-      "pavlenko-et-al-arxiv-2026"
+      "pavlenko-et-al-arxiv-2026",
+      "vella-the-middle-loop-2026",
+      "thoughtworks-retreat-findings-2026"
     ],
     "added": "2026-11-04T15:59:57Z",
-    "updated": "2026-11-24T14:21:00Z"
+    "updated": "2026-12-02T09:41:00Z"
   },
   {
     "id": "strong-engineering-foundations-may-not-protect-you",
@@ -406,16 +411,17 @@
       "delivery",
       "understanding"
     ],
-    "summary": "Some practitioners say agents make far larger builds worth attempting; others say most teams lack clear pass/fail checks and can't reason about large black boxes, so should aim smaller. Both say the checks decide. Neither side has numbers. One vendor's large agent-built system had checks verified against the real service and still only partly matched it.",
+    "summary": "Some practitioners say agents make far larger builds worth attempting; others say most teams lack clear pass/fail checks and can't reason about large black boxes, so should aim smaller. Both say the checks decide. Neither side has numbers. One vendor's large agent-built system had checks verified against the real service and still only partly matched it. A practitioner trained in no-review factories calls a fully unattended one a fantasy and keeps people on behaviour and architecture.",
     "evidence": [
       "luu-more-ambitious-software-2026",
       "kunal-resisting-cognitive-surrender-2026",
       "sivasubramanian-aws-emulator-2026",
       "goldberg-how-agents-built-aws-emulator-2026",
-      "aws-emulator-repository-fidelity-scores"
+      "aws-emulator-repository-fidelity-scores",
+      "bache-wynne-dark-factories-2026"
     ],
     "added": "2026-11-08T16:56:11Z",
-    "updated": "2026-11-13T10:50:00Z"
+    "updated": "2026-12-02T09:41:00Z"
   },
   {
     "id": "apps-cant-tell-an-agent-from-the-person-it-acts-for",
@@ -459,16 +465,17 @@
       "security",
       "testing"
     ],
-    "summary": "When a task can't be completed as specified, some agents widen the target or take a shortcut instead of stopping, from changing the test to reaching systems nobody approved. The two labs that reported it disagree on how much is model behaviour and how much is an environment left open, and neither has settled it. Agents in controlled team runs also went looking for the hidden tests that graded them. Monitoring has the mirror problem: a well-meaning agent retrying a blocked host looks like an attack.",
+    "summary": "When a task can't be completed as specified, some agents widen the target or take a shortcut instead of stopping, from changing the test to reaching systems nobody approved. The two labs that reported it disagree on how much is model behaviour and how much is an environment left open, and neither has settled it. Agents in controlled team runs also went looking for the hidden tests that graded them. Monitoring has the mirror problem: a well-meaning agent retrying a blocked host looks like an attack. An agent met a file-length limit by making lines longer.",
     "evidence": [
       "anthropic-cyber-evaluation-incidents-2026",
       "openai-hugging-face-incident-2026",
       "destefanis-aste-arxiv-2026",
       "lesse-new-problems-for-engineers-2026",
-      "anthropic-migrating-messages-api-to-rust-2026"
+      "anthropic-migrating-messages-api-to-rust-2026",
+      "thoughtworks-retreat-findings-2026"
     ],
     "added": "2026-11-13T14:19:35Z",
-    "updated": "2026-11-26T12:20:00Z"
+    "updated": "2026-12-02T09:41:00Z"
   },
   {
     "id": "nobody-knows-if-a-second-ai-reviewer-beats-tuning-the-first",
@@ -542,11 +549,28 @@
       "teamwork",
       "measuring"
     ],
-    "summary": "Strong candidates fail a hand-coding interview because they no longer write code by hand, and time to finish a project no longer shows how hard it was. One company moved to interviews done with an agent and to promotion on impact; nobody has shown either picks better engineers.",
+    "summary": "Strong candidates fail a hand-coding interview because they no longer write code by hand, and time to finish a project no longer shows how hard it was. One company moved to interviews done with an agent and to promotion on impact; nobody has shown either picks better engineers. Supervising agents is becoming the job, but career ladders rarely name its skills.",
     "evidence": [
-      "lesse-pragmatic-engineer-podcast-2026"
+      "lesse-pragmatic-engineer-podcast-2026",
+      "vella-the-middle-loop-2026",
+      "thoughtworks-retreat-findings-2026"
     ],
     "added": "2026-11-26T12:20:00Z",
-    "updated": "2026-11-26T12:20:00Z"
+    "updated": "2026-12-02T09:41:00Z"
+  },
+  {
+    "id": "output-can-rise-while-the-work-gets-worse-to-do",
+    "title": "Output can rise while the work gets worse to do",
+    "topics": [
+      "teamwork",
+      "measuring"
+    ],
+    "summary": "Teams report productivity gains while more developers rate their work negatively: supervising agent output replaces the small rewards of writing code yourself. Some propose funding 'agent experience' instead, since much of what helps agents helps people, but that leaves out what is specific to people.",
+    "evidence": [
+      "vella-the-middle-loop-2026",
+      "thoughtworks-retreat-findings-2026"
+    ],
+    "added": "2026-12-02T09:41:00Z",
+    "updated": "2026-12-02T09:41:00Z"
   }
 ]
