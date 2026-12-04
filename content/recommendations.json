@@ -127,10 +127,11 @@
       "ralph-playbook",
       "willison-the-lethal-trifecta",
       "anthropic-cyber-evaluation-incidents-2026",
-      "openai-hugging-face-incident-2026"
+      "openai-hugging-face-incident-2026",
+      "al-hasan-biswas-ase-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-13T14:19:00Z"
+    "updated": "2026-12-04T13:58:00Z"
   },
   {
     "id": "manage-cost-with-visibility-and-friction",
@@ -142,17 +143,19 @@
     "summary": "Make agent spend visible per team and per task, set sensible default effort levels, and nudge before large spends. Route simple tasks to cheaper models, but check that results hold up. The highest effort setting cost several times more without reliably passing more.",
     "signals": [
       "Agent spend per merged change, by team",
-      "Sessions over a spend threshold each week",
+      "Spend per session at the 50th and 99th percentile, by person and repo",
       "Accepted-change rate after routing tasks to cheaper models",
       "Spend per accepted change, by effort setting"
     ],
     "evidence": [
       "uber-efficient-software-factory",
       "databricks-managing-ai-coding-costs",
-      "humanlayer-slopcodebench-update-2026"
+      "humanlayer-slopcodebench-update-2026",
+      "patel-ramp-introducing-router-2026",
+      "sengottuvelu-patel-pragmatic-engineer-podcast-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-26T12:20:00Z"
+    "updated": "2026-12-04T13:58:00Z"
   },
   {
     "id": "set-review-cadence-by-certainty-and-blast-radius",
@@ -861,10 +864,11 @@
       "Tool choices that flip once agents are cross-scored"
     ],
     "evidence": [
-      "loopsbench"
+      "loopsbench",
+      "xu-et-al-roadmapbench-arxiv-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-03T17:17:00Z"
+    "updated": "2026-12-04T13:58:00Z"
   },
   {
     "id": "track-feature-cycle-time-by-pr-type",
@@ -1493,10 +1497,11 @@
       "anthropic-solving-code-review-at-anthropic",
       "uber-on-pragmatic-engineer",
       "lesse-pragmatic-engineer-podcast-2026",
-      "thoughtworks-retreat-findings-2026"
+      "thoughtworks-retreat-findings-2026",
+      "sengottuvelu-patel-pragmatic-engineer-podcast-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-12-02T09:41:00Z"
+    "updated": "2026-12-04T13:58:00Z"
   },
   {
     "id": "add-an-intake-gate-to-the-agent-pr-template",
@@ -1904,10 +1909,11 @@
       "role-confusion-icml-2026",
       "zhu-et-al-emnlp-2026",
       "owasp-ai-agent-security-cheat-sheet",
-      "owasp-llm-top-10-2026"
+      "owasp-llm-top-10-2026",
+      "al-hasan-biswas-ase-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-13T14:20:00Z"
+    "updated": "2026-12-04T13:58:00Z"
   },
   {
     "id": "remove-one-leg-of-the-lethal-trifecta",
@@ -2038,10 +2044,11 @@
       "owasp-llm072025-system-prompt-leakage",
       "apiiro-agents-leaking-secrets-2026",
       "lesse-secure-agents-2026",
-      "varda-pai-cloudflare-code-mode-2025"
+      "varda-pai-cloudflare-code-mode-2025",
+      "khan-kumar-arxiv-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-27T11:33:00Z"
+    "updated": "2026-12-04T13:58:00Z"
   },
   {
     "id": "allowlist-mcp-servers-and-enforce-access-at-the-tool-layer",
@@ -2897,10 +2904,11 @@
       "PRs merged on green without running the tests for the changed code"
     ],
     "evidence": [
-      "ellens-the-system-is-on-the-other-side"
+      "ellens-the-system-is-on-the-other-side",
+      "khan-kumar-arxiv-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-03T17:17:00Z"
+    "updated": "2026-12-04T13:58:00Z"
   },
   {
     "id": "have-a-second-model-in-a-fresh-context-write-tests",
@@ -3305,16 +3313,17 @@
     "topics": [
       "understanding"
     ],
-    "summary": "Give a read-only agent the exported deployments, alerts, flag changes and PRs for one past incident, and have owners check each timeline entry and flagged runbook gap. Use agents to gather evidence, not to fix production; the idea is untested.",
+    "summary": "Give a read-only agent the exported deployments, alerts, flag changes and PRs for one past incident, and have owners check each timeline entry and flagged runbook gap. Use agents to gather evidence, not to fix production. One company runs such an agent in live incidents; it proposes fixes as PRs but never merges them.",
     "signals": [
       "Timeline entries owners confirm as correct",
       "Runbook gaps found that the incident review missed"
     ],
     "evidence": [
-      "ellens-the-system-is-on-the-other-side"
+      "ellens-the-system-is-on-the-other-side",
+      "ramp-how-we-built-oca-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-03T17:17:00Z"
+    "updated": "2026-12-04T13:58:00Z"
   },
   {
     "id": "show-shared-memory-only-when-every-source-behind-it-is-reada",
@@ -3712,10 +3721,11 @@
     ],
     "evidence": [
       "swe-ci",
-      "slopcodebench"
+      "slopcodebench",
+      "openai-swe-bench-verified-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-03T17:17:00Z"
+    "updated": "2026-12-04T13:58:00Z"
   },
   {
     "id": "trusting-an-ai-grader-you-havent-checked",
@@ -5179,5 +5189,67 @@
     ],
     "added": "2026-12-02T09:41:00Z",
     "updated": "2026-12-02T09:41:00Z"
+  },
+  {
+    "id": "check-that-something-ran-after-the-agents-last-edit",
+    "title": "Check that something ran after the agent's last edit",
+    "ring": "trial",
+    "topics": [
+      "testing",
+      "looping"
+    ],
+    "summary": "Before you accept an agent's 'done', confirm it ran a check after its final edit. Agents often hand work back, or tick off a to-do, with nothing run since the last change, and their checks are mostly running the code rather than tests.",
+    "signals": [
+      "Agent sessions that end with no check after the last edit",
+      "To-dos marked done with no check between edit and completion",
+      "Share of agent checks that are tests"
+    ],
+    "evidence": [
+      "khan-kumar-arxiv-2026",
+      "al-hasan-biswas-ase-2026"
+    ],
+    "added": "2026-12-04T13:58:00Z",
+    "updated": "2026-12-04T13:58:00Z"
+  },
+  {
+    "id": "beat-a-single-call-baseline-before-adding-agents",
+    "title": "Beat a single-call baseline before adding agents",
+    "ring": "trial",
+    "topics": [
+      "looping",
+      "measuring"
+    ],
+    "summary": "Before you build a multi-agent workflow, measure one direct model call on the same task, and add agents only where they beat it on results per unit of cost. Keep the order of steps in code: letting a model pick the next agent cost far more for the same quality.",
+    "signals": [
+      "Agent workflows in production with no recorded single-call baseline",
+      "Tokens and run time per accepted result, by workflow"
+    ],
+    "evidence": [
+      "astekin-et-al-arxiv-2026",
+      "de-oliveira-et-al-emse-2026"
+    ],
+    "added": "2026-12-04T13:58:00Z",
+    "updated": "2026-12-04T13:58:00Z"
+  },
+  {
+    "id": "have-an-agent-exercise-each-pr-on-staging-and-show-what-it-did",
+    "title": "Have an agent exercise each PR on staging and show what it did",
+    "ring": "trial",
+    "topics": [
+      "reviewing",
+      "testing"
+    ],
+    "summary": "Have an agent click through each change on a staging copy, try to break it, and attach before-and-after screenshots or a recording; throw its tests away rather than adding them to the suite. Reviewers of PRs no person prompted get the context they lack, and the suite doesn't fill with tests that only pin today's behaviour.",
+    "signals": [
+      "Merged PRs with a recorded demo attached",
+      "Bugs the agent's run found before merge",
+      "Reverts of PRs with a demo vs without"
+    ],
+    "evidence": [
+      "orosz-inside-ramps-ai-transformation-2026",
+      "sengottuvelu-patel-pragmatic-engineer-podcast-2026"
+    ],
+    "added": "2026-12-04T13:58:00Z",
+    "updated": "2026-12-04T13:58:00Z"
   }
 ]

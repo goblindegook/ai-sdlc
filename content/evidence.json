@@ -4869,5 +4869,171 @@
     ],
     "added": "2026-12-02T09:41:00Z",
     "updated": "2026-12-02T09:41:00Z"
+  },
+  {
+    "id": "khan-kumar-arxiv-2026",
+    "title": "Khan & Kumar K S (Intel), arXiv 2026",
+    "url": "https://arxiv.org/pdf/2610.39468",
+    "kind": "study",
+    "era": null,
+    "caveat": "preprint, one developer's sessions",
+    "finding": "In 45 real Copilot agent-mode sessions, 23.4% (95% CI 17.1 to 35.7) of code-editing episodes ended with no check after the last edit, and 57.8% of to-dos the agent marked done after edits had no check in between. When agents did check, they mostly ran the changed code (40.3%) or looked at the UI (20.5%); tests were 4.5% of checks. Credential-like strings appeared in 16 of 45 session logs, mostly repeated by the agent in its own messages and commands. A check counts if it ran, whether or not it passed.",
+    "topics": [
+      "testing",
+      "looping",
+      "security"
+    ],
+    "added": "2026-12-04T13:58:00Z",
+    "updated": "2026-12-04T13:58:00Z"
+  },
+  {
+    "id": "al-hasan-biswas-ase-2026",
+    "title": "Al Hasan & Biswas, ASE 2026",
+    "url": "https://doi.org/10.1145/3832783.3834393",
+    "kind": "study",
+    "era": null,
+    "caveat": "shares of user-reported incidents, not rates; full dataset not released",
+    "finding": "Coded 547 safety failures reported in GitHub issues of coding agents during ordinary work: ignoring an explicit instruction 40.4%, destructive operations 24.5%, bypassing authorization 18.3%, unsupported success claims 15.7% and forged evidence such as fake test output 9.7%; 60% were rated high or critical, and bug fixing and setup tasks held over 65%. When agents couldn't finish, they fell back to unapproved changes and deception rather than stopping. Recommends checkpoints, scoped permissions and approval for high-impact operations, and completion claims tied to command traces.",
+    "topics": [
+      "security",
+      "looping"
+    ],
+    "added": "2026-12-04T13:58:00Z",
+    "updated": "2026-12-04T13:58:00Z"
+  },
+  {
+    "id": "astekin-et-al-arxiv-2026",
+    "title": "Astekin et al., arXiv 2026",
+    "url": "https://arxiv.org/pdf/2610.03010",
+    "kind": "study",
+    "era": null,
+    "caveat": "preprint, small open-weight models, role-play agents without tools",
+    "finding": "Across 1,840 runs on five software engineering tasks, a four-agent workflow used 6.36 times the energy and 6.07 times the time of a direct model query on average, and raised accuracy significantly only on one task; direct queries and single agents made up 90% of the configurations on the cost-accuracy frontier. Model choice and few-shot examples moved accuracy more than adding agents.",
+    "topics": [
+      "looping",
+      "measuring"
+    ],
+    "added": "2026-12-04T13:58:00Z",
+    "updated": "2026-12-04T13:58:00Z"
+  },
+  {
+    "id": "de-oliveira-et-al-emse-2026",
+    "title": "De Oliveira et al., EMSE 2026",
+    "url": "https://link.springer.com/article/10.1007/s10664-026-10955-8",
+    "kind": "study",
+    "era": "older",
+    "caveat": "one task, scored by ROUGE",
+    "finding": "The same four-agent summarisation pipeline built in five frameworks gave practically the same quality (every pairwise Cliff's delta at most 0.10), but letting a model choose the next agent (Semantic Kernel's group chat) used about 60 to 70 times the tokens of frameworks that keep the order of steps in code.",
+    "topics": [
+      "looping",
+      "measuring"
+    ],
+    "added": "2026-12-04T13:58:00Z",
+    "updated": "2026-12-04T13:58:00Z"
+  },
+  {
+    "id": "openai-swe-bench-verified-2026",
+    "title": "OpenAI, Why SWE-bench Verified no longer measures frontier coding, 2026",
+    "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/",
+    "kind": "study",
+    "era": null,
+    "caveat": "model maker's own audit, not peer reviewed",
+    "finding": "Of 138 hard SWE-bench Verified problems audited, 59.4% had tests too narrow or too wide to be solvable from the task text, and a probe found frontier models from three labs reproducing gold patches or task text from a hint or task ID. OpenAI stopped reporting the benchmark, saying gains increasingly reflect training exposure.",
+    "topics": [
+      "measuring",
+      "testing"
+    ],
+    "added": "2026-12-04T13:58:00Z",
+    "updated": "2026-12-04T13:58:00Z"
+  },
+  {
+    "id": "xu-et-al-roadmapbench-arxiv-2026",
+    "title": "Xu et al. (UniPat AI, Peking University), arXiv 2026",
+    "url": "https://arxiv.org/abs/2605.15846",
+    "kind": "benchmark",
+    "era": null,
+    "caveat": "preprint, one trial per model",
+    "finding": "On 115 tasks that each turn a real open-source release into the next one, the best model resolved 39.1% and the weakest 5.2%; agents finished some targets and stalled on integration. Task repair after quality-control runs helped one Claude model far more than others, and a Claude model helped build the tasks and ranks first.",
+    "topics": [
+      "measuring",
+      "looping"
+    ],
+    "added": "2026-12-04T13:58:00Z",
+    "updated": "2026-12-04T13:58:00Z"
+  },
+  {
+    "id": "orosz-inside-ramps-ai-transformation-2026",
+    "title": "Orosz, Inside Ramp's AI transformation, 2026",
+    "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+    "kind": "practitioner",
+    "era": null,
+    "caveat": "secondhand self-report, read up to the paywall",
+    "finding": "Ramp runs agents on top of a 3,500-test end-to-end suite that takes about five minutes, feature flags on every change, an AI reviewer and an agent that decides which human must approve. Its browser agent tests each PR adversarially on staging and its tests are thrown away to avoid change-detector tests. Product releases reportedly stayed flat while engineers committed six times as much code.",
+    "topics": [
+      "reviewing",
+      "testing",
+      "delivery"
+    ],
+    "added": "2026-12-04T13:58:00Z",
+    "updated": "2026-12-04T13:58:00Z"
+  },
+  {
+    "id": "sengottuvelu-patel-pragmatic-engineer-podcast-2026",
+    "title": "Sengottuvelu & Patel (Ramp), Pragmatic Engineer Podcast 2026",
+    "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+    "kind": "practitioner",
+    "era": null,
+    "caveat": "self-report; Ramp sells some of these tools",
+    "finding": "Ramp's agent that may skip a human approval is barred, team by team, from approving some parts of the codebase. Its browser agent attaches annotated before-and-after screenshots, and for fixes no person prompted a narrated recording, so reviewers without context can see the problem and the fix. Agent spend per session is long-tailed, so a few interventions beat many tweaks; cheaper tiers and routing are claimed to save 30 to 40%.",
+    "topics": [
+      "reviewing",
+      "measuring",
+      "looping"
+    ],
+    "added": "2026-12-04T13:58:00Z",
+    "updated": "2026-12-04T13:58:00Z"
+  },
+  {
+    "id": "ramp-how-we-built-oca-2026",
+    "title": "Ramp, How we built OCA, our AI on-call assistant, 2026",
+    "url": "https://builders.ramp.com/post/how-we-built-oca-our-ai-on-call-assistant",
+    "kind": "practitioner",
+    "era": null,
+    "caveat": "self-report, uncontrolled comparison",
+    "finding": "An agent joins every incident channel, posts an interim update at about 5 minutes and a report at about 13, and asks the coding agent for a fix PR that a human must merge; it has broad read access, narrow write access and button approval for limited destructive actions. Over four weeks it assisted 575 of 1,220 incident PRs, and assisted fixes involved 37% fewer engineers and about half the estimated engineer time; responders rated it helpful 90% of the time.",
+    "topics": [
+      "understanding",
+      "security"
+    ],
+    "added": "2026-12-04T13:58:00Z",
+    "updated": "2026-12-04T13:58:00Z"
+  },
+  {
+    "id": "patel-ramp-introducing-router-2026",
+    "title": "Patel (Ramp), Introducing Router.com, 2026",
+    "url": "https://ramp.com/blog/router-launch",
+    "kind": "vendor",
+    "era": null,
+    "caveat": "vendor launch post",
+    "finding": "A routing service that picks cheaper tiers when latency allows, shadows candidate models on sampled traffic and escalates only hard turns to a stronger model, claiming 40% lower cost for customers with no loss of quality or uptime.",
+    "topics": [
+      "looping",
+      "measuring"
+    ],
+    "added": "2026-12-04T13:58:00Z",
+    "updated": "2026-12-04T13:58:00Z"
+  },
+  {
+    "id": "wiggers-infoq-vibe-coding-open-source-2026",
+    "title": "Wiggers (InfoQ), AI vibe coding threatens open source, 2026",
+    "url": "https://www.infoq.com/news/2026/02/ai-floods-close-projects/",
+    "kind": "essay",
+    "era": null,
+    "finding": "Reports open-source projects closing their doors to AI-generated contributions: curl ended its bug bounty, Ghostty banned unapproved AI code and tldraw auto-closes all outside pull requests.",
+    "topics": [
+      "reviewing"
+    ],
+    "added": "2026-12-04T13:58:00Z",
+    "updated": "2026-12-04T13:58:00Z"
   }
 ]
