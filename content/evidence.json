@@ -5035,5 +5035,119 @@
     ],
     "added": "2026-12-04T13:58:00Z",
     "updated": "2026-12-04T13:58:00Z"
+  },
+  {
+    "id": "martin-unhobbling-agent-harnesses-2026",
+    "title": "Martin (Anthropic), Unhobbling agent harnesses, 2026",
+    "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+    "kind": "vendor",
+    "era": null,
+    "caveat": "vendor self-report on its own toy benchmark",
+    "finding": "On an internal 44-ticket support-desk benchmark, a double-check ritual raised cost per ticket about 23%, a reviewer on every tool call 89%, mandatory delegation 55% and an 'extra careful' booster 11%, none with an accuracy gain; a visible 6,000-token budget cut late-shift tickets resolved to 41% against 100% at 40,000. Recommends final checks against completion criteria, general tools, visible real limits and a report-problems tool in unattended runs.",
+    "topics": [
+      "looping",
+      "specification"
+    ],
+    "added": "2026-12-09T13:20:00Z",
+    "updated": "2026-12-09T13:20:00Z"
+  },
+  {
+    "id": "sarkis-fold-subagents-into-main-loop-2026",
+    "title": "Sarkis (Anthropic), When to fold subagents into your main agent loop, 2026",
+    "url": "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+    "kind": "vendor",
+    "era": null,
+    "caveat": "vendor self-report, no figures",
+    "finding": "Across several enterprise deployments, one agent loading skills and tools on demand frequently beat both a single big prompt and a team of specialist sub-agents on quality, often at lower cost and latency (one customer about 2x faster). Keep sub-agents for context bloat, parallel fresh-context work or tool-selection trouble, divide them by context rather than team, and fold them in one at a time against an eval run more than once, since one break showed up in only one run of two.",
+    "topics": [
+      "looping",
+      "specification"
+    ],
+    "added": "2026-12-09T13:20:00Z",
+    "updated": "2026-12-09T13:20:00Z"
+  },
+  {
+    "id": "mathews-introducing-tanstack-oracles-2026",
+    "title": "Mathews (TanStack), Introducing TanStack Oracles, 2026",
+    "url": "https://tanstack.com/blog/introducing-tanstack-oracles",
+    "kind": "vendor",
+    "era": null,
+    "caveat": "author built the framework; sponsor-funded",
+    "finding": "An agent turns a human-approved behaviour rule into an independent model, generated action sequences and a comparison with the real code, then the checker itself is tested by feeding it wrong answers and mutating production code; claims bugs in every one of more than 100 repositories tried, with no list, baseline or false-positive rate published.",
+    "topics": [
+      "testing"
+    ],
+    "added": "2026-12-09T13:20:00Z",
+    "updated": "2026-12-09T13:20:00Z"
+  },
+  {
+    "id": "mathews-tanstack-db-oracles-2026",
+    "title": "Mathews (TanStack), TanStack DB 1.0 RC1: going all in on oracles, 2026",
+    "url": "https://tanstack.com/blog/tanstack-db-1.0-rc1-going-all-in-on-oracles",
+    "kind": "practitioner",
+    "era": null,
+    "caveat": "maintainer self-report",
+    "finding": "Making a too-lenient test checker strict made 26 of 378 existing cases fail with no new inputs and exposed a real production bug; three months of agent work added 211 oracle test files and about 420,000 lines of tests, with no before-and-after defect data.",
+    "topics": [
+      "testing"
+    ],
+    "added": "2026-12-09T13:20:00Z",
+    "updated": "2026-12-09T13:20:00Z"
+  },
+  {
+    "id": "mathews-lru-cache-issue-427-2026",
+    "title": "Mathews, lru-cache issue 427, 2026",
+    "url": "https://github.com/isaacs/node-lru-cache/issues/427",
+    "kind": "practitioner",
+    "era": null,
+    "finding": "Eight findings from model-based tests with generated inputs against a widely used caching library; the repository owner's account reports all eight reproduced and fixed within three weeks, with four contract questions left open.",
+    "topics": [
+      "testing"
+    ],
+    "added": "2026-12-09T13:20:00Z",
+    "updated": "2026-12-09T13:20:00Z"
+  },
+  {
+    "id": "lavaee-philipose-pdd-kit-2026",
+    "title": "Lavaee & Philipose (Microsoft Research), Formally verifying agent-written web apps with PDD Kit, 2026",
+    "url": "https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/",
+    "kind": "vendor",
+    "era": null,
+    "caveat": "research prototype, one worked example",
+    "finding": "A developer approves plain-language intent, agents write Rust code and proofs a verifier checks, and one planted bug per spec clause guards against clauses that verify but rule out almost nothing; shown on the login logic of a 5,000-line demo app, with no bug count or cost, and the answer to who checks the spec is the developer.",
+    "topics": [
+      "testing",
+      "reviewing"
+    ],
+    "added": "2026-12-09T13:20:00Z",
+    "updated": "2026-12-09T13:20:00Z"
+  },
+  {
+    "id": "butler-et-al-arxiv-2024",
+    "title": "Butler et al. (Microsoft), arXiv 2024",
+    "url": "https://arxiv.org/pdf/2410.18334",
+    "kind": "rct",
+    "era": "older",
+    "caveat": "preprint; small and short; vendor-authored",
+    "finding": "A three-week randomized trial of first-time GitHub Copilot access inside Microsoft (35 treatment, 29 control) found developers liked AI coding tools more and rated them more useful afterwards, while trust did not change and telemetry showed no significant effect on code changes, pull requests or time.",
+    "topics": [
+      "measuring"
+    ],
+    "added": "2026-12-09T14:00:00Z",
+    "updated": "2026-12-09T14:00:00Z"
+  },
+  {
+    "id": "paradis-et-al-icse-seip-2025",
+    "title": "Paradis et al. (Google), ICSE-SEIP 2025",
+    "url": "https://ieeexplore.ieee.org/document/11121676",
+    "kind": "rct",
+    "era": "older",
+    "caveat": "vendor evaluating its own tools; one task",
+    "finding": "96 Google engineers randomized to use or not use in-house AI coding features on one C++ task took 96 against 114 minutes unadjusted; adjusted for experience and familiarity the gain was about 21 percent and not significant (95% interval from 40 percent faster to 3 percent slower). Quality was not measured.",
+    "topics": [
+      "measuring"
+    ],
+    "added": "2026-12-09T14:00:00Z",
+    "updated": "2026-12-09T14:00:00Z"
   }
 ]

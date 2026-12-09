@@ -444,10 +444,11 @@
       "Tokens and minutes per accepted change"
     ],
     "evidence": [
-      "jain-are-harnesses-worth-the-cost-martinfowlercom"
+      "jain-are-harnesses-worth-the-cost-martinfowlercom",
+      "martin-unhobbling-agent-harnesses-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-03T17:17:00Z"
+    "updated": "2026-12-09T13:20:00Z"
   },
   {
     "id": "fix-the-harness-before-the-code",
@@ -464,10 +465,11 @@
     "evidence": [
       "morris-humans-and-agents",
       "laycock-thoughtworks-2026",
-      "bache-wynne-dark-factories-2026"
+      "bache-wynne-dark-factories-2026",
+      "mathews-introducing-tanstack-oracles-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-12-02T09:41:00Z"
+    "updated": "2026-12-09T13:20:00Z"
   },
   {
     "id": "try-a-local-mid-size-model-on-small-pre-planned-tasks",
@@ -548,10 +550,11 @@
       "metr-rct-2025",
       "metr-survey",
       "guardian",
-      "dora-2025"
+      "dora-2025",
+      "butler-et-al-arxiv-2024"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-03T17:17:00Z"
+    "updated": "2026-12-09T14:00:00Z"
   },
   {
     "id": "grade-agents-on-tests-they-never-saw",
@@ -639,10 +642,11 @@
     ],
     "evidence": [
       "iconiq-state-of-ai-2026",
-      "cui-et-al-working-paper-2025"
+      "cui-et-al-working-paper-2025",
+      "paradis-et-al-icse-seip-2025"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-20T13:10:11Z"
+    "updated": "2026-12-09T14:00:00Z"
   },
   {
     "id": "report-confidence-intervals-on-model-comparisons",
@@ -992,10 +996,11 @@
       "uber-efficient-software-factory",
       "fan-et-al-arxiv-2026",
       "mager-varbedain-medisetty-uber-skills-2026",
-      "varda-pai-cloudflare-code-mode-2025"
+      "varda-pai-cloudflare-code-mode-2025",
+      "martin-unhobbling-agent-harnesses-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-27T11:33:00Z"
+    "updated": "2026-12-09T13:20:00Z"
   },
   {
     "id": "dont-give-the-agent-tools-shaped-for-people",
@@ -1074,10 +1079,11 @@
     "evidence": [
       "dodell",
       "langchain-anatomy-of-an-agent-harness",
-      "mager-varbedain-medisetty-uber-skills-2026"
+      "mager-varbedain-medisetty-uber-skills-2026",
+      "sarkis-fold-subagents-into-main-loop-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-27T11:33:00Z"
+    "updated": "2026-12-09T13:20:00Z"
   },
   {
     "id": "add-a-focused-commit-or-review-subagent",
@@ -1866,10 +1872,11 @@
     ],
     "evidence": [
       "astrogator-uiuc-and-ibm",
-      "anthropic-and-theorem-formal-verification"
+      "anthropic-and-theorem-formal-verification",
+      "lavaee-philipose-pdd-kit-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-03T17:17:00Z"
+    "updated": "2026-12-09T13:20:00Z"
   },
   {
     "id": "give-the-ai-reviewer-repo-access-and-test-execution",
@@ -2797,10 +2804,12 @@
     ],
     "evidence": [
       "bockeler-sensors-for-coding-agents",
-      "evil-martians-ten-anti-ai-slop-moves"
+      "evil-martians-ten-anti-ai-slop-moves",
+      "mathews-tanstack-db-oracles-2026",
+      "lavaee-philipose-pdd-kit-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-03T17:17:00Z"
+    "updated": "2026-12-09T13:20:00Z"
   },
   {
     "id": "flag-weakened-tests-in-agent-prs",
@@ -4674,10 +4683,12 @@
     ],
     "evidence": [
       "osmani-claude-code-verification-2026",
-      "bergmann-which-of-your-tests-would-survive-a-rewrite-2026"
+      "bergmann-which-of-your-tests-would-survive-a-rewrite-2026",
+      "mathews-introducing-tanstack-oracles-2026",
+      "mathews-lru-cache-issue-427-2026"
     ],
     "added": "2026-11-19T11:47:25Z",
-    "updated": "2026-11-20T17:30:00Z"
+    "updated": "2026-12-09T13:20:00Z"
   },
   {
     "id": "show-each-agent-the-others-commits",
@@ -4810,10 +4821,11 @@
       "Assertions changed after a bug because they accepted wrong output"
     ],
     "evidence": [
-      "kaufman-et-al-arxiv-2026"
+      "kaufman-et-al-arxiv-2026",
+      "mathews-introducing-tanstack-oracles-2026"
     ],
     "added": "2026-11-20T13:10:11Z",
-    "updated": "2026-11-20T13:10:11Z"
+    "updated": "2026-12-09T13:20:00Z"
   },
   {
     "id": "test-an-ai-reviewers-fix-before-showing-its-objection",
@@ -4852,10 +4864,12 @@
     "evidence": [
       "liu-han-arxiv-2026",
       "brilliantov-et-al-arxiv-2026",
-      "jain-are-harnesses-worth-the-cost-martinfowlercom"
+      "jain-are-harnesses-worth-the-cost-martinfowlercom",
+      "martin-unhobbling-agent-harnesses-2026",
+      "sarkis-fold-subagents-into-main-loop-2026"
     ],
     "added": "2026-11-20T17:30:00Z",
-    "updated": "2026-11-20T17:30:00Z"
+    "updated": "2026-12-09T13:20:00Z"
   },
   {
     "id": "check-whether-agents-do-worse-in-your-messiest-modules",
@@ -5082,10 +5096,11 @@
       "The same failure reported again after its fix"
     ],
     "evidence": [
-      "mager-varbedain-medisetty-uber-skills-2026"
+      "mager-varbedain-medisetty-uber-skills-2026",
+      "martin-unhobbling-agent-harnesses-2026"
     ],
     "added": "2026-11-27T11:33:00Z",
-    "updated": "2026-11-27T11:33:00Z"
+    "updated": "2026-12-09T13:20:00Z"
   },
   {
     "id": "track-duplication-and-consolidation-alongside-output",
@@ -5226,10 +5241,11 @@
     ],
     "evidence": [
       "astekin-et-al-arxiv-2026",
-      "de-oliveira-et-al-emse-2026"
+      "de-oliveira-et-al-emse-2026",
+      "sarkis-fold-subagents-into-main-loop-2026"
     ],
     "added": "2026-12-04T13:58:00Z",
-    "updated": "2026-12-04T13:58:00Z"
+    "updated": "2026-12-09T13:20:00Z"
   },
   {
     "id": "have-an-agent-exercise-each-pr-on-staging-and-show-what-it-did",
@@ -5251,5 +5267,24 @@
     ],
     "added": "2026-12-04T13:58:00Z",
     "updated": "2026-12-04T13:58:00Z"
+  },
+  {
+    "id": "show-the-agent-its-real-time-and-token-limits",
+    "title": "Show the agent its real time and token limits",
+    "ring": "trial",
+    "topics": [
+      "looping",
+      "measuring"
+    ],
+    "summary": "Put the real time and token limits in front of the agent, sized to the work, and keep hard caps as a backstop. An agent that can't see a limit can't pace itself, and one shown a limit too small for the task stops early.",
+    "signals": [
+      "Agent runs that end with a hand-off note or unfinished work near a budget limit",
+      "Unattended runs with a timeout but no elapsed-time or remaining-budget signal in their context"
+    ],
+    "evidence": [
+      "martin-unhobbling-agent-harnesses-2026"
+    ],
+    "added": "2026-12-09T13:20:00Z",
+    "updated": "2026-12-09T13:20:00Z"
   }
 ]

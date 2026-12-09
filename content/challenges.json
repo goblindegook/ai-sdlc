@@ -349,7 +349,7 @@
       "looping",
       "understanding"
     ],
-    "summary": "Adding agents may run into the same coordination cost as adding people to a late project (Brooks's Law), and more agents on unclear requirements may only give the wrong answer faster. One team saw agents coordinate through shared plans, at the cost of CI load. In controlled runs, messaging between agents levelled off as teams grew, naming one agent coordinator in the prompt changed nothing, and agents that saw each other's commits did better; none of it has been tested on real team projects. Other controlled runs found extra agents cost several times the energy and time of a single call and rarely raised accuracy, and letting a model pick the next agent cost far more than fixed routing for the same result.",
+    "summary": "Adding agents may run into the same coordination cost as adding people to a late project (Brooks's Law), and more agents on unclear requirements may only give the wrong answer faster. One team saw agents coordinate through shared plans, at the cost of CI load. In controlled runs, messaging between agents levelled off as teams grew, naming one agent coordinator in the prompt changed nothing, and agents that saw each other's commits did better; none of it has been tested on real team projects. Other controlled runs found extra agents cost several times the energy and time of a single call and rarely raised accuracy, and letting a model pick the next agent cost far more than fixed routing for the same result. Vendor reports from enterprise deployments say one agent loading skills on demand often beat a team of specialist sub-agents split by team, without published figures.",
     "evidence": [
       "storey-cognitive-debt",
       "van-den-berg-mythical-man-month-2026",
@@ -357,10 +357,11 @@
       "destefanis-aste-arxiv-2026",
       "ozayturk-buzluca-esem-2026",
       "astekin-et-al-arxiv-2026",
-      "de-oliveira-et-al-emse-2026"
+      "de-oliveira-et-al-emse-2026",
+      "sarkis-fold-subagents-into-main-loop-2026"
     ],
     "added": "2026-11-04T15:59:57Z",
-    "updated": "2026-12-04T13:58:00Z"
+    "updated": "2026-12-09T13:20:00Z"
   },
   {
     "id": "its-unclear-how-much-of-a-system-a-team-must-understand",
@@ -382,17 +383,18 @@
       "testing",
       "measuring"
     ],
-    "summary": "Coverage and mutation testing show whether code runs and whether a change would be noticed, but not whether the expected values are right, and model-written tests assert whatever the model expects the code to do. Some sources recommend mutation testing as a check on AI-written tests; another finds it barely tells good suites from bad ones on AI-written code. Regression tests a model writes from changed code often lock in the bug they should catch. People reading model-written assertions miss wrong ones about as often as they catch them, and the model's plain-English explanations don't help.",
+    "summary": "Coverage and mutation testing show whether code runs and whether a change would be noticed, but not whether the expected values are right, and model-written tests assert whatever the model expects the code to do. Some sources recommend mutation testing as a check on AI-written tests; another finds it barely tells good suites from bad ones on AI-written code. Regression tests a model writes from changed code often lock in the bug they should catch. People reading model-written assertions miss wrong ones about as often as they catch them, and the model's plain-English explanations don't help. Proof tools move the same question to the spec: a proved clause can still rule out almost nothing, and the person approving the spec is the only check on it.",
     "evidence": [
       "hamidi-et-al-arxiv-2026",
       "haroon-et-al-arxiv-2026",
       "bockeler-sensors-for-coding-agents",
       "evil-martians-ten-anti-ai-slop-moves",
       "charoosaei-et-al-arxiv-2026",
-      "kaufman-et-al-arxiv-2026"
+      "kaufman-et-al-arxiv-2026",
+      "lavaee-philipose-pdd-kit-2026"
     ],
     "added": "2026-11-06T15:58:19Z",
-    "updated": "2026-11-20T13:10:11Z"
+    "updated": "2026-12-09T13:20:00Z"
   },
   {
     "id": "a-constantly-red-build-stops-meaning-anything",
