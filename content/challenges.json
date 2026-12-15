@@ -53,14 +53,15 @@
       "specification",
       "understanding"
     ],
-    "summary": "When a fact changes, agents often keep using the old version from memory or context files. Updated decisions need to replace, not sit beside, the old ones. Building the update into every task may keep notes current, but even its advocates still trim them by hand. A second pass that checks notes against session logs fixed a wrong note in one vendor test, but nobody has compared it with writing notes as you go.",
+    "summary": "When a fact changes, agents often keep using the old version from memory or context files. Updated decisions need to replace, not sit beside, the old ones. Building the update into every task may keep notes current, but even its advocates still trim them by hand. A second pass that checks notes against session logs fixed a wrong note in one vendor test, but nobody has compared it with writing notes as you go. Another vendor found such maintained notes helped weaker models only.",
     "evidence": [
       "stale",
       "liao-agents-dont-need-memory",
-      "anthropic-components-of-agent-memory-2026"
+      "anthropic-components-of-agent-memory-2026",
+      "kumar-hatchery-agent-memory-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-08T16:55:00Z"
+    "updated": "2026-12-15T13:49:00Z"
   },
   {
     "id": "agreeable-answers-mislead-without-being-wrong",
@@ -242,7 +243,7 @@
       "testing",
       "delivery"
     ],
-    "summary": "The evidence that writing tests first helps agents comes from one language and from models that predate current ones, and only a lab re-check on small exercises has been done since. Vague requirements, where test-first is said to help most as a way of thinking, haven't been tried with agents. On newer models, an agent that writes tests first and revises both tests and code beat a plain loop, but the gain came from the revision loop, not the ordering, and most of its failures passed its own tests. Senior practitioners call test-first the strongest way to steer agents; measured results back it only when the tests exist before the agent writes code, and a recent lab found plain test-first already gets the behaviour right, with heavier workflows buying simpler code at many times the cost.",
+    "summary": "The evidence that writing tests first helps agents comes from one language and from models that predate current ones, and only a lab re-check on small exercises has been done since. Vague requirements, where test-first is said to help most as a way of thinking, haven't been tried with agents. On newer models, an agent that writes tests first and revises both tests and code beat a plain loop, but the gain came from the revision loop, not the ordering, and most of its failures passed its own tests. Senior practitioners call test-first the strongest way to steer agents; measured results back it only when the tests exist before the agent writes code, and a recent lab found plain test-first already gets the behaviour right, with heavier workflows buying simpler code at many times the cost. On current models, telling the agent to work test-first produced more tests but not better ones, with fewer tasks passing at higher cost.",
     "evidence": [
       "tdd-bench-verified-ibm",
       "mock-russo-emse-2026",
@@ -250,10 +251,12 @@
       "cassieri-et-al-tosem-2026",
       "yu-et-al-emnlp-2026",
       "thoughtworks-retreat-findings-2026",
-      "emrich-ade-agentic-coding-lab"
+      "emrich-ade-agentic-coding-lab",
+      "luu-agentic-testing-2026",
+      "kun-chen-tdd-programbench-2026"
     ],
     "added": "2026-11-04T15:59:57Z",
-    "updated": "2026-12-02T09:41:00Z"
+    "updated": "2026-12-15T13:49:00Z"
   },
   {
     "id": "nobody-agrees-what-the-human-bottleneck-is-now",
@@ -579,5 +582,24 @@
     ],
     "added": "2026-12-02T09:41:00Z",
     "updated": "2026-12-02T09:41:00Z"
+  },
+  {
+    "id": "agent-setups-that-help-one-model-can-hold-back-the-next",
+    "title": "Agent setups that help one model can hold back the next",
+    "topics": [
+      "looping",
+      "measuring"
+    ],
+    "summary": "Workflows, skills and memory layers that help a weaker model add little or cost more on a stronger one, and some practitioners say each new model retires another workflow. Others invest in a setup that improves itself from its own failures. Nobody has shown how to tell when part of the setup stops paying except by rerunning with and without it.",
+    "evidence": [
+      "zmiev-bitter-lesson-ate-your-ai-factory-2026",
+      "kumar-hatchery-agent-memory-2026",
+      "martin-unhobbling-agent-harnesses-2026",
+      "sarkis-fold-subagents-into-main-loop-2026",
+      "kodithala-warp-self-improvement-loop-2026",
+      "bache-wynne-dark-factories-2026"
+    ],
+    "added": "2026-12-15T13:49:00Z",
+    "updated": "2026-12-15T13:49:00Z"
   }
 ]

@@ -683,10 +683,11 @@
       "Traces the judge passes that the engineers fail"
     ],
     "evidence": [
-      "raicea-posthog"
+      "raicea-posthog",
+      "lloyd-warp-llm-judge-scoring-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-03T17:17:00Z"
+    "updated": "2026-12-15T13:49:00Z"
   },
   {
     "id": "run-a-production-trace-review-loop",
@@ -745,10 +746,11 @@
     "evidence": [
       "databricks-managing-ai-coding-costs",
       "uber-efficient-software-factory",
-      "fan-et-al-arxiv-2026"
+      "fan-et-al-arxiv-2026",
+      "lloyd-warp-factory-benchmarks-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-19T11:44:00Z"
+    "updated": "2026-12-15T13:49:00Z"
   },
   {
     "id": "show-cost-per-merged-change-next-to-total-spend",
@@ -766,10 +768,11 @@
     "evidence": [
       "uber-efficient-software-factory",
       "anderson",
-      "posthog-newsletter"
+      "posthog-newsletter",
+      "holmes-warp-self-improving-factory-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-03T17:17:00Z"
+    "updated": "2026-12-15T13:49:00Z"
   },
   {
     "id": "compare-token-spend-with-merged-output-before-setting-usage-",
@@ -2647,7 +2650,7 @@
       "looping",
       "delivery"
     ],
-    "summary": "When the spec is already clear, compare an agent running red-green-refactor by itself with one coding against the spec tests and adding tests after. In the main tests the agent alone burned several times the tokens for no quality gain, but the test-first prompt had no test list and told the agent not to design up front, so the result is open.",
+    "summary": "When the spec is already clear, compare an agent running red-green-refactor by itself with one coding against the spec tests and adding tests after. In the main tests the agent alone burned several times the tokens for no quality gain, but the test-first prompt had no test list and told the agent not to design up front, so the result is open. Later runs with other prompts also found a TDD instruction cost more and passed slightly fewer tasks.",
     "signals": [
       "Tokens or cost per task, TDD prompt vs test-after",
       "Agent TDD sessions with no failing test run before code",
@@ -2658,10 +2661,12 @@
       "bdfinst-tdd-vs-non-tdd-report",
       "bache-the-last-year-changed-everything-about-tdd",
       "boeckeler-tdd-comparisons-repository",
-      "emrich-ade-agentic-coding-lab"
+      "emrich-ade-agentic-coding-lab",
+      "luu-agentic-testing-2026",
+      "kun-chen-tdd-programbench-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-12-02T09:41:00Z"
+    "updated": "2026-12-15T13:49:00Z"
   },
   {
     "id": "give-the-agent-test-impact-context-not-a-tdd-procedure",
@@ -3361,7 +3366,7 @@
     "topics": [
       "understanding"
     ],
-    "summary": "On about 20 repeated questions about past decisions in one repository, compare a markdown-in-git memory file with a memory service. Published comparisons conflict and don't test coding work.",
+    "summary": "On about 20 repeated questions about past decisions in one repository, compare a markdown-in-git memory file with a memory service. Published comparisons conflict and don't test coding work. One vendor found that letting the agent search its raw session log beat both.",
     "signals": [
       "Past decisions recalled correctly, per approach",
       "Stale answers, per approach",
@@ -3372,10 +3377,11 @@
       "chhikara-et-al-mem0",
       "liao-agents-dont-need-memory",
       "thines-agent-memory-opentelemetry-moment-2026",
-      "derehag-et-al-arxiv-2026"
+      "derehag-et-al-arxiv-2026",
+      "kumar-hatchery-agent-memory-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-20T13:10:11Z"
+    "updated": "2026-12-15T13:49:00Z"
   },
   {
     "id": "test-on-demand-explainers-against-reading-diffs",
@@ -5056,10 +5062,11 @@
       "Tool errors and tool calls per task, with versus without the skill"
     ],
     "evidence": [
-      "mager-varbedain-medisetty-uber-skills-2026"
+      "mager-varbedain-medisetty-uber-skills-2026",
+      "luu-agentic-testing-2026"
     ],
     "added": "2026-11-27T11:33:00Z",
-    "updated": "2026-11-27T11:33:00Z"
+    "updated": "2026-12-15T13:49:00Z"
   },
   {
     "id": "measure-cost-per-skill-call-and-trim-the-costliest",
@@ -5286,5 +5293,68 @@
     ],
     "added": "2026-12-09T13:20:00Z",
     "updated": "2026-12-09T13:20:00Z"
+  },
+  {
+    "id": "naming-a-test-technique-and-trusting-the-agent-used-it",
+    "title": "Naming a test technique in the prompt and trusting the agent used it",
+    "ring": "avoid",
+    "topics": [
+      "testing",
+      "looping"
+    ],
+    "summary": "Naming TDD, fuzzing or formal proofs in the prompt changes how much the agent tests, not how well: it falls back to ordinary unit tests that skip the hard cases, and costs more. Read what the agent actually tested, then add a few sentences on the specific risk.",
+    "signals": [
+      "Fuzz or property tests in agent PRs that only feed random input into rejection paths",
+      "Agent tests that pass but miss a case review later found",
+      "Cost per task with and without the technique named in the prompt"
+    ],
+    "evidence": [
+      "luu-agentic-testing-2026",
+      "kun-chen-tdd-programbench-2026"
+    ],
+    "added": "2026-12-15T13:49:00Z",
+    "updated": "2026-12-15T13:49:00Z"
+  },
+  {
+    "id": "batch-about-10-failed-runs-before-changing-the-agent-setup",
+    "title": "Batch about 10 failed runs before changing the agent setup",
+    "ring": "trial",
+    "topics": [
+      "looping",
+      "measuring"
+    ],
+    "summary": "Have a scheduled agent read failed runs and propose fixes to skills, environment or harness as PRs to their owners, but only once about 10 failures point the same way. One complaint is too little to fix from; check afterwards that the failure rate fell.",
+    "signals": [
+      "Setup PRs from the agent merged versus closed",
+      "The same failure reported again after its fix",
+      "Failures behind each proposed fix"
+    ],
+    "evidence": [
+      "kodithala-warp-self-improvement-loop-2026",
+      "holmes-warp-self-improving-factory-2026"
+    ],
+    "added": "2026-12-15T13:49:00Z",
+    "updated": "2026-12-15T13:49:00Z"
+  },
+  {
+    "id": "keep-the-teams-agent-setup-in-reviewed-files-in-the-repo",
+    "title": "Keep the team's agent setup in reviewed files in the repo",
+    "ring": "trial",
+    "topics": [
+      "looping",
+      "delivery"
+    ],
+    "summary": "Define agents, workflows, triggers, permissions and graders as files in the repository and change them through reviewed PRs, so a setup change can be measured and rolled back. A vendor's format, with no outcome data yet.",
+    "signals": [
+      "Agent setup changes made outside a reviewed PR",
+      "Agent instructions that differ between developers' machines",
+      "Setup changes with a before-and-after measure"
+    ],
+    "evidence": [
+      "warp-open-factory-spec-2026",
+      "warp-factory-blueprints-2026"
+    ],
+    "added": "2026-12-15T13:49:00Z",
+    "updated": "2026-12-15T13:49:00Z"
   }
 ]

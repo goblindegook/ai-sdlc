@@ -5149,5 +5149,151 @@
     ],
     "added": "2026-12-09T14:00:00Z",
     "updated": "2026-12-09T14:00:00Z"
+  },
+  {
+    "id": "luu-agentic-testing-2026",
+    "title": "Luu, Test techniques and testing skills for coding agents, 2026",
+    "url": "https://danluu.com/agentic-testing/",
+    "kind": "practitioner",
+    "era": null,
+    "caveat": "one model family; method details omitted",
+    "finding": "Across 26 prompt conditions and four skills, 80 runs each, on agents implementing Zstd from its RFC, nothing clearly beat no extra instruction: a TDD prompt doubled the tests written but lowered the share of runs passing all hidden tests, agents used fuzzing, property tests and proofs superficially, and three popular testing skills cost up to 41 percent more without helping, while the author's own five-line skill scored highest.",
+    "topics": [
+      "testing"
+    ],
+    "added": "2026-12-15T13:49:00Z",
+    "updated": "2026-12-15T13:49:00Z"
+  },
+  {
+    "id": "kun-chen-tdd-programbench-2026",
+    "title": "Kun Chen, Does test-driven development help?, 2026",
+    "url": "https://x.com/kunchenguid/status/2064196342248030352",
+    "kind": "practitioner",
+    "era": null,
+    "caveat": "one chart in a social post; no run counts or variance",
+    "finding": "On 192 ProgramBench tasks with GPT-5.5, a TDD instruction lowered pass rates at every difficulty tier (easy 72.5 to 67.2 percent, hard 28.2 to 26.2 percent) while cost per task rose by about half.",
+    "topics": [
+      "testing"
+    ],
+    "added": "2026-12-15T13:49:00Z",
+    "updated": "2026-12-15T13:49:00Z"
+  },
+  {
+    "id": "zmiev-bitter-lesson-ate-your-ai-factory-2026",
+    "title": "Zmiev, The bitter lesson ate your AI factory, 2026",
+    "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+    "kind": "essay",
+    "era": null,
+    "caveat": "opinion; benchmark claims are secondhand",
+    "finding": "Argues that each frontier model release has made another coding workflow (crafted prompts, plan mode, spec-driven loops, reviewer setups, software factories) unnecessary, and that constraining factories and skills now make frontier models worse, while conceding they still help smaller local models.",
+    "topics": [
+      "looping"
+    ],
+    "added": "2026-12-15T13:49:00Z",
+    "updated": "2026-12-15T13:49:00Z"
+  },
+  {
+    "id": "kumar-hatchery-agent-memory-2026",
+    "title": "Kumar (Hatchery), The bitter lesson for agent memory, 2026",
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "kind": "vendor",
+    "era": null,
+    "caveat": "vendor testing its own library; code and runs published",
+    "finding": "An agent searching its own raw event log with full-text search and SQL beat engineered memory systems on several recall benchmarks at lower cost (85.7 percent at $4.73 against Mem0's 70.7 percent at $96.21 on DolphinBench), and maintained linked notes on top of the log helped weaker models (Sonnet 5.5 +0.23) but not the strongest (Opus 5.5 -0.01).",
+    "topics": [
+      "understanding",
+      "looping"
+    ],
+    "added": "2026-12-15T13:49:00Z",
+    "updated": "2026-12-15T13:49:00Z"
+  },
+  {
+    "id": "lloyd-warp-factory-benchmarks-2026",
+    "title": "Lloyd (Warp), Introducing Factory Benchmarks, 2026",
+    "url": "https://www.warp.dev/blog/warp-factory-benchmarks",
+    "kind": "vendor",
+    "era": null,
+    "caveat": "vendor self-report; before-and-after, not controlled",
+    "finding": "Replaying 30 of Warp's own past agent tasks at their original commit across five models cost about $2,131; switching the default model on the result cut median cost per PR from $81 to $19 over four days with merge rate reported flat, quality judged by an LLM.",
+    "topics": [
+      "measuring"
+    ],
+    "added": "2026-12-15T13:49:00Z",
+    "updated": "2026-12-15T13:49:00Z"
+  },
+  {
+    "id": "holmes-warp-self-improving-factory-2026",
+    "title": "Holmes (Warp), How to build a software factory that self-improves, 2026",
+    "url": "https://www.warp.dev/blog/build-self-improving-software-factory",
+    "kind": "vendor",
+    "era": null,
+    "caveat": "vendor how-to; demo figures",
+    "finding": "Recommends cost per merged PR as the baseline efficiency metric beside total spend, LLM-judge scorers on every run, and a scheduled agent that waits for at least 10 failures before proposing fixes to skills, environment or harness, routed to code owners.",
+    "topics": [
+      "measuring",
+      "looping"
+    ],
+    "added": "2026-12-15T13:49:00Z",
+    "updated": "2026-12-15T13:49:00Z"
+  },
+  {
+    "id": "kodithala-warp-self-improvement-loop-2026",
+    "title": "Kodithala (Warp), The missing self-improvement loop for software factories, 2026",
+    "url": "https://www.warp.dev/blog/engineering-self-improving-software-factories",
+    "kind": "vendor",
+    "era": null,
+    "caveat": "vendor self-report; no before-and-after numbers",
+    "finding": "A scheduled agent batches judged failures, searches transcripts for causes and opens PRs against skills and configuration; it fixed no-op subagent messages, missing skills and a run that spent 275 screenshot actions on a one-line CSS fix, with improvement claimed but not quantified.",
+    "topics": [
+      "looping",
+      "measuring"
+    ],
+    "added": "2026-12-15T13:49:00Z",
+    "updated": "2026-12-15T13:49:00Z"
+  },
+  {
+    "id": "lloyd-warp-llm-judge-scoring-2026",
+    "title": "Lloyd (Warp), Using LLM-as-a-judge to score your software factory, 2026",
+    "url": "https://www.warp.dev/blog/using-llm-as-a-judge-scoring-to-measure-your-software-factory",
+    "kind": "vendor",
+    "era": null,
+    "caveat": "vendor how-to; judges not checked against people",
+    "finding": "Scores agent sessions with single-dimension LLM judges (efficiency, code quality, redundant tests) at about 3 percent of the factory's token spend, and checks a judge by reading its reasoning rather than comparing it with human labels.",
+    "topics": [
+      "measuring",
+      "testing"
+    ],
+    "added": "2026-12-15T13:49:00Z",
+    "updated": "2026-12-15T13:49:00Z"
+  },
+  {
+    "id": "warp-factory-blueprints-2026",
+    "title": "Warp, Factory Blueprints, 2026",
+    "url": "https://www.warp.dev/blog/factory-blueprints-a-new-format-for-defining-software-factories-as-code",
+    "kind": "vendor",
+    "era": null,
+    "caveat": "product announcement; nothing measured",
+    "finding": "Proposes declaring an agent workflow's stages, natural-language transitions and human gates in versioned YAML, so a platform team can share a reviewed process that other teams adapt.",
+    "topics": [
+      "looping",
+      "delivery"
+    ],
+    "added": "2026-12-15T13:49:00Z",
+    "updated": "2026-12-15T13:49:00Z"
+  },
+  {
+    "id": "warp-open-factory-spec-2026",
+    "title": "Warp, Open Factory Spec",
+    "url": "https://www.warp.dev/open-source/open-factory-spec",
+    "kind": "vendor",
+    "era": null,
+    "caveat": "vendor format; no outcome data",
+    "finding": "An MIT-licensed file format for a team's whole coding-agent setup (agents, workflows, triggers, runners, permissions, hooks, LLM-judge scorers and benchmarks pinned to commits), pitched as infrastructure as code for agents so setup changes can be reviewed, measured and rolled back.",
+    "topics": [
+      "looping",
+      "delivery"
+    ],
+    "added": "2026-12-15T13:49:00Z",
+    "updated": "2026-12-15T13:49:00Z"
   }
 ]
