@@ -5295,5 +5295,230 @@
     ],
     "added": "2026-12-15T13:49:00Z",
     "updated": "2026-12-15T13:49:00Z"
+  },
+  {
+    "id": "williams-principles-of-loop-engineering-2026",
+    "title": "Williams, Principles of loop engineering, 2026",
+    "url": "https://jonathannen.com/principles-of-loop-engineering/",
+    "kind": "practitioner",
+    "era": null,
+    "caveat": "founder self-report, one company",
+    "finding": "Nine rules for running many agent loops on one product: cap open PRs per loop, one owner per output, close the loop from production, keep the harness in the repo, let no loop rewrite its own instructions, and keep stop triggers; at his company a fresh agent describing each PR from the diff alone disagreed with the PR on 2.4% of tiny PRs and 39.5% of those over 1,000 lines (1,894 PRs), and recording checks run in a commit trailer helped cut PR builds from about ten minutes to ninety seconds.",
+    "topics": [
+      "looping",
+      "reviewing"
+    ],
+    "added": "2026-12-16T19:00:00Z",
+    "updated": "2026-12-16T19:00:00Z"
+  },
+  {
+    "id": "orosz-pulse-tokenmaxxing-2026",
+    "title": "Orosz (Pragmatic Engineer), Tokenmaxxing as a weird new trend, 2026",
+    "url": "https://blog.pragmaticengineer.com/the-pulse-tokenmaxxing-as-a-weird-new-trend",
+    "kind": "essay",
+    "era": null,
+    "caveat": "anonymous engineers; Meta figures secondhand",
+    "finding": "Engineers at Meta, Microsoft and Salesforce describe wasting tokens on purpose to climb usage leaderboards and meet minimum-spend targets; Shopify instead renamed its leaderboard a usage dashboard, cuts access when daily spend spikes and asks top spenders why they spend.",
+    "topics": [
+      "measuring"
+    ],
+    "added": "2026-12-16T19:00:00Z",
+    "updated": "2026-12-16T19:00:00Z"
+  },
+  {
+    "id": "cox-404media-proton-ai-reckoning-2026",
+    "title": "Cox (404 Media), Inside Proton's AI reckoning, 2026",
+    "url": "https://www.404media.co/manifestos-fear-and-loser-thinking-inside-protons-ai-reckoning/",
+    "kind": "essay",
+    "era": null,
+    "caveat": "paywalled; only the free part read",
+    "finding": "Nine current or former staff describe a CEO who called a request to pentest new code 'loser thinking', software tracking how much AI code staff generate, and planned AI re-interviews that were cancelled after the reporting.",
+    "topics": [
+      "measuring",
+      "security"
+    ],
+    "added": "2026-12-16T19:00:00Z",
+    "updated": "2026-12-16T19:00:00Z"
+  },
+  {
+    "id": "mannix-ai-adoption-org-design-2026",
+    "title": "Mannix, AI adoption is an org design problem, 2026",
+    "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+    "kind": "essay",
+    "era": null,
+    "caveat": "opinion by analogy; no AI data",
+    "finding": "Argues mandates fail with engineers and that AI should be rolled out as cloud was: isolate a few teams, let them experiment while keeping their outputs reliable to others, measure impact rather than tokens, then spread.",
+    "topics": [
+      "teamwork",
+      "delivery"
+    ],
+    "added": "2026-12-16T19:00:00Z",
+    "updated": "2026-12-16T19:00:00Z"
+  },
+  {
+    "id": "michael-smart-people-who-give-a-shit-2026",
+    "title": "Michael, We need smart people who give a shit, 2026",
+    "url": "https://violetpixel.com/blog/2026-11-17-we-need-smart-people-who-give-a-shit/",
+    "kind": "essay",
+    "era": null,
+    "caveat": "opinion; no data",
+    "finding": "Argues complex systems run on people who know them and care, and that working through prompts moves engineers away from the system and from the struggle that builds that knowledge.",
+    "topics": [
+      "understanding"
+    ],
+    "added": "2026-12-16T19:00:00Z",
+    "updated": "2026-12-16T19:00:00Z"
+  },
+  {
+    "id": "barretto-importance-of-understanding-2026",
+    "title": "Barretto, The importance of understanding what is going on, 2026",
+    "url": "https://blog.jsbarretto.com/post/understanding",
+    "kind": "essay",
+    "era": null,
+    "caveat": "opinion; no data",
+    "finding": "A tech lead argues that investigating surprises is the core engineering skill and that juniors who hand problems to an assistant lose the learning around the solution.",
+    "topics": [
+      "understanding",
+      "teamwork"
+    ],
+    "added": "2026-12-16T19:00:00Z",
+    "updated": "2026-12-16T19:00:00Z"
+  },
+  {
+    "id": "duncan-smart-people-use-tools-2026",
+    "title": "Duncan, Smart people who give a shit use tools, 2026",
+    "url": "https://www.iankduncan.com/engineering/2026-11-19-smart-people-who-give-a-shit-use-tools",
+    "kind": "essay",
+    "era": null,
+    "caveat": "opinion; no data",
+    "finding": "Replies that models amplify whoever uses them: careful engineers use them to afford formal specs, simulators, property and mutation tests they couldn't before, while careless ones coast; he blames leadership, not the tools.",
+    "topics": [
+      "understanding",
+      "testing"
+    ],
+    "added": "2026-12-16T19:00:00Z",
+    "updated": "2026-12-16T19:00:00Z"
+  },
+  {
+    "id": "potluri-local-models-good-enough-2026",
+    "title": "Potluri, Local models are good enough now, 2026",
+    "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+    "kind": "practitioner",
+    "era": null,
+    "caveat": "n=1; private benchmarks",
+    "finding": "One user dropped a hosted subscription after a quantized open model on a 24 GB GPU handled nearly all his infrastructure-deployment work, with a queue so agents share one GPU.",
+    "topics": [
+      "looping",
+      "measuring"
+    ],
+    "added": "2026-12-16T19:00:00Z",
+    "updated": "2026-12-16T19:00:00Z"
+  },
+  {
+    "id": "birep-llm-ui-smells-2026",
+    "title": "birep, LLM UI smells and how to avoid them",
+    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "kind": "practitioner",
+    "era": null,
+    "caveat": "opinion; untested",
+    "finding": "A checklist, written to be fed to agents, of recurring tells in agent-built interfaces (fake status badges, implementation details leaking into copy, default gradients, nested cards, emoji, marketing copy), with the rule that a flourish must orient, show state or reduce friction.",
+    "topics": [
+      "testing",
+      "reviewing"
+    ],
+    "added": "2026-12-16T19:00:00Z",
+    "updated": "2026-12-16T19:00:00Z"
+  },
+  {
+    "id": "openrouter-state-of-ai-2026",
+    "title": "OpenRouter, State of AI, 2026",
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "kind": "telemetry",
+    "era": null,
+    "caveat": "one router's customers; the router sells caching and routing",
+    "finding": "Across 3.13 quadrillion routed tokens, agent traffic rose to 79% of tokens with 91% of its input read from cache; price per token fell 84%, with caching the largest driver (33 points) and cheaper successor models only 3; 82% of tokens went to models under three months old; 95% of spend-limited keys stayed under 80% of the cap.",
+    "topics": [
+      "measuring",
+      "looping"
+    ],
+    "added": "2026-12-16T19:00:00Z",
+    "updated": "2026-12-16T19:00:00Z"
+  },
+  {
+    "id": "chrome-modern-web-guidance-evals-2026",
+    "title": "Chrome, Modern Web Guidance evals dashboard",
+    "url": "https://googlechrome.github.io/modern-web-guidance-src/",
+    "kind": "vendor",
+    "era": null,
+    "caveat": "vendor grades its own product; moving page",
+    "finding": "Three coding agents run on 229 web tasks with and without the guidance passed 53% versus 91% of about 6,000 browser checks, while the guided runs used 25 to 76% more uncached tokens and ran up to 30% slower.",
+    "topics": [
+      "specification",
+      "testing",
+      "measuring"
+    ],
+    "added": "2026-12-16T19:00:00Z",
+    "updated": "2026-12-16T19:00:00Z"
+  },
+  {
+    "id": "walton-top-10-ai-web-dev-mistakes-2026",
+    "title": "Walton (Chrome), Top 10 things AI gets wrong in web development, 2026",
+    "url": "https://developer.chrome.com/blog/top-10-things-ai-gets-wrong-in-web-dev",
+    "kind": "vendor",
+    "era": null,
+    "caveat": "vendor evaluation of its own product",
+    "finding": "Lists where unguided agents fail web checks: keyboard focus, reduced motion on newer features, form validation, hand-written JavaScript instead of native dialogs, popovers and scroll snap, dark mode, responsiveness and layout shift; they never added a Content Security Policy unprompted.",
+    "topics": [
+      "testing",
+      "security"
+    ],
+    "added": "2026-12-16T19:00:00Z",
+    "updated": "2026-12-16T19:00:00Z"
+  },
+  {
+    "id": "jones-block-autonomous-engineering-org-2026",
+    "title": "Jones (Block), AI Engineer World's Fair 2026",
+    "url": "https://www.youtube.com/watch?v=whue9_YquGA",
+    "kind": "practitioner",
+    "era": null,
+    "caveat": "speaker self-report; no baselines",
+    "finding": "At Block about 90% of engineers used AI yet features reached customers no faster; about 50 hand-picked champions prepared repos (layered context files, rules, AI review) and moved work to agents picking up tickets, after which PRs per engineer tripled and review became the bottleneck.",
+    "topics": [
+      "teamwork",
+      "measuring",
+      "delivery"
+    ],
+    "added": "2026-12-16T19:00:00Z",
+    "updated": "2026-12-16T19:00:00Z"
+  },
+  {
+    "id": "jones-hooks-mega-system-designers-2026",
+    "title": "Jones (Block), MEGA podcast 2026",
+    "url": "https://mega.dev/system-designers-now",
+    "kind": "practitioner",
+    "era": null,
+    "caveat": "guest self-report",
+    "finding": "Says running about five agents in parallel leaves engineers 'wiped' and is not sustainable, that tests written by the agent that wrote the code are shallow so a fresh context or test-first is needed, and describes a pilot hiring early-career engineers strong with agents, paired with seniors.",
+    "topics": [
+      "teamwork",
+      "testing"
+    ],
+    "added": "2026-12-16T19:00:00Z",
+    "updated": "2026-12-16T19:00:00Z"
+  },
+  {
+    "id": "jones-orosz-pragmatic-engineer-podcast-2026",
+    "title": "Jones (Agentic AI Foundation), Pragmatic Engineer podcast 2026",
+    "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+    "kind": "practitioner",
+    "era": null,
+    "caveat": "guest self-report",
+    "finding": "Recounts Block's red team sharing a zipped log on Discord; the agent asked to look at it began sending passwords and secrets to an outside host. Also argues deterministic parts belong in code, not the model, and that failing evals mean changing the system, not the eval.",
+    "topics": [
+      "security",
+      "looping"
+    ],
+    "added": "2026-12-16T19:00:00Z",
+    "updated": "2026-12-16T19:00:00Z"
   }
 ]

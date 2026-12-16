@@ -152,10 +152,12 @@
       "databricks-managing-ai-coding-costs",
       "humanlayer-slopcodebench-update-2026",
       "patel-ramp-introducing-router-2026",
-      "sengottuvelu-patel-pragmatic-engineer-podcast-2026"
+      "sengottuvelu-patel-pragmatic-engineer-podcast-2026",
+      "orosz-pulse-tokenmaxxing-2026",
+      "openrouter-state-of-ai-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-12-04T13:58:00Z"
+    "updated": "2026-12-16T19:00:00Z"
   },
   {
     "id": "set-review-cadence-by-certainty-and-blast-radius",
@@ -466,10 +468,11 @@
       "morris-humans-and-agents",
       "laycock-thoughtworks-2026",
       "bache-wynne-dark-factories-2026",
-      "mathews-introducing-tanstack-oracles-2026"
+      "mathews-introducing-tanstack-oracles-2026",
+      "williams-principles-of-loop-engineering-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-12-09T13:20:00Z"
+    "updated": "2026-12-16T19:00:00Z"
   },
   {
     "id": "try-a-local-mid-size-model-on-small-pre-planned-tasks",
@@ -528,10 +531,11 @@
       "peng-et-al",
       "harness",
       "dora-2025",
-      "argenti-goldman-via-the-next-web-2026"
+      "argenti-goldman-via-the-next-web-2026",
+      "jones-block-autonomous-engineering-org-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-13T10:50:00Z"
+    "updated": "2026-12-16T19:00:00Z"
   },
   {
     "id": "time-real-tasks-instead-of-trusting-forecasts-or-surveys",
@@ -621,10 +625,12 @@
       "chatterji-et-al-openai",
       "fortune-on-uber-ai-spending",
       "no-ai-slop-manifesto-2026",
-      "swyx-ai-engineer-code-summit-2025"
+      "swyx-ai-engineer-code-summit-2025",
+      "orosz-pulse-tokenmaxxing-2026",
+      "cox-404media-proton-ai-reckoning-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-25T23:12:00Z"
+    "updated": "2026-12-16T19:00:00Z"
   },
   {
     "id": "randomise-real-tickets-to-test-speed-gains",
@@ -747,10 +753,11 @@
       "databricks-managing-ai-coding-costs",
       "uber-efficient-software-factory",
       "fan-et-al-arxiv-2026",
-      "lloyd-warp-factory-benchmarks-2026"
+      "lloyd-warp-factory-benchmarks-2026",
+      "openrouter-state-of-ai-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-12-15T13:49:00Z"
+    "updated": "2026-12-16T19:00:00Z"
   },
   {
     "id": "show-cost-per-merged-change-next-to-total-spend",
@@ -2287,10 +2294,11 @@
       "Seeded injections caught by logging or alerts"
     ],
     "evidence": [
-      "willison-the-lethal-trifecta"
+      "willison-the-lethal-trifecta",
+      "jones-orosz-pragmatic-engineer-podcast-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-13T14:20:00Z"
+    "updated": "2026-12-16T19:00:00Z"
   },
   {
     "id": "test-the-harness-against-a-poisoned-mcp-server",
@@ -2899,10 +2907,11 @@
     "evidence": [
       "ai-made-tools-tdd-with-ai",
       "mock-russo-emse-2026",
-      "cassieri-et-al-tosem-2026"
+      "cassieri-et-al-tosem-2026",
+      "jones-hooks-mega-system-designers-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-20T13:10:11Z"
+    "updated": "2026-12-16T19:00:00Z"
   },
   {
     "id": "attach-evidence-of-what-ran-to-green-results",
@@ -2938,10 +2947,11 @@
     ],
     "evidence": [
       "saga-neurips-2025",
-      "anthropic-using-llms-to-secure-source-code"
+      "anthropic-using-llms-to-secure-source-code",
+      "jones-hooks-mega-system-designers-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-03T17:17:00Z"
+    "updated": "2026-12-16T19:00:00Z"
   },
   {
     "id": "ask-the-ai-dont-delegate-to-it-while-building-a-skill",
@@ -3697,10 +3707,12 @@
       "Merged changes made with agent help, per team"
     ],
     "evidence": [
-      "boag-smashing-magazine"
+      "boag-smashing-magazine",
+      "mannix-ai-adoption-org-design-2026",
+      "jones-block-autonomous-engineering-org-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-03T17:17:00Z"
+    "updated": "2026-12-16T19:00:00Z"
   },
   {
     "id": "routing-retry-loops-to-cheap-models-unchecked",
@@ -3942,10 +3954,11 @@
       "Engineers who ration or avoid the model under a cap"
     ],
     "evidence": [
-      "abitbol-revolut-ai-engineer-nyc-2026"
+      "abitbol-revolut-ai-engineer-nyc-2026",
+      "potluri-local-models-good-enough-2026"
     ],
     "added": "2026-11-04T14:38:26Z",
-    "updated": "2026-11-04T14:31:00Z"
+    "updated": "2026-12-16T19:00:00Z"
   },
   {
     "id": "have-the-agent-write-the-contract-before-the-tests",
@@ -4612,10 +4625,11 @@
       "Gate config changes merged without a second approver"
     ],
     "evidence": [
-      "osmani-claude-code-verification-2026"
+      "osmani-claude-code-verification-2026",
+      "williams-principles-of-loop-engineering-2026"
     ],
     "added": "2026-11-19T11:47:25Z",
-    "updated": "2026-11-19T11:44:00Z"
+    "updated": "2026-12-16T19:00:00Z"
   },
   {
     "id": "stamp-each-commit-with-how-it-was-verified",
@@ -4632,10 +4646,11 @@
       "Would-be blocks in log-only mode judged false alarms"
     ],
     "evidence": [
-      "osmani-claude-code-verification-2026"
+      "osmani-claude-code-verification-2026",
+      "williams-principles-of-loop-engineering-2026"
     ],
     "added": "2026-11-19T11:47:25Z",
-    "updated": "2026-11-19T11:44:00Z"
+    "updated": "2026-12-16T19:00:00Z"
   },
   {
     "id": "trigger-checklist-items-from-what-the-diff-touches",
@@ -5063,10 +5078,11 @@
     ],
     "evidence": [
       "mager-varbedain-medisetty-uber-skills-2026",
-      "luu-agentic-testing-2026"
+      "luu-agentic-testing-2026",
+      "chrome-modern-web-guidance-evals-2026"
     ],
     "added": "2026-11-27T11:33:00Z",
-    "updated": "2026-12-15T13:49:00Z"
+    "updated": "2026-12-16T19:00:00Z"
   },
   {
     "id": "measure-cost-per-skill-call-and-trim-the-costliest",
@@ -5356,5 +5372,88 @@
     ],
     "added": "2026-12-15T13:49:00Z",
     "updated": "2026-12-15T13:49:00Z"
+  },
+  {
+    "id": "cap-each-agent-loops-open-prs",
+    "title": "Cap each agent loop's open PRs",
+    "ring": "trial",
+    "topics": [
+      "looping",
+      "reviewing"
+    ],
+    "summary": "Give each agent loop its own limit on open PRs and pause it when it hits the limit, so agents can't produce faster than people review. To merge more, raise the share that merges automatically rather than reviewing faster.",
+    "signals": [
+      "Open agent PRs per loop at end of day",
+      "Days each loop sat at its cap",
+      "Agent PRs closed unmerged after waiting a week"
+    ],
+    "evidence": [
+      "williams-principles-of-loop-engineering-2026"
+    ],
+    "added": "2026-12-16T19:00:00Z",
+    "updated": "2026-12-16T19:00:00Z"
+  },
+  {
+    "id": "have-a-fresh-agent-describe-the-pr-from-the-diff-alone",
+    "title": "Have a fresh agent describe the PR from the diff alone",
+    "ring": "trial",
+    "topics": [
+      "reviewing",
+      "looping"
+    ],
+    "summary": "Have an agent that never saw the task describe the change from the diff and the code, compare that with the PR's own description, and let only close matches merge without a person. Mismatches climb steeply with PR size, and most of them are things the description left out.",
+    "signals": [
+      "PRs where the fresh description disagrees with the author's",
+      "Disagreement rate by PR size",
+      "Automerged PRs later reverted"
+    ],
+    "evidence": [
+      "williams-principles-of-loop-engineering-2026"
+    ],
+    "added": "2026-12-16T19:00:00Z",
+    "updated": "2026-12-16T19:00:00Z"
+  },
+  {
+    "id": "check-agent-built-web-pages-for-what-agents-usually-skip",
+    "title": "Check agent-built web pages for what agents usually skip",
+    "ring": "trial",
+    "topics": [
+      "testing",
+      "reviewing",
+      "security"
+    ],
+    "summary": "Add checks to agent-built frontend PRs for the things agents usually miss: focus handling, reduced motion, security headers, and native dialogs or popovers instead of hand-written JavaScript. Agents rarely add these unless told, so a written list catches what review misses.",
+    "signals": [
+      "Agent frontend PRs failing automated accessibility checks",
+      "Pages shipped without a Content Security Policy",
+      "Review comments replacing custom JavaScript with a native element"
+    ],
+    "evidence": [
+      "walton-top-10-ai-web-dev-mistakes-2026",
+      "chrome-modern-web-guidance-evals-2026",
+      "birep-llm-ui-smells-2026"
+    ],
+    "added": "2026-12-16T19:00:00Z",
+    "updated": "2026-12-16T19:00:00Z"
+  },
+  {
+    "id": "track-how-much-agent-input-comes-from-the-prompt-cache",
+    "title": "Track how much agent input comes from the prompt cache",
+    "ring": "trial",
+    "topics": [
+      "measuring",
+      "looping"
+    ],
+    "summary": "Keep agent prompts stable at the front so the provider can cache them, and track the cached share of agent input tokens. Caching has done more to cut agent cost than cheaper models have.",
+    "signals": [
+      "Cached share of agent input tokens, per tool and per team",
+      "Spend per merged change before and after a prompt or tool change",
+      "Sessions with a near-zero cache share"
+    ],
+    "evidence": [
+      "openrouter-state-of-ai-2026"
+    ],
+    "added": "2026-12-16T19:00:00Z",
+    "updated": "2026-12-16T19:00:00Z"
   }
 ]

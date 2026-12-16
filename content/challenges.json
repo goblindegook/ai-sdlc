@@ -174,15 +174,18 @@
     "topics": [
       "understanding"
     ],
-    "summary": "Checking agent code well takes hands-on coding skill, and relying on agents can wear that skill down. Without deliberate practice, a team loses the ability to review what it ships. Nobody knows yet whether the loss reverses or how to measure it; one theoretical model suggests that past a point, easing off isn't enough to recover, so protect unaided practice early. The skills supervision needs are rarely recognised in career ladders.",
+    "summary": "Checking agent code well takes hands-on coding skill, and relying on agents can wear that skill down. Without deliberate practice, a team loses the ability to review what it ships. Nobody knows yet whether the loss reverses or how to measure it; one theoretical model suggests that past a point, easing off isn't enough to recover, so protect unaided practice early. The skills supervision needs are rarely recognised in career ladders. Practitioners disagree on the cause: some say working through prompts moves people away from the system and from the struggle that teaches; others say careful engineers use agents to afford checks they couldn't before, such as formal specs and property or mutation tests. Neither side measures it.",
     "evidence": [
       "anthropic-internal-study",
       "storey-cognitive-debt",
       "sole-et-al-llm-cognitive-virus-2026",
-      "thoughtworks-retreat-findings-2026"
+      "thoughtworks-retreat-findings-2026",
+      "michael-smart-people-who-give-a-shit-2026",
+      "barretto-importance-of-understanding-2026",
+      "duncan-smart-people-use-tools-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-12-02T09:41:00Z"
+    "updated": "2026-12-16T19:00:00Z"
   },
   {
     "id": "juniors-ask-the-model-instead-of-colleagues",
@@ -563,10 +566,11 @@
     "evidence": [
       "lesse-pragmatic-engineer-podcast-2026",
       "vella-the-middle-loop-2026",
-      "thoughtworks-retreat-findings-2026"
+      "thoughtworks-retreat-findings-2026",
+      "jones-hooks-mega-system-designers-2026"
     ],
     "added": "2026-11-26T12:20:00Z",
-    "updated": "2026-12-02T09:41:00Z"
+    "updated": "2026-12-16T19:00:00Z"
   },
   {
     "id": "output-can-rise-while-the-work-gets-worse-to-do",
@@ -578,10 +582,11 @@
     "summary": "Teams report productivity gains while more developers rate their work negatively: supervising agent output replaces the small rewards of writing code yourself. Some propose funding 'agent experience' instead, since much of what helps agents helps people, but that leaves out what is specific to people.",
     "evidence": [
       "vella-the-middle-loop-2026",
-      "thoughtworks-retreat-findings-2026"
+      "thoughtworks-retreat-findings-2026",
+      "jones-hooks-mega-system-designers-2026"
     ],
     "added": "2026-12-02T09:41:00Z",
-    "updated": "2026-12-02T09:41:00Z"
+    "updated": "2026-12-16T19:00:00Z"
   },
   {
     "id": "agent-setups-that-help-one-model-can-hold-back-the-next",
