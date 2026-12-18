@@ -1069,10 +1069,11 @@
       "augmented-coding-obstacles-selective-hearing",
       "bache-selander-probity-interview",
       "bache-ordog-habit-hooks-interview",
-      "nazarova-evil-martians-type-errors-2026"
+      "nazarova-evil-martians-type-errors-2026",
+      "chavda-written-rules-in-skills-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-26T14:51:00Z"
+    "updated": "2026-12-18T15:22:00Z"
   },
   {
     "id": "move-repeated-procedures-into-on-demand-skills",
@@ -1552,10 +1553,11 @@
       "Agent PRs over 400 lines merged without slicing"
     ],
     "evidence": [
-      "augmented-coding-patterns-catalog"
+      "augmented-coding-patterns-catalog",
+      "trail-of-bits-patching-playbook-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-03T17:17:00Z"
+    "updated": "2026-12-18T15:22:00Z"
   },
   {
     "id": "review-plans-instead-of-diffs",
@@ -2504,10 +2506,11 @@
       "Triage minutes per finding"
     ],
     "evidence": [
-      "anthropic-using-llms-to-secure-source-code"
+      "anthropic-using-llms-to-secure-source-code",
+      "trail-of-bits-patching-playbook-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-03T17:17:00Z"
+    "updated": "2026-12-18T15:22:00Z"
   },
   {
     "id": "log-what-platform-security-checks-catch-on-agent-prs",
@@ -4887,10 +4890,11 @@
       "brilliantov-et-al-arxiv-2026",
       "jain-are-harnesses-worth-the-cost-martinfowlercom",
       "martin-unhobbling-agent-harnesses-2026",
-      "sarkis-fold-subagents-into-main-loop-2026"
+      "sarkis-fold-subagents-into-main-loop-2026",
+      "olson-superpowers-benchmark-2026"
     ],
     "added": "2026-11-20T17:30:00Z",
-    "updated": "2026-12-09T13:20:00Z"
+    "updated": "2026-12-18T15:22:00Z"
   },
   {
     "id": "check-whether-agents-do-worse-in-your-messiest-modules",
@@ -5079,10 +5083,11 @@
     "evidence": [
       "mager-varbedain-medisetty-uber-skills-2026",
       "luu-agentic-testing-2026",
-      "chrome-modern-web-guidance-evals-2026"
+      "chrome-modern-web-guidance-evals-2026",
+      "olson-superpowers-benchmark-2026"
     ],
     "added": "2026-11-27T11:33:00Z",
-    "updated": "2026-12-16T19:00:00Z"
+    "updated": "2026-12-18T15:22:00Z"
   },
   {
     "id": "measure-cost-per-skill-call-and-trim-the-costliest",
@@ -5455,5 +5460,73 @@
     ],
     "added": "2026-12-16T19:00:00Z",
     "updated": "2026-12-16T19:00:00Z"
+  },
+  {
+    "id": "step-by-step-process-skills-on-your-strongest-model",
+    "title": "Step-by-step process skills on your strongest model",
+    "ring": "avoid",
+    "topics": [
+      "looping",
+      "measuring"
+    ],
+    "summary": "Don't give your strongest model a fixed design-plan-test routine for every task; say what must be true when it's done and check that. On strong models these routines cost several times as much per task and gave no better results, sometimes worse.",
+    "signals": [
+      "Spend per accepted change, with and without the workflow skill",
+      "Minutes per merged change, with and without it",
+      "Workflow skills left on after a model upgrade with no re-check"
+    ],
+    "evidence": [
+      "olson-superpowers-benchmark-2026",
+      "martin-unhobbling-agent-harnesses-2026",
+      "jain-are-harnesses-worth-the-cost-martinfowlercom"
+    ],
+    "added": "2026-12-18T15:22:00Z",
+    "updated": "2026-12-18T15:22:00Z"
+  },
+  {
+    "id": "prove-an-agents-fix-on-the-old-fixed-and-reverted-code",
+    "title": "Prove an agent's fix on the old, fixed and reverted code",
+    "ring": "trial",
+    "topics": [
+      "testing",
+      "reviewing",
+      "security"
+    ],
+    "summary": "Accept an agent's bug fix only when a different agent, which never saw the fix being written, shows the test fails on the old code, passes with the fix and fails again with the fix reverted. A test that still passes with most of the fix removed proves nothing.",
+    "signals": [
+      "Bug-fix PRs whose test was never shown failing on the old code",
+      "Fix tests that still pass with the fix reverted",
+      "Fixes proved by the same agent session that wrote them"
+    ],
+    "evidence": [
+      "trail-of-bits-patching-skills",
+      "trail-of-bits-regression-hunt-2026",
+      "kilmer-gpac-patching-skill"
+    ],
+    "added": "2026-12-18T15:22:00Z",
+    "updated": "2026-12-18T15:22:00Z"
+  },
+  {
+    "id": "write-down-what-counts-as-a-regression-before-agents-hunt-for-them",
+    "title": "Write down what counts as a regression before agents hunt for them",
+    "ring": "trial",
+    "topics": [
+      "reviewing",
+      "testing",
+      "security"
+    ],
+    "summary": "Before letting an agent check fixes for regressions, write down which behaviour must keep working and what proof a regression needs: the same failure shown on a real build before and after. Treat missing proof as unresolved, not as clean. A written standard cuts false alarms, but some real regressions stay unconfirmed.",
+    "signals": [
+      "Agent regression reports the team rejects as not real",
+      "Regression reports with no before-and-after run attached",
+      "Regressions found after merge in agent-fixed code"
+    ],
+    "evidence": [
+      "trail-of-bits-regression-hunt-2026",
+      "trail-of-bits-patching-skills",
+      "trail-of-bits-patching-playbook-2026"
+    ],
+    "added": "2026-12-18T15:22:00Z",
+    "updated": "2026-12-18T15:22:00Z"
   }
 ]

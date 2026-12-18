@@ -5520,5 +5520,97 @@
     ],
     "added": "2026-12-16T19:00:00Z",
     "updated": "2026-12-16T19:00:00Z"
+  },
+  {
+    "id": "olson-superpowers-benchmark-2026",
+    "title": "Olson, The Superpowers plugin is probably making your AI coding agent worse, 2026",
+    "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
+    "kind": "benchmark",
+    "era": null,
+    "caveat": "author works at the lab whose models were tested",
+    "finding": "On 42 real issues across three OpenAI models, a headless, patched step-by-step workflow plugin cut the strongest model's solve rate from 65.5% to 54.8% (interval -19.0 to -2.7 points), left the other two within noise (the weakest +7.1 points), and raised median cost 2.4 to 4.8 times and runtime 1.7 to 3.6 times for every model.",
+    "topics": [
+      "looping",
+      "measuring"
+    ],
+    "added": "2026-12-18T15:22:00Z",
+    "updated": "2026-12-18T15:22:00Z"
+  },
+  {
+    "id": "chavda-written-rules-in-skills-2026",
+    "title": "Chavda, Opus & Sonnet keep breaking written rules in skills, 2026",
+    "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+    "kind": "practitioner",
+    "era": null,
+    "caveat": "promotes his own pipeline; no rate given",
+    "finding": "Reports 3,787 tool calls blocked by a hook in seven weeks, each a Claude model breaking a rule already written in a skill, while a script-based ship gate approved 869 runs by exit code; publishes no rate or log.",
+    "topics": [
+      "specification",
+      "looping"
+    ],
+    "added": "2026-12-18T15:22:00Z",
+    "updated": "2026-12-18T15:22:00Z"
+  },
+  {
+    "id": "trail-of-bits-patching-playbook-2026",
+    "title": "Trail of Bits, A patching playbook built from 500+ merged fixes, 2026",
+    "url": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
+    "kind": "vendor",
+    "era": null,
+    "caveat": "vendor self-report",
+    "finding": "Workflow for agent-written security fixes: a committed threat model, separate agents to reproduce and prove each fix, a regression hunt on a live build, and patches grouped for review. A threat model let liboqs drop 7 of 22 candidate findings and validator.js close 25 of 32; small grouped patches let Scapy merge 80 fixes in three weeks.",
+    "topics": [
+      "security",
+      "reviewing",
+      "testing"
+    ],
+    "added": "2026-12-18T15:22:00Z",
+    "updated": "2026-12-18T15:22:00Z"
+  },
+  {
+    "id": "trail-of-bits-patching-skills",
+    "title": "Trail of Bits, Patching-bugs and regression-hunt skills",
+    "url": "https://github.com/trailofbits/skills",
+    "kind": "vendor",
+    "era": null,
+    "caveat": "vendor's own plugins; no gain measured against working without them",
+    "finding": "Plugins that accept a fix only when a different fresh agent shows its test failing on the old code, passing patched and failing again with the patch fully reverted, and that confirm a regression only with the same failure on real before and after builds, leaving missing proof unresolved rather than rejected.",
+    "topics": [
+      "testing",
+      "security",
+      "reviewing"
+    ],
+    "added": "2026-12-18T15:22:00Z",
+    "updated": "2026-12-18T15:22:00Z"
+  },
+  {
+    "id": "trail-of-bits-regression-hunt-2026",
+    "title": "Trail of Bits, Your AI agent fixed the bug, but what else did it change?, 2026",
+    "url": "https://blog.trailofbits.com/2026/10/21/your-ai-agent-fixed-the-bug-but-what-else-did-it-change/",
+    "kind": "vendor",
+    "era": null,
+    "caveat": "vendor self-report",
+    "finding": "21 of over 130 of its own merged upstream patches broke something that used to work; its regression checker with a written standard raised 25% fewer false positives than a prompted agent (interval 14% to 38%) but left some known regressions unconfirmed.",
+    "topics": [
+      "reviewing",
+      "testing",
+      "security"
+    ],
+    "added": "2026-12-18T15:22:00Z",
+    "updated": "2026-12-18T15:22:00Z"
+  },
+  {
+    "id": "kilmer-gpac-patching-skill",
+    "title": "Kilmer (Trail of Bits), GPAC patching skill",
+    "url": "https://github.com/gpac/gpac/pull/3953",
+    "kind": "practitioner",
+    "era": null,
+    "finding": "A project's patching guidance requiring reproduction on current code through the real command line and a regression test shown failing unpatched; cites a maintainer who found a proposed test still passing with most of the patch reverted.",
+    "topics": [
+      "testing",
+      "security"
+    ],
+    "added": "2026-12-18T15:22:00Z",
+    "updated": "2026-12-18T15:22:00Z"
   }
 ]
