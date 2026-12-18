@@ -375,12 +375,13 @@
     "topics": [
       "understanding"
     ],
-    "summary": "One view holds that a team's understanding of its system can't be rebuilt from documents once lost; another says most engineers work fine with a partial picture. With agents writing more of the code, the answer decides how much understanding a team has to keep.",
+    "summary": "One view holds that a team's understanding of its system can't be rebuilt from documents once lost; another says most engineers work fine with a partial picture. With agents writing more of the code, the answer decides how much understanding a team has to keep. At the far end, one framework aims for nobody reading or writing code at all, and treats each time someone opens it as a gap in the checks.",
     "evidence": [
-      "goedecke"
+      "goedecke",
+      "thoughtworks-hyper-agentic-engineering-2026"
     ],
     "added": "2026-11-04T15:59:57Z",
-    "updated": "2026-11-04T15:43:00Z"
+    "updated": "2026-12-18T23:43:00Z"
   },
   {
     "id": "no-automated-check-tells-you-an-assertion-is-right",
@@ -430,10 +431,11 @@
       "sivasubramanian-aws-emulator-2026",
       "goldberg-how-agents-built-aws-emulator-2026",
       "aws-emulator-repository-fidelity-scores",
-      "bache-wynne-dark-factories-2026"
+      "bache-wynne-dark-factories-2026",
+      "luu-no-reason-software-slow-2026"
     ],
     "added": "2026-11-08T16:56:11Z",
-    "updated": "2026-12-02T09:41:00Z"
+    "updated": "2026-12-18T23:43:00Z"
   },
   {
     "id": "apps-cant-tell-an-agent-from-the-person-it-acts-for",

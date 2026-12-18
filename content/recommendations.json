@@ -469,10 +469,11 @@
       "laycock-thoughtworks-2026",
       "bache-wynne-dark-factories-2026",
       "mathews-introducing-tanstack-oracles-2026",
-      "williams-principles-of-loop-engineering-2026"
+      "williams-principles-of-loop-engineering-2026",
+      "williams-codebase-is-the-harness-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-12-16T19:00:00Z"
+    "updated": "2026-12-18T23:43:00Z"
   },
   {
     "id": "try-a-local-mid-size-model-on-small-pre-planned-tasks",
@@ -579,10 +580,11 @@
       "tdd-bench-verified-ibm",
       "stanford-ai-index-2026",
       "destefanis-aste-arxiv-2026",
-      "yu-et-al-emnlp-2026"
+      "yu-et-al-emnlp-2026",
+      "luu-benchmarkpocalypse-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-24T14:21:00Z"
+    "updated": "2026-12-18T23:43:00Z"
   },
   {
     "id": "normalise-cost-by-accepted-output",
@@ -731,10 +733,11 @@
       "Agent changes that special-case visible test inputs"
     ],
     "evidence": [
-      "dan-luu-pl-tokens"
+      "dan-luu-pl-tokens",
+      "luu-benchmarkpocalypse-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-03T17:17:00Z"
+    "updated": "2026-12-18T23:43:00Z"
   },
   {
     "id": "rerun-past-tickets-before-each-model-upgrade",
@@ -2822,10 +2825,11 @@
       "bockeler-sensors-for-coding-agents",
       "evil-martians-ten-anti-ai-slop-moves",
       "mathews-tanstack-db-oracles-2026",
-      "lavaee-philipose-pdd-kit-2026"
+      "lavaee-philipose-pdd-kit-2026",
+      "thoughtworks-hyper-agentic-engineering-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-12-09T13:20:00Z"
+    "updated": "2026-12-18T23:43:00Z"
   },
   {
     "id": "flag-weakened-tests-in-agent-prs",
@@ -3141,7 +3145,7 @@
     "topics": [
       "understanding"
     ],
-    "summary": "For two quarters, write a short ADR for each agent-built feature, point to it from surprising code, and review the ADRs quarterly. Docs only help while they stay current.",
+    "summary": "For two quarters, write a short ADR for each agent-built feature, point to it from surprising code, and review the ADRs quarterly. Docs only help while they stay current. One team found numbered, status-tracked ADRs broke down at agent speed and switched to one short present-tense paragraph per decision, rewritten in place.",
     "signals": [
       "ADRs referenced in PRs or incidents versus left stale",
       "Surprising code with no pointer to a decision"
@@ -3149,10 +3153,11 @@
     "evidence": [
       "storey-cognitive-debt-revisited",
       "augmented-coding-patterns-catalog",
-      "bache-wynne-dark-factories-2026"
+      "bache-wynne-dark-factories-2026",
+      "thoughtworks-hyper-agentic-engineering-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-12-02T09:41:00Z"
+    "updated": "2026-12-18T23:43:00Z"
   },
   {
     "id": "compare-mobbing-with-an-agent-against-solo-work-plus-review",
@@ -3473,10 +3478,11 @@
       "Context-file rules with no matching automated check"
     ],
     "evidence": [
-      "gloaguen-et-al"
+      "gloaguen-et-al",
+      "thoughtworks-hyper-agentic-engineering-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-03T17:17:00Z"
+    "updated": "2026-12-18T23:43:00Z"
   },
   {
     "id": "have-the-agent-restate-the-plan-and-object-before-coding",
@@ -4276,10 +4282,11 @@
       "Defects traced to the replacement"
     ],
     "evidence": [
-      "luu-more-ambitious-software-2026"
+      "luu-more-ambitious-software-2026",
+      "luu-no-reason-software-slow-2026"
     ],
     "added": "2026-11-08T16:56:11Z",
-    "updated": "2026-11-08T16:55:00Z"
+    "updated": "2026-12-18T23:43:00Z"
   },
   {
     "id": "limit-browser-agents-to-the-sites-a-task-needs",
@@ -4629,10 +4636,11 @@
     ],
     "evidence": [
       "osmani-claude-code-verification-2026",
-      "williams-principles-of-loop-engineering-2026"
+      "williams-principles-of-loop-engineering-2026",
+      "luu-benchmarkpocalypse-2026"
     ],
     "added": "2026-11-19T11:47:25Z",
-    "updated": "2026-12-16T19:00:00Z"
+    "updated": "2026-12-18T23:43:00Z"
   },
   {
     "id": "stamp-each-commit-with-how-it-was-verified",
@@ -5373,10 +5381,11 @@
     ],
     "evidence": [
       "warp-open-factory-spec-2026",
-      "warp-factory-blueprints-2026"
+      "warp-factory-blueprints-2026",
+      "williams-codebase-is-the-harness-2026"
     ],
     "added": "2026-12-15T13:49:00Z",
-    "updated": "2026-12-15T13:49:00Z"
+    "updated": "2026-12-18T23:43:00Z"
   },
   {
     "id": "cap-each-agent-loops-open-prs",
@@ -5501,10 +5510,11 @@
     "evidence": [
       "trail-of-bits-patching-skills",
       "trail-of-bits-regression-hunt-2026",
-      "kilmer-gpac-patching-skill"
+      "kilmer-gpac-patching-skill",
+      "thoughtworks-hyper-agentic-engineering-2026"
     ],
     "added": "2026-12-18T15:22:00Z",
-    "updated": "2026-12-18T15:22:00Z"
+    "updated": "2026-12-18T23:43:00Z"
   },
   {
     "id": "write-down-what-counts-as-a-regression-before-agents-hunt-for-them",
@@ -5528,5 +5538,45 @@
     ],
     "added": "2026-12-18T15:22:00Z",
     "updated": "2026-12-18T15:22:00Z"
+  },
+  {
+    "id": "let-reversal-cost-decide-who-approves-a-decision",
+    "title": "Let reversal cost decide who approves a decision",
+    "ring": "trial",
+    "topics": [
+      "delivery",
+      "understanding"
+    ],
+    "summary": "Let the person closest to the work decide and record anything cheap to undo, and keep prior approval for what isn't: stored data, another team's contract, commitments to customers or regulators. When coding takes minutes, waiting weeks for a decision becomes the bottleneck.",
+    "signals": [
+      "Days from a decision being proposed to recorded",
+      "Hard-to-reverse changes merged without prior approval",
+      "Decisions undone, by reversal rating"
+    ],
+    "evidence": [
+      "thoughtworks-hyper-agentic-engineering-2026"
+    ],
+    "added": "2026-12-18T23:43:00Z",
+    "updated": "2026-12-18T23:43:00Z"
+  },
+  {
+    "id": "check-each-month-what-your-agent-plan-actually-buys",
+    "title": "Check each month what your agent plan actually buys",
+    "ring": "trial",
+    "topics": [
+      "measuring",
+      "security"
+    ],
+    "summary": "Log the agent hours or tasks each seat gets before hitting its limit, and any overage. Providers don't publish allowances and change them without notice, so the same price can buy less work.",
+    "signals": [
+      "Tasks or hours per seat before the limit, month by month",
+      "Overage charges per seat",
+      "Work stalled waiting for a limit reset"
+    ],
+    "evidence": [
+      "thepricer-ai-cheap-until-2026"
+    ],
+    "added": "2026-12-18T23:43:00Z",
+    "updated": "2026-12-18T23:43:00Z"
   }
 ]

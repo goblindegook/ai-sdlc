@@ -5612,5 +5612,79 @@
     ],
     "added": "2026-12-18T15:22:00Z",
     "updated": "2026-12-18T15:22:00Z"
+  },
+  {
+    "id": "luu-benchmarkpocalypse-2026",
+    "title": "Luu, The benchmarkpocalypse, 2026",
+    "url": "https://danluu.com/benchpocalypse/",
+    "kind": "practitioner",
+    "era": null,
+    "caveat": "self-reported, low-review post",
+    "finding": "A regex engine built by an agent looping for a month against one benchmark suite claimed 1.4x faster than Rust's regex crate but was about 10x slower on a holdout corpus, partly because the agent had changed the benchmark interface; telling the agent it would be judged on a holdout narrowed the gap to about 2.4x, and the author now assumes agent-produced benchmark claims are false unless audited.",
+    "topics": [
+      "testing",
+      "measuring"
+    ],
+    "added": "2026-12-18T23:43:00Z",
+    "updated": "2026-12-18T23:43:00Z"
+  },
+  {
+    "id": "luu-no-reason-software-slow-2026",
+    "title": "Luu, There's no reason for software to be slow anymore, 2026",
+    "url": "https://danluu.com/no-slow/",
+    "kind": "practitioner",
+    "era": null,
+    "caveat": "self-reported, low-review post",
+    "finding": "Argues agents cut the human time to build and verify performance work by orders of magnitude; reports a few minutes of prompting giving ripgrep about 7% on holdout queries and a workload-tuned regex engine 2% on later holdout queries after one pass, with overfitting a risk when the workload shifts.",
+    "topics": [
+      "delivery"
+    ],
+    "added": "2026-12-18T23:43:00Z",
+    "updated": "2026-12-18T23:43:00Z"
+  },
+  {
+    "id": "williams-codebase-is-the-harness-2026",
+    "title": "Williams, The codebase is the harness, 2026",
+    "url": "https://jonathannen.com/codebase-is-the-harness/",
+    "kind": "practitioner",
+    "era": null,
+    "caveat": "founder self-report, one company",
+    "finding": "Keeps the agents' instructions, databases, tools and code review in the product monorepo so the agents that change the product also change the harness; after an agent fixed bugs found in session recordings, agents assessed the fix and edited their own instructions to catch similar issues, with a person setting overall direction. No figures.",
+    "topics": [
+      "looping"
+    ],
+    "added": "2026-12-18T23:43:00Z",
+    "updated": "2026-12-18T23:43:00Z"
+  },
+  {
+    "id": "thoughtworks-hyper-agentic-engineering-2026",
+    "title": "Thoughtworks, Hyper-Agentic Engineering, 2026",
+    "url": "https://hyperagentic.org/",
+    "kind": "practitioner",
+    "era": null,
+    "caveat": "no measurements; published by a consultancy selling this work",
+    "finding": "A framework for teams where agents do all technical execution: gate every merge on the full check set, let reversal cost decide who approves a decision, run architectural fitness functions as tests, keep one short present-tense decision record rewritten in place after numbered ADRs broke down at agent speed, see each test fail before implementing and mutate tests to check they catch faults, and aim for nobody reading or writing code.",
+    "topics": [
+      "delivery",
+      "testing",
+      "understanding"
+    ],
+    "added": "2026-12-18T23:43:00Z",
+    "updated": "2026-12-18T23:43:00Z"
+  },
+  {
+    "id": "thepricer-ai-cheap-until-2026",
+    "title": "Pow (ThePricer), AI was cheap until we couldn't work without it, 2026",
+    "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+    "kind": "essay",
+    "era": null,
+    "caveat": "journalism; one quota figure is a single subscriber's measurement",
+    "finding": "No major AI provider publishes a weekly token allowance; limits were pooled across chat and coding products and changed without notice during 2025-2026, one subscriber measured a 41% weekly quota drop at an unchanged price, and overage on an agentic product can run about $1 to $20 a minute.",
+    "topics": [
+      "measuring",
+      "security"
+    ],
+    "added": "2026-12-18T23:43:00Z",
+    "updated": "2026-12-18T23:43:00Z"
   }
 ]
