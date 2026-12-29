@@ -6,7 +6,7 @@ A field guide to working with AI coding agents: what to adopt, what to avoid, wh
 
 - **Overview**: the agent loop, then Adopt and Avoid by topic.
 - **Recommendations**: Adopt and Avoid items, each with a summary, signals to watch for and its evidence.
-- **Trials**: ideas worth testing that the evidence doesn't back yet.
+- **Trials**: ideas worth testing that the evidence doesn't back yet, most promising first.
 - **Challenges**: problems the recommendations don't solve and questions the evidence can't settle.
 - **Evidence**: every cited source, strongest kind first.
 

@@ -41,6 +41,7 @@ build fails on a mismatch; `src/data/index.ts` checks that ids are unique across
   "id": "short-imperative-title",
   "title": "Short imperative title",
   "ring": "trial",
+  "score": { "payoff": 3, "odds": 2, "ease": 4 },
   "topics": ["testing", "delivery"],
   "summary": "What to do in your own team, then why in one plain sentence. No study names or figures.",
   "signals": ["Something the team can count in its repo, CI, PRs or spend", "Another one"],
@@ -54,6 +55,18 @@ build fails on a mismatch; `src/data/index.ts` checks that ids are unique across
   untested claims; `avoid` when evidence shows it fails or costs more for no gain. Name avoid items for the thing
   to avoid ("Agent-run TDD on a clear spec"), not "Don't ...". Change the ring of an existing item only after the
   owner approved it in this run.
+- `score`: trials only, and every trial needs one. It orders the Trials page, most promising first; readers see the
+  order and the "Promising" tag, never the numbers. Each part is 1 to 5, judged for the teams the trial applies to:
+  - `payoff`, if it works: 5 prevents a serious incident, bad code shipping or a large bill; 3 a clear but modest gain;
+    1 barely matters.
+  - `odds`, that it works: 5 several measurements of the practice point the same way; 4 one does, or several measure
+    the problem it targets; 3 one source measures the problem, or several practitioner or vendor reports agree; 2 one or
+    two such reports, or mixed evidence; 1 opinion or nothing. The number of sources alone never raises it.
+  - `ease`: 5 a day or two; 4 about two weeks in one team; 3 about a month; 2 a quarter; 1 longer, or specialist work.
+
+  The score is `(2 x payoff + odds + ease) x 5`, out of 100. 90 or more gets the "Promising" tag. Score what the evidence
+  supports, not what would earn the tag. Rescore when new evidence changes a part; a score change alone is a
+  reordering, so leave `updated` alone. Remove `score` when a Trial is promoted.
 - 2-4 `signals`.
 
 ## challenges.json

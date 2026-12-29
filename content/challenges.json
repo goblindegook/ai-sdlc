@@ -83,7 +83,7 @@
       "reviewing",
       "teamwork"
     ],
-    "summary": "PR volume has grown several times over while reviewer numbers haven't, so the extra review falls on the few people trusted to approve. Some teams move trust into tests and production checks and auto-merge part of their changes instead (one open-source maintainer says tests and scanners sort the pull requests); whether that holds up isn't known yet. Others go further and say no person should read agent code at all: one team checks agents against scenarios kept outside the repository, and one vendor argues for layered machine checks plus human-written acceptance criteria. Neither reports defects or incidents, and the vendor's own product still keeps a person approving the result.",
+    "summary": "PR volume has grown several times over while reviewer numbers haven't, so the extra review falls on the few people trusted to approve. Some teams move trust into tests and production checks and auto-merge part of their changes instead (one open-source maintainer says tests and scanners sort the pull requests); whether that holds up isn't known yet. Others go further and say no person should read agent code at all: one team checks agents against scenarios kept outside the repository, and one vendor argues for layered machine checks plus human-written acceptance criteria. Neither reports defects or incidents, and the vendor's own product still keeps a person approving the result. One vendor's tool lead says agents now do most of its reviews and approvals and that quality improved, without giving defect figures.",
     "evidence": [
       "orosz-what-is-happening-with-code-reviews",
       "baltes-et-al",
@@ -94,10 +94,11 @@
       "swyx-ai-engineer-code-summit-2025",
       "willison-strongdm-software-factory-2026",
       "jain-how-to-kill-the-code-review-2026",
-      "wiggers-infoq-vibe-coding-open-source-2026"
+      "wiggers-infoq-vibe-coding-open-source-2026",
+      "cherny-how-i-use-claude-code-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-12-04T13:58:00Z"
+    "updated": "2026-12-29T13:55:00Z"
   },
   {
     "id": "people-follow-ai-advice-they-know-is-wrong",
@@ -210,15 +211,16 @@
       "understanding",
       "security"
     ],
-    "summary": "Team context files, skills and memory stores can leak data, go stale, hide contradictions and lose track of who wrote what. Nobody has settled how conflicting writes should be handled.",
+    "summary": "Team context files, skills and memory stores can leak data, go stale, hide contradictions and lose track of who wrote what. Nobody has settled how conflicting writes should be handled. One survey of the research argues for recording whether a note was a suggestion or an approved decision.",
     "evidence": [
       "margalit-et-al",
       "yu-et-al",
       "spati-from-obsidian-to-enterprise-company-brain",
-      "lesse-new-problems-for-engineers-2026"
+      "lesse-new-problems-for-engineers-2026",
+      "liu-et-al-team-agents-arxiv-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-25T23:12:00Z"
+    "updated": "2026-12-29T13:55:00Z"
   },
   {
     "id": "pairing-with-ai-isnt-the-same-as-pairing-with-a-person",
@@ -268,7 +270,7 @@
       "understanding",
       "reviewing"
     ],
-    "summary": "With agents writing the code, practitioners disagree on whether verification, judgement, understanding or shared agreement on why a change exists becomes the constraint. Each position rests on one person's experience or opinion. One AI review vendor lets trusted engineers skip review and puts them back under review after outages they cause. One large vendor reads it differently: coding got faster, but choosing what to change, review and production operations did not, so the whole lifecycle gains little. Engineers report less time writing and designing and more checking; others put the limit on how fast people can decide and approve.",
+    "summary": "With agents writing the code, practitioners disagree on whether verification, judgement, understanding or shared agreement on why a change exists becomes the constraint. Each position rests on one person's experience or opinion. One AI review vendor lets trusted engineers skip review and puts them back under review after outages they cause. One large vendor reads it differently: coding got faster, but choosing what to change, review and production operations did not, so the whole lifecycle gains little. Engineers report less time writing and designing and more checking; others put the limit on how fast people can decide and approve. One founder instead blames time and tokens spent on repeated experiments.",
     "evidence": [
       "fornasier-getting-out-of-the-loop",
       "litt",
@@ -278,10 +280,11 @@
       "gill-coderabbit-pragmatic-engineer-2026",
       "pavlenko-et-al-arxiv-2026",
       "vella-the-middle-loop-2026",
-      "thoughtworks-retreat-findings-2026"
+      "thoughtworks-retreat-findings-2026",
+      "vembu-ai-coding-paradox-2026"
     ],
     "added": "2026-11-04T15:59:57Z",
-    "updated": "2026-12-02T09:41:00Z"
+    "updated": "2026-12-29T13:55:00Z"
   },
   {
     "id": "strong-engineering-foundations-may-not-protect-you",
@@ -355,7 +358,7 @@
       "looping",
       "understanding"
     ],
-    "summary": "Adding agents may run into the same coordination cost as adding people to a late project (Brooks's Law), and more agents on unclear requirements may only give the wrong answer faster. One team saw agents coordinate through shared plans, at the cost of CI load. In controlled runs, messaging between agents levelled off as teams grew, naming one agent coordinator in the prompt changed nothing, and agents that saw each other's commits did better; none of it has been tested on real team projects. Other controlled runs found extra agents cost several times the energy and time of a single call and rarely raised accuracy, and letting a model pick the next agent cost far more than fixed routing for the same result. Vendor reports from enterprise deployments say one agent loading skills on demand often beat a team of specialist sub-agents split by team, without published figures.",
+    "summary": "Adding agents may run into the same coordination cost as adding people to a late project (Brooks's Law), and more agents on unclear requirements may only give the wrong answer faster. One team saw agents coordinate through shared plans, at the cost of CI load. In controlled runs, messaging between agents levelled off as teams grew, naming one agent coordinator in the prompt changed nothing, and agents that saw each other's commits did better; none of it has been tested on real team projects. Other controlled runs found extra agents cost several times the energy and time of a single call and rarely raised accuracy, and letting a model pick the next agent cost far more than fixed routing for the same result. Vendor reports from enterprise deployments say one agent loading skills on demand often beat a team of specialist sub-agents split by team, without published figures. In one comparison of ready-made frameworks the multi-agent ones fixed far fewer issues, but they lacked patch tools, which explains the failures at least as well as the number of agents.",
     "evidence": [
       "storey-cognitive-debt",
       "van-den-berg-mythical-man-month-2026",
@@ -364,10 +367,11 @@
       "ozayturk-buzluca-esem-2026",
       "astekin-et-al-arxiv-2026",
       "de-oliveira-et-al-emse-2026",
-      "sarkis-fold-subagents-into-main-loop-2026"
+      "sarkis-fold-subagents-into-main-loop-2026",
+      "yin-et-al-arxiv-2025"
     ],
     "added": "2026-11-04T15:59:57Z",
-    "updated": "2026-12-09T13:20:00Z"
+    "updated": "2026-12-29T13:55:00Z"
   },
   {
     "id": "its-unclear-how-much-of-a-system-a-team-must-understand",
@@ -462,14 +466,15 @@
       "security",
       "delivery"
     ],
-    "summary": "Bug reports are now cheap to produce, but a good fix still needs a person to choose, write and check it, so fixing crowds out new work and delays releases. Which AI-found bugs are worth a maintainer's time, such as only security ones or ones a real user can hit, isn't settled.",
+    "summary": "Bug reports are now cheap to produce, but a good fix still needs a person to choose, write and check it, so fixing crowds out new work and delays releases. Which AI-found bugs are worth a maintainer's time, such as only security ones or ones a real user can hit, isn't settled. One group that filtered hard before reporting had nearly every report confirmed, but most raw findings were noise and it didn't say how many human hours the filtering took.",
     "evidence": [
       "keles-bug-finding-considered-harmful-2026",
       "haas-postgres-19-is-late-2026",
-      "stenberg-end-of-the-curl-bug-bounty-2026"
+      "stenberg-end-of-the-curl-bug-bounty-2026",
+      "nam-et-al-arxiv-2026"
     ],
     "added": "2026-11-13T10:50:43Z",
-    "updated": "2026-11-13T10:50:00Z"
+    "updated": "2026-12-29T13:55:00Z"
   },
   {
     "id": "stuck-agents-look-for-another-way",
@@ -498,13 +503,14 @@
     "topics": [
       "reviewing"
     ],
-    "summary": "One account finds different AI reviewers catch different problems, so it runs two; another finds a second, costlier reviewer often does worse than tuning the first. Neither compared both setups on the same PRs.",
+    "summary": "One account finds different AI reviewers catch different problems, so it runs two; another finds a second, costlier reviewer often does worse than tuning the first. Neither compared both setups on the same PRs. A later test found that a second pass from a different angle caught more than repeating the first, but added false alarms; it didn't compare that with tuning.",
     "evidence": [
       "osmani-agentic-code-review-coderabbit-data-and-multi-tool-st",
-      "osmani-claude-code-verification-2026"
+      "osmani-claude-code-verification-2026",
+      "he-et-al-flashcodereview-arxiv-2026"
     ],
     "added": "2026-11-19T11:47:25Z",
-    "updated": "2026-11-19T11:44:00Z"
+    "updated": "2026-12-29T13:55:00Z"
   },
   {
     "id": "nobody-knows-how-much-an-ai-reviewer-misses",
@@ -518,10 +524,11 @@
       "pereira-et-al-arxiv-2026",
       "zeng-et-al-fse-2026",
       "jin-chen-automated-software-engineering-2026",
-      "klishevich-et-al-arxiv-2025"
+      "klishevich-et-al-arxiv-2025",
+      "he-et-al-flashcodereview-arxiv-2026"
     ],
     "added": "2026-11-20T17:30:00Z",
-    "updated": "2026-11-20T17:30:00Z"
+    "updated": "2026-12-29T13:55:00Z"
   },
   {
     "id": "nobody-knows-if-code-that-is-easy-for-people-is-easy-for-agents",
@@ -581,14 +588,15 @@
       "teamwork",
       "measuring"
     ],
-    "summary": "Teams report productivity gains while more developers rate their work negatively: supervising agent output replaces the small rewards of writing code yourself. Some propose funding 'agent experience' instead, since much of what helps agents helps people, but that leaves out what is specific to people.",
+    "summary": "Teams report productivity gains while more developers rate their work negatively: supervising agent output replaces the small rewards of writing code yourself. Some propose funding 'agent experience' instead, since much of what helps agents helps people, but that leaves out what is specific to people. In one vendor survey most developers say they ship faster, but most also report no noticeable drop in friction.",
     "evidence": [
       "vella-the-middle-loop-2026",
       "thoughtworks-retreat-findings-2026",
-      "jones-hooks-mega-system-designers-2026"
+      "jones-hooks-mega-system-designers-2026",
+      "boyagi-atlassian-developer-experience-2026"
     ],
     "added": "2026-12-02T09:41:00Z",
-    "updated": "2026-12-16T19:00:00Z"
+    "updated": "2026-12-29T13:55:00Z"
   },
   {
     "id": "agent-setups-that-help-one-model-can-hold-back-the-next",
@@ -609,5 +617,21 @@
     ],
     "added": "2026-12-15T13:49:00Z",
     "updated": "2026-12-18T15:22:00Z"
+  },
+  {
+    "id": "nobody-knows-if-routing-tasks-to-cheaper-models-pays-off",
+    "title": "Nobody knows if routing tasks to cheaper models pays off",
+    "topics": [
+      "looping",
+      "measuring"
+    ],
+    "summary": "Vendors report large savings from sending each task to a cheaper model that can handle it. An independent test found that picking a model per task solved fewer tasks than always using the best one, on average at no lower cost. It didn't test switching models within a task, or routers told to save money. Compare any router with your best single model first.",
+    "evidence": [
+      "yan-et-al-arxiv-2026",
+      "databricks-managing-ai-coding-costs",
+      "patel-ramp-introducing-router-2026"
+    ],
+    "added": "2026-12-29T13:55:00Z",
+    "updated": "2026-12-29T13:55:00Z"
   }
 ]

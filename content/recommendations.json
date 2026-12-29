@@ -137,6 +137,11 @@
     "id": "manage-cost-with-visibility-and-friction",
     "title": "Manage cost with visibility and friction",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 4,
+      "ease": 4
+    },
     "topics": [
       "looping"
     ],
@@ -154,15 +159,21 @@
       "patel-ramp-introducing-router-2026",
       "sengottuvelu-patel-pragmatic-engineer-podcast-2026",
       "orosz-pulse-tokenmaxxing-2026",
-      "openrouter-state-of-ai-2026"
+      "openrouter-state-of-ai-2026",
+      "yan-et-al-arxiv-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-12-16T19:00:00Z"
+    "updated": "2026-12-29T13:55:00Z"
   },
   {
     "id": "set-review-cadence-by-certainty-and-blast-radius",
     "title": "Check the agent more often on risky code",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 4
+    },
     "topics": [
       "looping",
       "reviewing"
@@ -182,6 +193,11 @@
     "id": "log-steps-to-the-first-human-correction",
     "title": "Log steps to the first human correction",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 2,
+      "ease": 4
+    },
     "topics": [
       "looping"
     ],
@@ -200,6 +216,11 @@
     "id": "compare-fresh-and-continued-context-per-iteration",
     "title": "Compare fresh and continued context per iteration",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 3,
+      "ease": 3
+    },
     "topics": [
       "looping"
     ],
@@ -220,6 +241,11 @@
     "id": "run-low-risk-tickets-unattended-overnight",
     "title": "Run low-risk tickets unattended overnight",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "looping"
     ],
@@ -239,6 +265,11 @@
     "id": "keep-a-machine-readable-done-list",
     "title": "Keep a machine-readable done list",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 2,
+      "ease": 4
+    },
     "topics": [
       "looping"
     ],
@@ -257,6 +288,11 @@
     "id": "align-on-product-architecture-and-design-before-code",
     "title": "Align on product, architecture and design before code",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "looping"
     ],
@@ -275,6 +311,11 @@
     "id": "run-checks-inside-the-agent-session",
     "title": "Run checks inside the agent session",
     "ring": "trial",
+    "score": {
+      "payoff": 5,
+      "odds": 3,
+      "ease": 4
+    },
     "topics": [
       "looping",
       "testing"
@@ -299,6 +340,11 @@
     "id": "time-track-agent-work-by-phase",
     "title": "Time-track agent work by phase",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "looping"
     ],
@@ -319,6 +365,11 @@
     "id": "track-agent-outcomes-on-novel-versus-boilerplate-work",
     "title": "Track agent outcomes on novel versus boilerplate work",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 3,
+      "ease": 4
+    },
     "topics": [
       "looping"
     ],
@@ -339,6 +390,11 @@
     "id": "add-a-minimum-effort-floor-to-an-agents-exit-condition",
     "title": "Add a minimum-effort floor to an agent's exit condition",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 1,
+      "ease": 4
+    },
     "topics": [
       "looping"
     ],
@@ -355,6 +411,11 @@
     "id": "compare-a-capped-retry-loop-with-a-stronger-model-at-equal-c",
     "title": "Compare a capped retry loop with a stronger model at equal cost",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 4,
+      "ease": 3
+    },
     "topics": [
       "looping",
       "testing"
@@ -375,6 +436,11 @@
     "id": "let-a-cheaper-model-execute-a-strong-models-plan",
     "title": "Let a cheaper model execute a strong model's plan",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "looping"
     ],
@@ -396,6 +462,11 @@
     "id": "keep-a-growing-regression-list-in-long-running-loops",
     "title": "Keep a growing regression list in long-running loops",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 3,
+      "ease": 4
+    },
     "topics": [
       "looping",
       "testing"
@@ -416,6 +487,11 @@
     "id": "pick-among-several-agent-attempts",
     "title": "Pick among several agent attempts",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 4,
+      "ease": 3
+    },
     "topics": [
       "looping"
     ],
@@ -436,6 +512,11 @@
     "id": "run-a-strong-models-checks-once-as-a-final-gate",
     "title": "Run a strong model's checks once as a final gate",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 2,
+      "ease": 4
+    },
     "topics": [
       "looping",
       "testing"
@@ -456,6 +537,11 @@
     "id": "fix-the-harness-before-the-code",
     "title": "Fix the harness before the code",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 3,
+      "ease": 4
+    },
     "topics": [
       "looping"
     ],
@@ -479,6 +565,11 @@
     "id": "try-a-local-mid-size-model-on-small-pre-planned-tasks",
     "title": "Try a local mid-size model on small pre-planned tasks",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "looping"
     ],
@@ -497,6 +588,11 @@
     "id": "have-scheduled-agents-file-reports-not-prs",
     "title": "Have scheduled agents file reports, not PRs",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 2,
+      "ease": 4
+    },
     "topics": [
       "looping"
     ],
@@ -590,6 +686,11 @@
     "id": "normalise-cost-by-accepted-output",
     "title": "Normalise cost by accepted output",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 3,
+      "ease": 3
+    },
     "topics": [
       "measuring"
     ],
@@ -629,15 +730,21 @@
       "no-ai-slop-manifesto-2026",
       "swyx-ai-engineer-code-summit-2025",
       "orosz-pulse-tokenmaxxing-2026",
-      "cox-404media-proton-ai-reckoning-2026"
+      "cox-404media-proton-ai-reckoning-2026",
+      "boyagi-atlassian-developer-experience-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-12-16T19:00:00Z"
+    "updated": "2026-12-29T13:55:00Z"
   },
   {
     "id": "randomise-real-tickets-to-test-speed-gains",
     "title": "Randomise real tickets to test speed gains",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 4,
+      "ease": 2
+    },
     "topics": [
       "measuring"
     ],
@@ -660,6 +767,11 @@
     "id": "report-confidence-intervals-on-model-comparisons",
     "title": "Report confidence intervals on model comparisons",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 4,
+      "ease": 4
+    },
     "topics": [
       "measuring"
     ],
@@ -680,11 +792,16 @@
     "id": "check-llm-judges-against-human-labels",
     "title": "Check LLM judges against human labels",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "measuring",
       "testing"
     ],
-    "summary": "Have two engineers label about 100 agent traces and compare their verdicts with an LLM judge from a different model family before you rely on the judge. Claims that a well-prompted judge is reliable enough rarely come with agreement data.",
+    "summary": "Have two engineers label about 100 agent traces and compare their verdicts with an LLM judge from a different model family before you rely on the judge. Claims that a well-prompted judge is reliable enough rarely come with agreement data. Recheck when the judge's model or prompt changes.",
     "signals": [
       "Agreement rate between engineers and the judge on labelled traces",
       "Judge verdicts that flip when the agent retries until it passes",
@@ -692,15 +809,21 @@
     ],
     "evidence": [
       "raicea-posthog",
-      "lloyd-warp-llm-judge-scoring-2026"
+      "lloyd-warp-llm-judge-scoring-2026",
+      "bamania-ai-evaluation-concepts-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-12-15T13:49:00Z"
+    "updated": "2026-12-29T13:55:00Z"
   },
   {
     "id": "run-a-production-trace-review-loop",
     "title": "Run a production-trace review loop",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 2
+    },
     "topics": [
       "measuring",
       "testing"
@@ -723,6 +846,11 @@
     "id": "test-whether-a-hidden-test-set-changes-agent-behaviour",
     "title": "Test whether a hidden test set changes agent behaviour",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 1,
+      "ease": 3
+    },
     "topics": [
       "measuring",
       "testing"
@@ -743,6 +871,11 @@
     "id": "rerun-past-tickets-before-each-model-upgrade",
     "title": "Rerun past tickets before each model upgrade",
     "ring": "trial",
+    "score": {
+      "payoff": 5,
+      "odds": 4,
+      "ease": 3
+    },
     "topics": [
       "measuring"
     ],
@@ -766,6 +899,11 @@
     "id": "show-cost-per-merged-change-next-to-total-spend",
     "title": "Show cost per merged change next to total spend",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 3,
+      "ease": 2
+    },
     "topics": [
       "measuring"
     ],
@@ -788,6 +926,11 @@
     "id": "compare-token-spend-with-merged-output-before-setting-usage-",
     "title": "Compare token spend with merged output before setting usage targets",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 3,
+      "ease": 2
+    },
     "topics": [
       "measuring"
     ],
@@ -810,6 +953,11 @@
     "id": "declare-effort-and-wanted-review-on-ai-drafted-artifacts",
     "title": "Declare effort and wanted review on AI-drafted artifacts",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "measuring",
       "reviewing",
@@ -832,6 +980,11 @@
     "id": "name-ai-enabled-deliverables-in-advance",
     "title": "Name AI-enabled deliverables in advance",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 1,
+      "ease": 3
+    },
     "topics": [
       "measuring"
     ],
@@ -851,6 +1004,11 @@
     "id": "count-abandoned-and-rewritten-agent-changes",
     "title": "Count abandoned and rewritten agent changes",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 3,
+      "ease": 4
+    },
     "topics": [
       "measuring",
       "reviewing"
@@ -871,6 +1029,11 @@
     "id": "cross-score-agents-on-task-sets-each-one-built",
     "title": "Cross-score agents on task sets each one built",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 3,
+      "ease": 3
+    },
     "topics": [
       "measuring",
       "looping"
@@ -891,6 +1054,11 @@
     "id": "track-feature-cycle-time-by-pr-type",
     "title": "Track feature cycle time by PR type",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 2
+    },
     "topics": [
       "measuring"
     ],
@@ -912,6 +1080,11 @@
     "id": "compare-spend-tiers-with-quick-approval-against-hard-caps",
     "title": "Compare spend tiers with quick approval against hard caps",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 2,
+      "ease": 2
+    },
     "topics": [
       "measuring"
     ],
@@ -1038,6 +1211,11 @@
     "id": "commit-a-plan-before-code",
     "title": "Commit a plan before code",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 3,
+      "ease": 4
+    },
     "topics": [
       "specification"
     ],
@@ -1059,6 +1237,11 @@
     "id": "enforce-the-most-violated-rules-with-hooks",
     "title": "Enforce the most-violated rules with hooks",
     "ring": "trial",
+    "score": {
+      "payoff": 5,
+      "odds": 4,
+      "ease": 4
+    },
     "topics": [
       "specification"
     ],
@@ -1073,15 +1256,21 @@
       "bache-selander-probity-interview",
       "bache-ordog-habit-hooks-interview",
       "nazarova-evil-martians-type-errors-2026",
-      "chavda-written-rules-in-skills-2026"
+      "chavda-written-rules-in-skills-2026",
+      "balasingam-arxiv-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-12-18T15:22:00Z"
+    "updated": "2026-12-29T13:55:00Z"
   },
   {
     "id": "move-repeated-procedures-into-on-demand-skills",
     "title": "Move repeated procedures into on-demand skills",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 4
+    },
     "topics": [
       "specification"
     ],
@@ -1103,6 +1292,11 @@
     "id": "add-a-focused-commit-or-review-subagent",
     "title": "Add a focused commit or review subagent",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 4
+    },
     "topics": [
       "specification",
       "reviewing"
@@ -1123,6 +1317,11 @@
     "id": "rephrase-negative-rules-positively",
     "title": "Rephrase negative rules positively",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 3,
+      "ease": 5
+    },
     "topics": [
       "specification"
     ],
@@ -1140,6 +1339,11 @@
     "id": "prefer-diverse-few-shot-examples-over-perfect-labels",
     "title": "Prefer diverse few-shot examples over perfect labels",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 3,
+      "ease": 4
+    },
     "topics": [
       "specification"
     ],
@@ -1158,6 +1362,11 @@
     "id": "split-unknowns-from-assumptions-in-specs",
     "title": "Split unknowns from assumptions in specs",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 5
+    },
     "topics": [
       "specification"
     ],
@@ -1176,6 +1385,11 @@
     "id": "groom-memory-files-monthly",
     "title": "Groom memory files monthly",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 3,
+      "ease": 5
+    },
     "topics": [
       "specification"
     ],
@@ -1197,6 +1411,11 @@
     "id": "add-a-candour-ground-rule",
     "title": "Add a candour ground rule",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 2,
+      "ease": 5
+    },
     "topics": [
       "specification"
     ],
@@ -1215,6 +1434,11 @@
     "id": "try-autocomplete-before-agents-for-novel-code",
     "title": "Try autocomplete before agents for novel code",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "specification"
     ],
@@ -1234,6 +1458,11 @@
     "id": "have-agents-write-scripts-for-deterministic-work",
     "title": "Have agents write scripts for deterministic work",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 5
+    },
     "topics": [
       "specification"
     ],
@@ -1252,6 +1481,11 @@
     "id": "match-spec-rigour-to-how-long-the-system-lives",
     "title": "Match spec rigour to how long the system lives",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 1,
+      "ease": 3
+    },
     "topics": [
       "specification"
     ],
@@ -1272,6 +1506,11 @@
     "id": "compare-whole-module-context-with-retrieval",
     "title": "Compare whole-module context with retrieval",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 3,
+      "ease": 4
+    },
     "topics": [
       "specification"
     ],
@@ -1292,6 +1531,11 @@
     "id": "keep-one-agentsmd-and-point-other-tool-files-at-it",
     "title": "Keep one AGENTS.md and point other tool files at it",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 2,
+      "ease": 5
+    },
     "topics": [
       "specification"
     ],
@@ -1310,6 +1554,11 @@
     "id": "sort-context-into-global-local-and-ambient",
     "title": "Sort context into global, local and ambient",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 2,
+      "ease": 4
+    },
     "topics": [
       "specification"
     ],
@@ -1332,6 +1581,11 @@
     "id": "restart-the-session-when-output-degrades",
     "title": "Restart the session when output degrades",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 3,
+      "ease": 5
+    },
     "topics": [
       "specification"
     ],
@@ -1353,6 +1607,11 @@
     "id": "recover-the-spec-after-the-first-working-version",
     "title": "Recover the spec after the first working version",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 3,
+      "ease": 3
+    },
     "topics": [
       "specification"
     ],
@@ -1372,6 +1631,11 @@
     "id": "measure-how-much-of-an-agent-spec-is-code",
     "title": "Measure how much of an agent spec is code",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 1,
+      "ease": 5
+    },
     "topics": [
       "specification"
     ],
@@ -1390,6 +1654,11 @@
     "id": "grant-agent-autonomy-only-on-loosely-defined-work",
     "title": "Grant agent autonomy only on loosely defined work",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 1,
+      "ease": 4
+    },
     "topics": [
       "specification"
     ],
@@ -1408,6 +1677,11 @@
     "id": "scale-the-spec-workflow-to-the-size-of-the-problem",
     "title": "Scale the spec workflow to the size of the problem",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 5
+    },
     "topics": [
       "specification"
     ],
@@ -1426,6 +1700,11 @@
     "id": "make-the-context-file-a-short-index-over-a-docs-directory",
     "title": "Make the context file a short index over a docs directory",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 4
+    },
     "topics": [
       "specification"
     ],
@@ -1444,6 +1723,11 @@
     "id": "ground-agents-in-a-company-context-graph",
     "title": "Ground agents in a company context graph",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 1
+    },
     "topics": [
       "specification"
     ],
@@ -1462,6 +1746,11 @@
     "id": "call-clis-from-skills-instead-of-mcp-tool-lists",
     "title": "Call CLIs from skills instead of MCP tool lists",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 4
+    },
     "topics": [
       "specification"
     ],
@@ -1502,6 +1791,11 @@
     "id": "route-review-by-blast-radius",
     "title": "Send risky PRs to people, the rest to AI review",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 3,
+      "ease": 3
+    },
     "topics": [
       "reviewing",
       "security"
@@ -1527,6 +1821,11 @@
     "id": "add-an-intake-gate-to-the-agent-pr-template",
     "title": "Add an intake gate to the agent PR template",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 4
+    },
     "topics": [
       "reviewing"
     ],
@@ -1546,6 +1845,11 @@
     "id": "slice-big-agent-branches-for-review",
     "title": "Slice big agent branches for review",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 3,
+      "ease": 4
+    },
     "topics": [
       "reviewing"
     ],
@@ -1566,6 +1870,11 @@
     "id": "review-plans-instead-of-diffs",
     "title": "Review plans instead of diffs",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "reviewing",
       "specification"
@@ -1589,6 +1898,11 @@
     "id": "run-two-ai-reviewers-in-parallel",
     "title": "Run two AI reviewers in parallel",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 4,
+      "ease": 3
+    },
     "topics": [
       "reviewing"
     ],
@@ -1609,6 +1923,11 @@
     "id": "show-only-high-confidence-ai-review-comments",
     "title": "Show only high-confidence AI review comments",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 4,
+      "ease": 4
+    },
     "topics": [
       "reviewing"
     ],
@@ -1630,6 +1949,11 @@
     "id": "phase-in-deterministic-gates",
     "title": "Phase in deterministic gates",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "reviewing"
     ],
@@ -1651,6 +1975,11 @@
     "id": "write-a-review-policy",
     "title": "Write a review policy",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 4
+    },
     "topics": [
       "reviewing"
     ],
@@ -1670,6 +1999,11 @@
     "id": "set-explicit-rejection-criteria",
     "title": "Set explicit rejection criteria",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 1,
+      "ease": 2
+    },
     "topics": [
       "reviewing",
       "understanding"
@@ -1691,6 +2025,11 @@
     "id": "add-a-simplification-pass-before-review",
     "title": "Add a simplification pass before review",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 1,
+      "ease": 4
+    },
     "topics": [
       "reviewing"
     ],
@@ -1709,6 +2048,11 @@
     "id": "try-qa-instead-of-line-by-line-review-on-an-internal-tool",
     "title": "Try QA instead of line-by-line review on an internal tool",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 1,
+      "ease": 3
+    },
     "topics": [
       "reviewing",
       "testing"
@@ -1728,6 +2072,11 @@
     "id": "match-review-depth-to-task-uncertainty",
     "title": "Match review depth to task uncertainty",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 3,
+      "ease": 3
+    },
     "topics": [
       "reviewing"
     ],
@@ -1748,6 +2097,11 @@
     "id": "turn-repeated-review-findings-into-agent-skills",
     "title": "Turn repeated review findings into agent skills",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 3,
+      "ease": 4
+    },
     "topics": [
       "reviewing",
       "specification"
@@ -1771,6 +2125,11 @@
     "id": "set-how-much-agent-code-is-read-by-risk-tolerance",
     "title": "Set how much agent code is read by risk tolerance",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 2,
+      "ease": 2
+    },
     "topics": [
       "reviewing",
       "understanding",
@@ -1796,6 +2155,11 @@
     "id": "give-reviewers-time-and-authority-to-reject",
     "title": "Give reviewers time and authority to reject",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 1,
+      "ease": 2
+    },
     "topics": [
       "reviewing",
       "teamwork"
@@ -1817,6 +2181,11 @@
     "id": "check-ai-approved-prs-by-running-them",
     "title": "Check AI-approved PRs by running them",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 1,
+      "ease": 4
+    },
     "topics": [
       "reviewing",
       "testing"
@@ -1836,6 +2205,11 @@
     "id": "cap-ai-review-at-three-rounds",
     "title": "Cap AI review at three rounds",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 2,
+      "ease": 4
+    },
     "topics": [
       "reviewing",
       "looping"
@@ -1855,6 +2229,11 @@
     "id": "score-the-ai-reviewer-on-past-incidents",
     "title": "Score the AI reviewer on past incidents",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "reviewing",
       "measuring"
@@ -1875,11 +2254,16 @@
     "id": "review-a-checked-spec-instead-of-the-code",
     "title": "Review a checked spec instead of the code",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 3,
+      "ease": 2
+    },
     "topics": [
       "reviewing",
       "testing"
     ],
-    "summary": "On 10 configuration or infrastructure changes, approve a tool-checked list of what must and must not change, then read the code anyway and log what the list missed. The risk sits in what the list leaves open.",
+    "summary": "On 10 configuration or infrastructure changes, approve a tool-checked list of what must and must not change, then read the code anyway and log what the list missed. The risk sits in what the list leaves open. Ask whether each assumption is needed; agents add convenient ones that no check flags.",
     "signals": [
       "Defects the list missed but code review caught",
       "Minutes on the list vs minutes on the code",
@@ -1888,15 +2272,21 @@
     "evidence": [
       "astrogator-uiuc-and-ibm",
       "anthropic-and-theorem-formal-verification",
-      "lavaee-philipose-pdd-kit-2026"
+      "lavaee-philipose-pdd-kit-2026",
+      "weber-arxiv-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-12-09T13:20:00Z"
+    "updated": "2026-12-29T13:55:00Z"
   },
   {
     "id": "give-the-ai-reviewer-repo-access-and-test-execution",
     "title": "Give the AI reviewer repo access and test execution",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "reviewing"
     ],
@@ -1932,10 +2322,11 @@
       "zhu-et-al-emnlp-2026",
       "owasp-ai-agent-security-cheat-sheet",
       "owasp-llm-top-10-2026",
-      "al-hasan-biswas-ase-2026"
+      "al-hasan-biswas-ase-2026",
+      "balasingam-arxiv-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-12-04T13:58:00Z"
+    "updated": "2026-12-29T13:55:00Z"
   },
   {
     "id": "remove-one-leg-of-the-lethal-trifecta",
@@ -2255,15 +2646,21 @@
       "krishna-et-al-preprint",
       "mcptox-wang-et-al",
       "zhu-et-al-emnlp-2026",
-      "chen-et-al-securevibebench-2026"
+      "chen-et-al-securevibebench-2026",
+      "brombacher-veracode-genai-security-update-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-12T01:31:00Z"
+    "updated": "2026-12-29T13:55:00Z"
   },
   {
     "id": "track-defects-and-rework-to-catch-quality-erosion",
     "title": "Track defects and rework to catch quality erosion",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 3,
+      "ease": 2
+    },
     "topics": [
       "security",
       "measuring",
@@ -2290,6 +2687,11 @@
     "id": "red-team-our-agents-with-seeded-injections",
     "title": "Red-team our agents with seeded injections",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 2,
+      "ease": 2
+    },
     "topics": [
       "security"
     ],
@@ -2309,6 +2711,11 @@
     "id": "test-the-harness-against-a-poisoned-mcp-server",
     "title": "Test the harness against a poisoned MCP server",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 2
+    },
     "topics": [
       "security"
     ],
@@ -2327,6 +2734,11 @@
     "id": "log-and-flag-every-package-agents-add",
     "title": "Log and flag every package agents add",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 3,
+      "ease": 4
+    },
     "topics": [
       "security"
     ],
@@ -2345,6 +2757,11 @@
     "id": "intercept-package-installs-against-a-malware-feed",
     "title": "Intercept package installs against a malware feed",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "security"
     ],
@@ -2364,6 +2781,11 @@
     "id": "compare-defects-by-provenance",
     "title": "Compare defects by provenance",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 3,
+      "ease": 3
+    },
     "topics": [
       "security",
       "measuring"
@@ -2386,6 +2808,11 @@
     "id": "tier-agent-autonomy-by-alert-severity",
     "title": "Tier agent autonomy by alert severity",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 2
+    },
     "topics": [
       "security"
     ],
@@ -2393,20 +2820,27 @@
     "signals": [
       "Agent diagnoses the on-call engineer confirmed as correct",
       "Write actions attempted by the diagnosis agent (should be zero)",
-      "Pages the agent called noise that a person later had to act on"
+      "Pages the agent called noise that a person later had to act on",
+      "Auto-closed alerts a person would have kept open, from a sample"
     ],
     "evidence": [
       "anthropic-ai-native-sdlc-playbook",
       "augmented-coding-patterns-catalog",
-      "lesse-pragmatic-engineer-podcast-2026"
+      "lesse-pragmatic-engineer-podcast-2026",
+      "kairu-shumba-arxiv-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-26T12:20:00Z"
+    "updated": "2026-12-29T13:55:00Z"
   },
   {
     "id": "run-scheduled-ai-security-scans-on-one-service",
     "title": "Run scheduled AI security scans on one service",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 1,
+      "ease": 3
+    },
     "topics": [
       "security"
     ],
@@ -2423,6 +2857,11 @@
     "id": "separate-planning-from-untrusted-data-in-one-agent",
     "title": "Separate planning from untrusted data in one agent",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 4,
+      "ease": 1
+    },
     "topics": [
       "security"
     ],
@@ -2442,6 +2881,11 @@
     "id": "compare-a-layered-filter-stack-with-tool-layer-enforcement",
     "title": "Compare a layered filter stack with tool-layer enforcement",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 2,
+      "ease": 2
+    },
     "topics": [
       "security"
     ],
@@ -2460,6 +2904,11 @@
     "id": "name-a-checker-before-agent-output-drives-a-decision",
     "title": "Name a checker before agent output drives a decision",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 1,
+      "ease": 5
+    },
     "topics": [
       "security"
     ],
@@ -2480,6 +2929,11 @@
     "id": "measure-patch-to-deploy-time-in-hours",
     "title": "Measure patch-to-deploy time in hours",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 3,
+      "ease": 2
+    },
     "topics": [
       "security"
     ],
@@ -2500,6 +2954,11 @@
     "id": "give-ai-vulnerability-scans-a-written-threat-model",
     "title": "Give AI vulnerability scans a written threat model",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "security"
     ],
@@ -2510,15 +2969,21 @@
     ],
     "evidence": [
       "anthropic-using-llms-to-secure-source-code",
-      "trail-of-bits-patching-playbook-2026"
+      "trail-of-bits-patching-playbook-2026",
+      "cherny-how-i-use-claude-code-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-12-18T15:22:00Z"
+    "updated": "2026-12-29T13:55:00Z"
   },
   {
     "id": "log-what-platform-security-checks-catch-on-agent-prs",
     "title": "Log what platform security checks catch on agent PRs",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 2,
+      "ease": 2
+    },
     "topics": [
       "security",
       "reviewing"
@@ -2659,6 +3124,11 @@
     "id": "dont-have-an-agent-run-tdd-alone-on-a-clear-spec",
     "title": "Compare agent-run TDD with spec tests on a clear spec",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 3,
+      "ease": 3
+    },
     "topics": [
       "testing",
       "looping",
@@ -2686,6 +3156,11 @@
     "id": "give-the-agent-test-impact-context-not-a-tdd-procedure",
     "title": "Give the agent test-impact context, not a TDD procedure",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 3,
+      "ease": 3
+    },
     "topics": [
       "testing",
       "specification"
@@ -2706,6 +3181,11 @@
     "id": "re-test-the-supplied-tests-benefit-on-current-models",
     "title": "Re-test the supplied-tests benefit on current models",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 4,
+      "ease": 4
+    },
     "topics": [
       "testing"
     ],
@@ -2726,6 +3206,11 @@
     "id": "try-agent-tdd-on-real-vague-tickets",
     "title": "Try agent TDD on real, vague tickets",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "testing"
     ],
@@ -2749,6 +3234,11 @@
     "id": "compare-who-writes-acceptance-tests",
     "title": "Compare who writes acceptance tests",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "testing",
       "reviewing"
@@ -2770,6 +3260,11 @@
     "id": "compare-acceptance-level-and-unit-level-specs",
     "title": "Compare acceptance-level and unit-level specs",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 2,
+      "ease": 2
+    },
     "topics": [
       "testing"
     ],
@@ -2791,6 +3286,11 @@
     "id": "try-human-enforced-tdd-on-one-critical-module",
     "title": "Try human-enforced TDD on one critical module",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 2
+    },
     "topics": [
       "testing",
       "delivery"
@@ -2812,6 +3312,11 @@
     "id": "run-diff-scoped-mutation-testing-as-a-ci-warning",
     "title": "Run diff-scoped mutation testing as a CI warning",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 3,
+      "ease": 3
+    },
     "topics": [
       "testing"
     ],
@@ -2835,6 +3340,11 @@
     "id": "flag-weakened-tests-in-agent-prs",
     "title": "Flag weakened tests in agent PRs",
     "ring": "trial",
+    "score": {
+      "payoff": 5,
+      "odds": 3,
+      "ease": 4
+    },
     "topics": [
       "testing",
       "security"
@@ -2859,6 +3369,11 @@
     "id": "try-hard-to-fake-test-formats-in-one-module",
     "title": "Try hard-to-fake test formats in one module",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "testing",
       "reviewing"
@@ -2882,6 +3397,11 @@
     "id": "add-fix-it-guidance-to-lint-messages",
     "title": "Add fix-it guidance to lint messages",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 3,
+      "ease": 5
+    },
     "topics": [
       "testing",
       "specification"
@@ -2903,6 +3423,11 @@
     "id": "separate-test-writing-from-code-writing",
     "title": "Separate test-writing from code-writing",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "testing"
     ],
@@ -2924,6 +3449,11 @@
     "id": "attach-evidence-of-what-ran-to-green-results",
     "title": "Attach evidence of what ran to green results",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 3,
+      "ease": 3
+    },
     "topics": [
       "testing",
       "reviewing"
@@ -2944,6 +3474,11 @@
     "id": "have-a-second-model-in-a-fresh-context-write-tests",
     "title": "Have a second model in a fresh context write tests",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 3,
+      "ease": 3
+    },
     "topics": [
       "testing"
     ],
@@ -3020,6 +3555,11 @@
     "id": "keep-people-hands-on-with-ai-off-sessions",
     "title": "Keep people hands-on with AI-off sessions",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 3,
+      "ease": 1
+    },
     "topics": [
       "understanding"
     ],
@@ -3080,6 +3620,11 @@
     "id": "name-one-human-who-can-explain-each-agent-pr",
     "title": "Name one human who can explain each agent PR",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 1,
+      "ease": 4
+    },
     "topics": [
       "understanding",
       "reviewing"
@@ -3101,6 +3646,11 @@
     "id": "quiz-authors-on-agent-diffs",
     "title": "Quiz authors on agent diffs",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "understanding",
       "reviewing"
@@ -3121,6 +3671,11 @@
     "id": "hand-write-commit-messages-and-why-comments",
     "title": "Hand-write commit messages and why-comments",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 3,
+      "ease": 3
+    },
     "topics": [
       "understanding"
     ],
@@ -3142,6 +3697,11 @@
     "id": "keep-an-adr-per-agent-built-feature",
     "title": "Keep an ADR per agent-built feature",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 2
+    },
     "topics": [
       "understanding"
     ],
@@ -3163,6 +3723,11 @@
     "id": "compare-mobbing-with-an-agent-against-solo-work-plus-review",
     "title": "Compare mobbing with an agent against solo work plus review",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 2,
+      "ease": 2
+    },
     "topics": [
       "teamwork",
       "understanding"
@@ -3185,6 +3750,11 @@
     "id": "pair-juniors-with-seniors-on-agent-assisted-work",
     "title": "Pair juniors with seniors on agent-assisted work",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 1
+    },
     "topics": [
       "teamwork",
       "understanding"
@@ -3205,6 +3775,11 @@
     "id": "run-a-quarterly-explain-this-service-check",
     "title": "Run a quarterly \"explain this service\" check",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 2
+    },
     "topics": [
       "understanding",
       "teamwork"
@@ -3226,6 +3801,11 @@
     "id": "audit-shared-agent-context-with-planted-probes",
     "title": "Audit shared agent context with planted probes",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 3,
+      "ease": 3
+    },
     "topics": [
       "understanding",
       "security"
@@ -3246,6 +3826,11 @@
     "id": "pilot-a-shared-what-worked-memory-against-a-baseline",
     "title": "Pilot a shared \"what worked\" memory against a baseline",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 2,
+      "ease": 2
+    },
     "topics": [
       "understanding"
     ],
@@ -3264,6 +3849,11 @@
     "id": "compare-a-human-review-queue-with-newest-write-wins-for-memo",
     "title": "Compare a human review queue with newest-write-wins for memory conflicts",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 1,
+      "ease": 3
+    },
     "topics": [
       "understanding"
     ],
@@ -3283,6 +3873,11 @@
     "id": "re-implement-business-critical-agent-fixes-by-hand",
     "title": "Re-implement business-critical agent fixes by hand",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 1,
+      "ease": 2
+    },
     "topics": [
       "understanding",
       "reviewing"
@@ -3302,6 +3897,11 @@
     "id": "test-whether-diagrams-or-generated-pages-help-understanding",
     "title": "Test whether diagrams or generated pages help understanding",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "understanding"
     ],
@@ -3321,6 +3921,11 @@
     "id": "write-a-handoff-note-at-each-session-boundary",
     "title": "Write a handoff note at each session boundary",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 3,
+      "ease": 4
+    },
     "topics": [
       "understanding",
       "specification",
@@ -3342,6 +3947,11 @@
     "id": "use-a-read-only-agent-to-build-incident-timelines",
     "title": "Use a read-only agent to build incident timelines",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "understanding"
     ],
@@ -3361,6 +3971,11 @@
     "id": "show-shared-memory-only-when-every-source-behind-it-is-reada",
     "title": "Show shared memory only when every source behind it is readable",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 3,
+      "ease": 2
+    },
     "topics": [
       "understanding",
       "security"
@@ -3381,6 +3996,11 @@
     "id": "compare-a-file-based-memory-with-a-memory-service",
     "title": "Compare a file-based memory with a memory service",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "understanding"
     ],
@@ -3405,6 +4025,11 @@
     "id": "test-on-demand-explainers-against-reading-diffs",
     "title": "Test on-demand explainers against reading diffs",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 1,
+      "ease": 2
+    },
     "topics": [
       "understanding",
       "reviewing"
@@ -3424,6 +4049,11 @@
     "id": "explain-a-change-in-plain-words-before-approving-it",
     "title": "Explain a change in plain words before approving it",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 4
+    },
     "topics": [
       "understanding",
       "reviewing"
@@ -3488,6 +4118,11 @@
     "id": "have-the-agent-restate-the-plan-and-object-before-coding",
     "title": "Have the agent restate the plan and object before coding",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 5
+    },
     "topics": [
       "delivery"
     ],
@@ -3507,6 +4142,11 @@
     "id": "spend-freed-time-with-users",
     "title": "Spend freed time with users",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 1,
+      "ease": 2
+    },
     "topics": [
       "delivery"
     ],
@@ -3526,6 +4166,11 @@
     "id": "prototype-requests-cheaply-for-a-user-cohort",
     "title": "Prototype requests cheaply for a user cohort",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "delivery"
     ],
@@ -3546,6 +4191,11 @@
     "id": "try-acceptance-tests-as-the-main-guardrail",
     "title": "Try acceptance tests as the main guardrail",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 2
+    },
     "topics": [
       "delivery",
       "testing"
@@ -3567,6 +4217,11 @@
     "id": "split-the-largest-files-with-human-chosen-refactorings",
     "title": "Split the largest files with human-chosen refactorings",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 3,
+      "ease": 3
+    },
     "topics": [
       "delivery"
     ],
@@ -3576,15 +4231,21 @@
       "Agent tasks in those files passing CI first time, before vs after"
     ],
     "evidence": [
-      "fowler-site-refactoring-economic-benefit"
+      "fowler-site-refactoring-economic-benefit",
+      "chen-et-al-nanolize-arxiv-2026"
     ],
     "added": "2026-11-04T12:44:42Z",
-    "updated": "2026-11-03T17:17:00Z"
+    "updated": "2026-12-29T13:55:00Z"
   },
   {
     "id": "track-features-shipped-vs-used",
     "title": "Track features shipped vs used",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 1,
+      "ease": 2
+    },
     "topics": [
       "delivery",
       "measuring"
@@ -3605,6 +4266,11 @@
     "id": "spike-throwaway-designs-before-committing",
     "title": "Spike throwaway designs before committing",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "delivery"
     ],
@@ -3624,6 +4290,11 @@
     "id": "steer-agents-with-named-methods-and-a-system-metaphor",
     "title": "Steer agents with named methods and a system metaphor",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 1,
+      "ease": 4
+    },
     "topics": [
       "delivery",
       "specification"
@@ -3643,6 +4314,11 @@
     "id": "cap-agent-heavy-work-per-day",
     "title": "Cap agent-heavy work per day",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 1,
+      "ease": 3
+    },
     "topics": [
       "delivery"
     ],
@@ -3662,6 +4338,11 @@
     "id": "try-flags-and-staged-rollout-in-place-of-unit-tests-on-one-s",
     "title": "Try flags and staged rollout in place of unit tests on one service",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 2,
+      "ease": 1
+    },
     "topics": [
       "delivery",
       "testing"
@@ -3682,6 +4363,11 @@
     "id": "compare-solo-ai-human-pair-with-ai-and-human-only-pairing",
     "title": "Compare solo-AI, human-pair-with-AI and human-only pairing",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 3,
+      "ease": 3
+    },
     "topics": [
       "teamwork"
     ],
@@ -3705,6 +4391,11 @@
     "id": "lead-ai-rollout-with-enthusiasts-and-a-few-principles",
     "title": "Lead AI rollout with enthusiasts and a few principles",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 1,
+      "ease": 2
+    },
     "topics": [
       "teamwork",
       "delivery"
@@ -3887,6 +4578,11 @@
     "id": "write-a-test-list-before-the-first-test",
     "title": "Write a test list before the first test",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 3,
+      "ease": 5
+    },
     "topics": [
       "testing",
       "specification"
@@ -3912,6 +4608,11 @@
     "id": "write-prompts-silently-together-before-a-mob-sends-them",
     "title": "Write prompts silently together before a mob sends them",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 2,
+      "ease": 4
+    },
     "topics": [
       "teamwork",
       "specification"
@@ -3932,6 +4633,11 @@
     "id": "name-the-prompting-patterns-in-a-short-retro",
     "title": "Name the prompting patterns in a short retro",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 2,
+      "ease": 5
+    },
     "topics": [
       "teamwork",
       "understanding"
@@ -3952,6 +4658,11 @@
     "id": "compare-a-self-hosted-open-model-with-hosted-ones-on-your-own-tickets",
     "title": "Compare a self-hosted open model with hosted ones on your own tickets",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 1
+    },
     "topics": [
       "looping",
       "measuring"
@@ -3973,6 +4684,11 @@
     "id": "have-the-agent-write-the-contract-before-the-tests",
     "title": "Have the agent write the contract before the tests",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 4,
+      "ease": 4
+    },
     "topics": [
       "testing",
       "specification"
@@ -3993,6 +4709,11 @@
     "id": "ask-agents-to-update-affected-tests-not-only-add-new-ones",
     "title": "Ask agents to update affected tests, not only add new ones",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 3,
+      "ease": 5
+    },
     "topics": [
       "testing",
       "delivery"
@@ -4012,6 +4733,11 @@
     "id": "state-when-to-mock-in-the-agents-context-file",
     "title": "State when to mock in the agent's context file",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 2,
+      "ease": 5
+    },
     "topics": [
       "testing",
       "specification"
@@ -4032,6 +4758,11 @@
     "id": "keep-a-prompt-regression-suite-for-llm-features",
     "title": "Keep a prompt regression suite for LLM features",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 3,
+      "ease": 3
+    },
     "topics": [
       "testing",
       "measuring"
@@ -4042,15 +4773,21 @@
       "Behaviour changes users report after a model update"
     ],
     "evidence": [
-      "hasan-et-al-arxiv-2025"
+      "hasan-et-al-arxiv-2025",
+      "bamania-ai-evaluation-concepts-2026"
     ],
     "added": "2026-11-06T15:58:19Z",
-    "updated": "2026-11-06T15:45:00Z"
+    "updated": "2026-12-29T13:55:00Z"
   },
   {
     "id": "ask-the-ai-for-one-new-test-idea-at-a-time",
     "title": "Ask the AI for one new test idea at a time",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 4,
+      "ease": 5
+    },
     "topics": [
       "testing",
       "understanding"
@@ -4071,6 +4808,11 @@
     "id": "compare-agent-and-human-work-inside-each-repository",
     "title": "Compare agent and human work inside each repository",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 5,
+      "ease": 4
+    },
     "topics": [
       "measuring"
     ],
@@ -4081,15 +4823,21 @@
     ],
     "evidence": [
       "milanese-et-al-arxiv-2026",
-      "hamza-et-al-esem-2026"
+      "hamza-et-al-esem-2026",
+      "udrescu-et-al-arxiv-2026"
     ],
     "added": "2026-11-06T15:58:19Z",
-    "updated": "2026-11-19T11:44:00Z"
+    "updated": "2026-12-29T13:55:00Z"
   },
   {
     "id": "export-agent-telemetry-to-your-own-tracing-backend",
     "title": "Export agent telemetry to your own tracing backend",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 4
+    },
     "topics": [
       "measuring",
       "looping"
@@ -4111,6 +4859,11 @@
     "id": "check-memory-notes-against-session-logs",
     "title": "Check memory notes against session logs",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 4
+    },
     "topics": [
       "specification",
       "understanding"
@@ -4131,6 +4884,11 @@
     "id": "keep-search-beside-a-linked-knowledge-base",
     "title": "Keep search beside a linked knowledge base",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "specification"
     ],
@@ -4150,6 +4908,11 @@
     "id": "give-each-agent-its-own-page-in-shared-notes",
     "title": "Give each agent its own page in shared notes",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 2,
+      "ease": 4
+    },
     "topics": [
       "specification",
       "looping"
@@ -4170,6 +4933,11 @@
     "id": "coordinate-parallel-agents-through-numbered-plans",
     "title": "Coordinate parallel agents through numbered plans",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "looping",
       "teamwork"
@@ -4191,6 +4959,11 @@
     "id": "show-the-agents-reasoning-beside-the-diff",
     "title": "Show the agent's reasoning beside the diff",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "reviewing",
       "understanding"
@@ -4211,6 +4984,11 @@
     "id": "count-repeated-blind-approvals-in-agent-sessions",
     "title": "Count repeated blind approvals in agent sessions",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 3,
+      "ease": 5
+    },
     "topics": [
       "understanding",
       "reviewing"
@@ -4231,6 +5009,11 @@
     "id": "ask-why-a-change-exists-before-judging-how",
     "title": "Ask why a change exists before judging how",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 1,
+      "ease": 5
+    },
     "topics": [
       "reviewing",
       "teamwork"
@@ -4251,6 +5034,11 @@
     "id": "count-how-long-main-stays-red-when-agents-push",
     "title": "Count how long main stays red when agents push",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 4
+    },
     "topics": [
       "delivery",
       "testing"
@@ -4271,6 +5059,11 @@
     "id": "try-an-agent-built-fix-for-your-slowest-tool",
     "title": "Try an agent-built fix for your slowest tool",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 4
+    },
     "topics": [
       "delivery",
       "measuring"
@@ -4292,6 +5085,11 @@
     "id": "limit-browser-agents-to-the-sites-a-task-needs",
     "title": "Limit browser agents to the sites a task needs",
     "ring": "trial",
+    "score": {
+      "payoff": 5,
+      "odds": 3,
+      "ease": 4
+    },
     "topics": [
       "security"
     ],
@@ -4313,6 +5111,11 @@
     "id": "read-test-and-setup-files-before-an-agent-runs-them",
     "title": "Read test and setup files before an agent runs them",
     "ring": "trial",
+    "score": {
+      "payoff": 5,
+      "odds": 3,
+      "ease": 4
+    },
     "topics": [
       "security",
       "testing"
@@ -4333,6 +5136,11 @@
     "id": "review-rules-skills-and-context-files-from-outside-the-team",
     "title": "Review rules, skills and context files that come from outside the team",
     "ring": "trial",
+    "score": {
+      "payoff": 5,
+      "odds": 4,
+      "ease": 5
+    },
     "topics": [
       "security",
       "specification"
@@ -4354,6 +5162,11 @@
     "id": "replay-past-vulnerabilities-as-tests-on-agent-patches",
     "title": "Replay past vulnerabilities as tests on agent patches",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 3,
+      "ease": 3
+    },
     "topics": [
       "security",
       "testing"
@@ -4374,6 +5187,11 @@
     "id": "alternate-feature-work-with-a-tidying-step",
     "title": "Alternate feature work with a tidying step",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 1,
+      "ease": 2
+    },
     "topics": [
       "delivery"
     ],
@@ -4393,6 +5211,11 @@
     "id": "approve-command-patterns-never-commands-with-secrets-in-them",
     "title": "Approve command patterns, never commands with secrets in them",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 3,
+      "ease": 5
+    },
     "topics": [
       "security"
     ],
@@ -4412,6 +5235,11 @@
     "id": "scan-agent-folders-and-notes-for-secrets-including-passwords-in-commands",
     "title": "Scan agent folders and notes for secrets, passwords in commands included",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 3,
+      "ease": 4
+    },
     "topics": [
       "security"
     ],
@@ -4431,6 +5259,11 @@
     "id": "cap-agent-pr-size-and-have-authors-self-review-first",
     "title": "Cap agent PR size and have authors self-review first",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 3,
+      "ease": 2
+    },
     "topics": [
       "reviewing"
     ],
@@ -4451,6 +5284,11 @@
     "id": "check-agent-written-tests-against-the-real-system-first",
     "title": "Check agent-written tests against the real system first",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 3,
+      "ease": 2
+    },
     "topics": [
       "testing",
       "delivery"
@@ -4474,6 +5312,11 @@
     "id": "name-an-owner-before-a-non-engineers-agent-built-tool-goes-live",
     "title": "Name an owner before a non-engineer's agent-built tool goes live",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 2,
+      "ease": 4
+    },
     "topics": [
       "delivery",
       "understanding",
@@ -4499,6 +5342,11 @@
     "id": "review-agent-config-files-like-build-scripts",
     "title": "Review agent config files like build scripts",
     "ring": "trial",
+    "score": {
+      "payoff": 5,
+      "odds": 2,
+      "ease": 5
+    },
     "topics": [
       "security",
       "reviewing"
@@ -4520,6 +5368,11 @@
     "id": "re-approve-an-mcp-server-when-its-tool-definitions-change",
     "title": "Re-approve an MCP server when its tool definitions change",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "security"
     ],
@@ -4540,6 +5393,11 @@
     "id": "test-the-sandboxs-egress-and-the-stop-switch",
     "title": "Test the sandbox's egress and the stop switch",
     "ring": "trial",
+    "score": {
+      "payoff": 5,
+      "odds": 3,
+      "ease": 3
+    },
     "topics": [
       "security",
       "looping"
@@ -4563,6 +5421,11 @@
     "id": "keep-production-safeguards-on-in-test-and-evaluation-runs",
     "title": "Keep production safeguards on in test and evaluation runs",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "security",
       "testing"
@@ -4604,6 +5467,11 @@
     "id": "retest-key-tasks-with-reworded-inputs",
     "title": "Retest key tasks with reworded inputs",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 3,
+      "ease": 4
+    },
     "topics": [
       "measuring",
       "testing"
@@ -4624,6 +5492,11 @@
     "id": "keep-the-rules-that-judge-a-change-out-of-its-reach",
     "title": "Keep the rules that judge a change out of the change's reach",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 3,
+      "ease": 4
+    },
     "topics": [
       "reviewing",
       "security",
@@ -4646,6 +5519,11 @@
     "id": "stamp-each-commit-with-how-it-was-verified",
     "title": "Stamp each commit with how it was verified",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "reviewing",
       "measuring",
@@ -4667,6 +5545,11 @@
     "id": "trigger-checklist-items-from-what-the-diff-touches",
     "title": "Trigger checklist items from what the diff touches",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "reviewing",
       "delivery"
@@ -4686,6 +5569,11 @@
     "id": "track-how-authors-respond-to-ai-review-comments",
     "title": "Track how authors respond to AI review comments",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 3,
+      "ease": 4
+    },
     "topics": [
       "reviewing",
       "measuring"
@@ -4705,6 +5593,11 @@
     "id": "add-property-and-differential-tests-to-agent-work",
     "title": "Add property and differential tests to agent work",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 3,
+      "ease": 3
+    },
     "topics": [
       "testing"
     ],
@@ -4745,6 +5638,11 @@
     "id": "give-people-one-view-of-all-their-running-agents",
     "title": "Give people one view of all their running agents",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 4,
+      "ease": 2
+    },
     "topics": [
       "teamwork",
       "looping"
@@ -4766,6 +5664,11 @@
     "id": "ask-for-a-measured-number-on-performance-prs",
     "title": "Ask for a measured number on performance PRs",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 3,
+      "ease": 5
+    },
     "topics": [
       "delivery",
       "reviewing",
@@ -4786,6 +5689,11 @@
     "id": "give-coupled-logic-to-one-agent",
     "title": "Give coupled logic to one agent",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 4,
+      "ease": 5
+    },
     "topics": [
       "looping",
       "teamwork"
@@ -4843,6 +5751,11 @@
     "id": "try-an-input-the-assertion-should-reject-before-accepting-it",
     "title": "Try an input the assertion should reject before accepting it",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 3,
+      "ease": 5
+    },
     "topics": [
       "testing",
       "reviewing"
@@ -4863,6 +5776,11 @@
     "id": "test-an-ai-reviewers-fix-before-showing-its-objection",
     "title": "Test an AI reviewer's proposed fix before showing its objection",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 4,
+      "ease": 2
+    },
     "topics": [
       "reviewing",
       "testing"
@@ -4883,6 +5801,11 @@
     "id": "compare-a-minimal-agent-setup-with-your-full-one-on-your-own-tickets",
     "title": "Compare a minimal agent setup with your full one on your own tickets",
     "ring": "trial",
+    "score": {
+      "payoff": 5,
+      "odds": 5,
+      "ease": 3
+    },
     "topics": [
       "looping",
       "measuring"
@@ -4908,6 +5831,11 @@
     "id": "check-whether-agents-do-worse-in-your-messiest-modules",
     "title": "Check whether agents do worse in your messiest modules",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 3,
+      "ease": 3
+    },
     "topics": [
       "delivery",
       "measuring"
@@ -4932,6 +5860,11 @@
     "id": "write-tests-against-the-interface-you-would-keep",
     "title": "Write tests against the interface you would keep",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 1,
+      "ease": 5
+    },
     "topics": [
       "testing",
       "delivery"
@@ -4951,6 +5884,11 @@
     "id": "ask-who-will-maintain-a-new-dependency-before-adopting-it",
     "title": "Ask who will maintain a new dependency before adopting it",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 1,
+      "ease": 5
+    },
     "topics": [
       "security",
       "delivery"
@@ -4972,6 +5910,11 @@
     "id": "ask-developers-for-the-moments-they-chose-not-to-use-ai",
     "title": "Ask developers for the moments they chose not to use AI",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 2,
+      "ease": 4
+    },
     "topics": [
       "teamwork",
       "delivery"
@@ -4995,6 +5938,11 @@
     "id": "compare-agent-runs-with-and-without-scratch-test-files",
     "title": "Compare agent runs with and without scratch test files",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 4,
+      "ease": 5
+    },
     "topics": [
       "testing",
       "measuring",
@@ -5016,6 +5964,11 @@
     "id": "shadow-live-traffic-when-an-agent-rewrites-a-service",
     "title": "Shadow live traffic when an agent rewrites a service",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 3,
+      "ease": 2
+    },
     "topics": [
       "testing",
       "delivery",
@@ -5029,15 +5982,21 @@
     ],
     "evidence": [
       "anthropic-migrating-messages-api-to-rust-2026",
-      "lesse-pragmatic-engineer-podcast-2026"
+      "lesse-pragmatic-engineer-podcast-2026",
+      "chen-et-al-nanolize-arxiv-2026"
     ],
     "added": "2026-11-26T12:20:00Z",
-    "updated": "2026-11-26T12:20:00Z"
+    "updated": "2026-12-29T13:55:00Z"
   },
   {
     "id": "test-types-with-and-without-before-adding-them-for-agents",
     "title": "Test types with and without before adding them for agents",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "testing",
       "looping"
@@ -5058,6 +6017,11 @@
     "id": "check-the-agent-actually-sees-your-in-session-checks",
     "title": "Check the agent actually sees your in-session checks",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 2,
+      "ease": 5
+    },
     "topics": [
       "looping",
       "testing"
@@ -5078,6 +6042,11 @@
     "id": "replay-real-tasks-with-and-without-a-skill-before-keeping-it",
     "title": "Replay real tasks with and without a skill before keeping it",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 4,
+      "ease": 3
+    },
     "topics": [
       "specification",
       "measuring"
@@ -5101,6 +6070,11 @@
     "id": "measure-cost-per-skill-call-and-trim-the-costliest",
     "title": "Measure cost per skill call and trim the costliest",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "measuring",
       "looping"
@@ -5121,6 +6095,11 @@
     "id": "let-agents-file-bug-reports-against-skills-and-tools",
     "title": "Let agents file bug reports against skills and tools",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 4
+    },
     "topics": [
       "looping",
       "measuring"
@@ -5142,6 +6121,11 @@
     "id": "track-duplication-and-consolidation-alongside-output",
     "title": "Track duplication and consolidation alongside output",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "measuring",
       "delivery"
@@ -5163,6 +6147,11 @@
     "id": "treat-broad-catch-blocks-and-silent-fallbacks-as-review-smells",
     "title": "Treat broad catch blocks and silent fallbacks as review smells",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 5
+    },
     "topics": [
       "reviewing",
       "testing"
@@ -5183,6 +6172,11 @@
     "id": "write-a-worked-example-for-each-open-question-in-the-spec",
     "title": "Write a worked example for each open question in the spec",
     "ring": "trial",
+    "score": {
+      "payoff": 5,
+      "odds": 4,
+      "ease": 5
+    },
     "topics": [
       "specification",
       "testing"
@@ -5204,6 +6198,11 @@
     "id": "check-whether-a-separate-refactoring-agent-simplifies-code",
     "title": "Check whether a separate refactoring agent simplifies code or just adds it",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 4,
+      "ease": 4
+    },
     "topics": [
       "testing",
       "looping",
@@ -5225,6 +6224,11 @@
     "id": "keep-a-backlog-for-the-agent-setup-beside-the-product-backlog",
     "title": "Keep a backlog for the agent setup beside the product backlog",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 4
+    },
     "topics": [
       "looping",
       "delivery"
@@ -5245,6 +6249,11 @@
     "id": "check-that-something-ran-after-the-agents-last-edit",
     "title": "Check that something ran after the agent's last edit",
     "ring": "trial",
+    "score": {
+      "payoff": 5,
+      "odds": 4,
+      "ease": 5
+    },
     "topics": [
       "testing",
       "looping"
@@ -5266,11 +6275,16 @@
     "id": "beat-a-single-call-baseline-before-adding-agents",
     "title": "Beat a single-call baseline before adding agents",
     "ring": "trial",
+    "score": {
+      "payoff": 5,
+      "odds": 5,
+      "ease": 4
+    },
     "topics": [
       "looping",
       "measuring"
     ],
-    "summary": "Before you build a multi-agent workflow, measure one direct model call on the same task, and add agents only where they beat it on results per unit of cost. Keep the order of steps in code: letting a model pick the next agent cost far more for the same quality.",
+    "summary": "Before you build a multi-agent workflow, measure one direct model call on the same task, and add agents only where they beat it on results per unit of cost. Keep the order of steps in code: letting a model pick the next agent cost far more for the same quality. Give the plain version the same tries and budget, or any added step will look good.",
     "signals": [
       "Agent workflows in production with no recorded single-call baseline",
       "Tokens and run time per accepted result, by workflow"
@@ -5278,15 +6292,23 @@
     "evidence": [
       "astekin-et-al-arxiv-2026",
       "de-oliveira-et-al-emse-2026",
-      "sarkis-fold-subagents-into-main-loop-2026"
+      "sarkis-fold-subagents-into-main-loop-2026",
+      "yin-et-al-arxiv-2025",
+      "gu-et-al-arxiv-2026",
+      "nam-et-al-arxiv-2026"
     ],
     "added": "2026-12-04T13:58:00Z",
-    "updated": "2026-12-09T13:20:00Z"
+    "updated": "2026-12-29T13:55:00Z"
   },
   {
     "id": "have-an-agent-exercise-each-pr-on-staging-and-show-what-it-did",
     "title": "Have an agent exercise each PR on staging and show what it did",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "reviewing",
       "testing"
@@ -5308,6 +6330,11 @@
     "id": "show-the-agent-its-real-time-and-token-limits",
     "title": "Show the agent its real time and token limits",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 2,
+      "ease": 4
+    },
     "topics": [
       "looping",
       "measuring"
@@ -5348,6 +6375,11 @@
     "id": "batch-about-10-failed-runs-before-changing-the-agent-setup",
     "title": "Batch about 10 failed runs before changing the agent setup",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "looping",
       "measuring"
@@ -5369,6 +6401,11 @@
     "id": "keep-the-teams-agent-setup-in-reviewed-files-in-the-repo",
     "title": "Keep the team's agent setup in reviewed files in the repo",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 4
+    },
     "topics": [
       "looping",
       "delivery"
@@ -5391,6 +6428,11 @@
     "id": "cap-each-agent-loops-open-prs",
     "title": "Cap each agent loop's open PRs",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 5
+    },
     "topics": [
       "looping",
       "reviewing"
@@ -5411,6 +6453,11 @@
     "id": "have-a-fresh-agent-describe-the-pr-from-the-diff-alone",
     "title": "Have a fresh agent describe the PR from the diff alone",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "reviewing",
       "looping"
@@ -5431,6 +6478,11 @@
     "id": "check-agent-built-web-pages-for-what-agents-usually-skip",
     "title": "Check agent-built web pages for what agents usually skip",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 3,
+      "ease": 4
+    },
     "topics": [
       "testing",
       "reviewing",
@@ -5454,6 +6506,11 @@
     "id": "track-how-much-agent-input-comes-from-the-prompt-cache",
     "title": "Track how much agent input comes from the prompt cache",
     "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 4,
+      "ease": 4
+    },
     "topics": [
       "measuring",
       "looping"
@@ -5496,6 +6553,11 @@
     "id": "prove-an-agents-fix-on-the-old-fixed-and-reverted-code",
     "title": "Prove an agent's fix on the old, fixed and reverted code",
     "ring": "trial",
+    "score": {
+      "payoff": 5,
+      "odds": 3,
+      "ease": 3
+    },
     "topics": [
       "testing",
       "reviewing",
@@ -5520,6 +6582,11 @@
     "id": "write-down-what-counts-as-a-regression-before-agents-hunt-for-them",
     "title": "Write down what counts as a regression before agents hunt for them",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 3,
+      "ease": 4
+    },
     "topics": [
       "reviewing",
       "testing",
@@ -5543,6 +6610,11 @@
     "id": "let-reversal-cost-decide-who-approves-a-decision",
     "title": "Let reversal cost decide who approves a decision",
     "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 2,
+      "ease": 3
+    },
     "topics": [
       "delivery",
       "understanding"
@@ -5563,6 +6635,11 @@
     "id": "check-each-month-what-your-agent-plan-actually-buys",
     "title": "Check each month what your agent plan actually buys",
     "ring": "trial",
+    "score": {
+      "payoff": 2,
+      "odds": 1,
+      "ease": 4
+    },
     "topics": [
       "measuring",
       "security"
@@ -5578,5 +6655,153 @@
     ],
     "added": "2026-12-18T23:43:00Z",
     "updated": "2026-12-18T23:43:00Z"
+  },
+  {
+    "id": "stop-an-agent-on-measured-progress-not-on-its-word",
+    "title": "Stop an agent on measured progress, not on its word",
+    "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 5,
+      "ease": 5
+    },
+    "topics": [
+      "looping",
+      "testing"
+    ],
+    "summary": "For work you can count, such as covering untested branches, start a new round with the same prompt until two rounds in a row add almost nothing. Agents often say they are finished early, and simply asking again recovers most of what they left.",
+    "signals": [
+      "Gain per round on the measure, such as newly covered branches",
+      "Runs the agent called finished where another round still added something",
+      "Spend per round next to what it added"
+    ],
+    "evidence": [
+      "gu-et-al-arxiv-2026",
+      "nam-et-al-arxiv-2026"
+    ],
+    "added": "2026-12-29T13:55:00Z",
+    "updated": "2026-12-29T13:55:00Z"
+  },
+  {
+    "id": "triage-the-failing-tests-an-agent-throws-away",
+    "title": "Triage the failing tests an agent throws away",
+    "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 4,
+      "ease": 4
+    },
+    "topics": [
+      "testing"
+    ],
+    "summary": "When an agent writes tests to raise coverage, keep the failing runs it discards and look through them before deleting. Agents drop tests that fail, and those can be the ones that found a real bug.",
+    "signals": [
+      "Failing tests the agent deleted or rewrote in a session",
+      "Discarded failures that turned out to be real bugs",
+      "Triage minutes per real bug"
+    ],
+    "evidence": [
+      "nam-et-al-arxiv-2026"
+    ],
+    "added": "2026-12-29T13:55:00Z",
+    "updated": "2026-12-29T13:55:00Z"
+  },
+  {
+    "id": "gather-the-context-for-an-ai-review-before-it-starts",
+    "title": "Gather the context for an AI review before it starts",
+    "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 4,
+      "ease": 3
+    },
+    "topics": [
+      "reviewing"
+    ],
+    "summary": "Have a script collect the diff, nearby code, definitions, uses and tests, then allow the AI reviewer one round of follow-up searches. Open-ended searching costs far more and mostly finds nothing new in later rounds, though it may still catch more issues.",
+    "signals": [
+      "Tokens per reviewed PR, gathered up front versus open-ended",
+      "Accepted findings per PR, per setup",
+      "Reviewer searches that return nothing new"
+    ],
+    "evidence": [
+      "he-et-al-flashcodereview-arxiv-2026"
+    ],
+    "added": "2026-12-29T13:55:00Z",
+    "updated": "2026-12-29T13:55:00Z"
+  },
+  {
+    "id": "replace-routine-permission-prompts-with-an-automatic-check",
+    "title": "Replace routine permission prompts with an automatic check",
+    "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 2,
+      "ease": 3
+    },
+    "topics": [
+      "security"
+    ],
+    "summary": "Let an automatic reviewer block risky agent commands instead of asking a person about each one, and keep the sandbox and narrow credentials underneath. People approve nearly every prompt and catch less the longer a session runs.",
+    "signals": [
+      "Share of permission prompts approved",
+      "Blocked commands that were fine",
+      "Dangerous commands that got through",
+      "Sessions run with permissions bypassed"
+    ],
+    "evidence": [
+      "phillippi-anthropic-auto-mode-2026"
+    ],
+    "added": "2026-12-29T13:55:00Z",
+    "updated": "2026-12-29T13:55:00Z"
+  },
+  {
+    "id": "check-agent-code-for-uncleaned-values-in-pages-and-logs",
+    "title": "Check agent code for uncleaned values in pages and logs",
+    "ring": "trial",
+    "score": {
+      "payoff": 4,
+      "odds": 3,
+      "ease": 4
+    },
+    "topics": [
+      "security"
+    ],
+    "summary": "Point scans and security review at values that agent code writes to web pages and logs. Models handle database queries and encryption fairly well by default, but rarely clean these.",
+    "signals": [
+      "Cross-site scripting and log injection findings per agent PR",
+      "Findings fixed before merge",
+      "Findings dismissed as harmless"
+    ],
+    "evidence": [
+      "veracode-genai-code-security-2025",
+      "brombacher-veracode-genai-security-update-2026"
+    ],
+    "added": "2026-12-29T13:55:00Z",
+    "updated": "2026-12-29T13:55:00Z"
+  },
+  {
+    "id": "label-agent-work-before-you-count-human-work",
+    "title": "Label agent work before you count human work",
+    "ring": "trial",
+    "score": {
+      "payoff": 3,
+      "odds": 4,
+      "ease": 4
+    },
+    "topics": [
+      "measuring"
+    ],
+    "summary": "Mark agent work when it is created, and remove it before reporting what people did. Many agents open PRs from the developer's own account, so filtering out bots still counts their work as human.",
+    "signals": [
+      "PRs with agent traces but no agent label",
+      "Human PR counts before and after removing labelled agent work",
+      "Dashboards that filter out bots only"
+    ],
+    "evidence": [
+      "udrescu-et-al-arxiv-2026"
+    ],
+    "added": "2026-12-29T13:55:00Z",
+    "updated": "2026-12-29T13:55:00Z"
   }
 ]

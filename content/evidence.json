@@ -4084,13 +4084,14 @@
     "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol394-esem2026/LIPIcs.ESEM.2026.67/LIPIcs.ESEM.2026.67.pdf",
     "kind": "study",
     "era": null,
+    "caveat": "may count some agent work as human",
     "finding": "For 669 developers in 103 repositories that adopted coding agents, compared with 228 developers in repositories without agents: PR descriptions grew 76.8% and three small testing gains held up against the control; reviews got faster, shorter and approved more often, but just as much in the agent-free repositories, so the authors reject automation complacency as the cause.",
     "topics": [
       "reviewing",
       "measuring"
     ],
     "added": "2026-11-19T11:47:25Z",
-    "updated": "2026-11-19T11:44:00Z"
+    "updated": "2026-12-29T13:55:00Z"
   },
   {
     "id": "grassl-esem-2026",
@@ -5686,5 +5687,270 @@
     ],
     "added": "2026-12-18T23:43:00Z",
     "updated": "2026-12-18T23:43:00Z"
+  },
+  {
+    "id": "gu-et-al-arxiv-2026",
+    "title": "Gu et al., arXiv 2026",
+    "url": "https://arxiv.org/pdf/2607.08983",
+    "kind": "benchmark",
+    "era": null,
+    "caveat": "preprint; small, cheap models",
+    "finding": "On 80 complex Java classes, one agent run reached 50.5% line coverage, eight plain repeats 77.3% and a learned controller 82.8%, so most of the gain came from asking again; average branch coverage gained fell from 43.8 points in round 1 to 0.8 in round 10.",
+    "topics": [
+      "looping",
+      "testing"
+    ],
+    "added": "2026-12-29T13:55:00Z",
+    "updated": "2026-12-29T13:55:00Z"
+  },
+  {
+    "id": "nam-et-al-arxiv-2026",
+    "title": "Nam et al. (SWE-Fuzz), arXiv 2026",
+    "url": "https://arxiv.org/pdf/2612.11350",
+    "kind": "benchmark",
+    "era": null,
+    "caveat": "preprint; mature C/C++ programs only",
+    "finding": "Fresh agent sessions repeated until coverage stalled covered 74.1% of branches on six modules, against 64.0% for an engineered agent pipeline on the same model at about twice the cost; 216 of 339 previously unknown bugs appeared only in runs the agents had discarded, and maintainers confirmed 120 of 126 reports, though only 17% of triaged failure groups were real.",
+    "topics": [
+      "testing",
+      "looping",
+      "reviewing"
+    ],
+    "added": "2026-12-29T13:55:00Z",
+    "updated": "2026-12-29T13:55:00Z"
+  },
+  {
+    "id": "yan-et-al-arxiv-2026",
+    "title": "Yan et al. (RouteMatrix), arXiv 2026",
+    "url": "https://arxiv.org/pdf/2612.09311",
+    "kind": "benchmark",
+    "era": null,
+    "caveat": "preprint; whole-task routing only, routers given no cost weight",
+    "finding": "Across 19 model pools, 28 routers solved on average 2.6 and 4.5 fewer tasks per 100 on two benchmarks than always using the pool's best model, on average at no lower cost, and did no better than their own picks shuffled across tasks.",
+    "topics": [
+      "looping",
+      "measuring"
+    ],
+    "added": "2026-12-29T13:55:00Z",
+    "updated": "2026-12-29T13:55:00Z"
+  },
+  {
+    "id": "yin-et-al-arxiv-2025",
+    "title": "Yin et al., arXiv 2025",
+    "url": "https://arxiv.org/pdf/2511.00872",
+    "kind": "benchmark",
+    "era": null,
+    "caveat": "preprint of a journal article that may differ; one model, single runs",
+    "finding": "Of seven agent frameworks on one model, four single-agent ones repaired 49% to 54% of 300 issues, while two multi-agent ones and one other repaired 3% to 10%, which the authors put down to missing patch tools.",
+    "topics": [
+      "looping"
+    ],
+    "added": "2026-12-29T13:55:00Z",
+    "updated": "2026-12-29T13:55:00Z"
+  },
+  {
+    "id": "he-et-al-flashcodereview-arxiv-2026",
+    "title": "He et al. (FlashCodeReview), arXiv 2026",
+    "url": "https://arxiv.org/pdf/2612.45092",
+    "kind": "benchmark",
+    "era": null,
+    "caveat": "preprint; authors' own tool, judged by the same model that reviewed",
+    "finding": "Gathering evidence before the review cut tokens by about 95% at similar F1, but a newer rival with thinking on scored higher, helped by better recall; 61% of the rival's search-only rounds found nothing new, and a second reviewer with a different angle found a new confirmed issue in 15.2% of PRs against 4.0% for a repeat, while lowering precision on one benchmark.",
+    "topics": [
+      "reviewing"
+    ],
+    "added": "2026-12-29T13:55:00Z",
+    "updated": "2026-12-29T13:55:00Z"
+  },
+  {
+    "id": "weber-arxiv-2026",
+    "title": "Weber, arXiv 2026",
+    "url": "https://arxiv.org/pdf/2612.44904",
+    "kind": "practitioner",
+    "era": null,
+    "caveat": "preprint; one project, one expert",
+    "finding": "An agent wrote the spec and proofs for GNU Gzip's compression code in 171 agent hours and 416 human messages, none about proof method; early theorems carried convenient assumptions and the documentation claimed too much, and no build or test flagged either.",
+    "topics": [
+      "reviewing",
+      "testing"
+    ],
+    "added": "2026-12-29T13:55:00Z",
+    "updated": "2026-12-29T13:55:00Z"
+  },
+  {
+    "id": "chen-et-al-nanolize-arxiv-2026",
+    "title": "Chen et al. (nanolize), arXiv 2026",
+    "url": "https://arxiv.org/pdf/2612.10354",
+    "kind": "benchmark",
+    "era": null,
+    "caveat": "preprint; authors' own tool, token saving shown on one repository",
+    "finding": "Agent rewrites shrank nine Python repositories by 45.3% on average and passed all 715 checks, and agents used about 35% fewer tokens on one rewritten repository; on a React rewrite that passed all 52 of its checks, React's own suite still found 262 of 6,826 cases that differed, mostly from parts left out.",
+    "topics": [
+      "testing",
+      "delivery"
+    ],
+    "added": "2026-12-29T13:55:00Z",
+    "updated": "2026-12-29T13:55:00Z"
+  },
+  {
+    "id": "bamania-ai-evaluation-concepts-2026",
+    "title": "Bamania (System Design Newsletter), 10 essential AI evaluation concepts, 2026",
+    "url": "https://newsletter.systemdesign.one/p/10-ai-evaluation-concepts",
+    "kind": "essay",
+    "era": null,
+    "caveat": "explainer, no measurements",
+    "finding": "Suggests starting with 50 to 100 real inputs rerun on every prompt, model or configuration change, pinning exact model versions, and regularly rechecking the judge against human labels because its grading drifts.",
+    "topics": [
+      "testing",
+      "measuring"
+    ],
+    "added": "2026-12-29T13:55:00Z",
+    "updated": "2026-12-29T13:55:00Z"
+  },
+  {
+    "id": "cherny-how-i-use-claude-code-2026",
+    "title": "Cherny (Anthropic), How I use Claude Code today, 2026",
+    "url": "https://www.threads.com/@boris_cherny/post/DhTZKwek_om",
+    "kind": "vendor",
+    "era": null,
+    "caveat": "the tool's creator on their own use; no figures",
+    "finding": "Says most code reviews, build fixes and PR approvals at Anthropic are now done by Claude and that quality improved, and describes an experiment keeping a security document in the repo because without a stated threat model the agent can assume the worst.",
+    "topics": [
+      "reviewing",
+      "security"
+    ],
+    "added": "2026-12-29T13:55:00Z",
+    "updated": "2026-12-29T13:55:00Z"
+  },
+  {
+    "id": "phillippi-anthropic-auto-mode-2026",
+    "title": "Phillippi (Anthropic), Auto mode as the default in Claude Code, 2026",
+    "url": "https://claude.com/resources/articles/auto-mode-default-in-claude-code",
+    "kind": "vendor",
+    "era": null,
+    "caveat": "vendor self-report; no figure for harmless commands blocked",
+    "finding": "People approved 97% of permission prompts; when 1,053 testers were each shown one planted dangerous command they stopped 13.6% and an automatic classifier 89%, and people's rate fell from about 17% early in a session to about 5% after 50 or more prompts.",
+    "topics": [
+      "security"
+    ],
+    "added": "2026-12-29T13:55:00Z",
+    "updated": "2026-12-29T13:55:00Z"
+  },
+  {
+    "id": "veracode-genai-code-security-2025",
+    "title": "Veracode, GenAI code security report, 2025",
+    "url": "https://www.veracode.com/resources/analyst-reports/2025-genai-code-security-report/report/",
+    "kind": "vendor",
+    "era": null,
+    "caveat": "sells the scanner used as judge; models not named",
+    "finding": "On 80 fill-in-the-function tasks given to over 100 models with no security guidance, code passed the scanner 86% of the time for cryptography and 80% for SQL injection, but 14% for cross-site scripting and 12% for log injection.",
+    "topics": [
+      "security"
+    ],
+    "added": "2026-12-29T13:55:00Z",
+    "updated": "2026-12-29T13:55:00Z"
+  },
+  {
+    "id": "brombacher-veracode-genai-security-update-2026",
+    "title": "Brombacher (Veracode), Spring 2026 GenAI code security update, 2026",
+    "url": "https://www.veracode.com/blog/spring-2026-genai-code-security/",
+    "kind": "vendor",
+    "era": null,
+    "caveat": "sells the scanner used as judge",
+    "finding": "Rerunning the same 80 tasks on newer models left the overall pass rate at about 55%, with cross-site scripting at 15% and log injection at 13%; one model series with extended reasoning reached 70% to 72%.",
+    "topics": [
+      "security"
+    ],
+    "added": "2026-12-29T13:55:00Z",
+    "updated": "2026-12-29T13:55:00Z"
+  },
+  {
+    "id": "balasingam-arxiv-2026",
+    "title": "Balasingam, arXiv 2026",
+    "url": "https://arxiv.org/pdf/2612.45209",
+    "kind": "benchmark",
+    "era": null,
+    "caveat": "preprint; scripted scenarios, author's own design",
+    "finding": "In 960 scripted episodes per setup across four models, forbidden actions took effect 164 times with no control, 55 with instructions only and never with enforcement; instructions stopped some violations entirely and barely touched others, such as weakening tests, and nearly all violations under instructions came from one small model.",
+    "topics": [
+      "security",
+      "specification"
+    ],
+    "added": "2026-12-29T13:55:00Z",
+    "updated": "2026-12-29T13:55:00Z"
+  },
+  {
+    "id": "kairu-shumba-arxiv-2026",
+    "title": "Kairu & Shumba, arXiv 2026",
+    "url": "https://arxiv.org/pdf/2612.45199",
+    "kind": "practitioner",
+    "era": null,
+    "caveat": "preprint; authors' own system, accuracy not measured",
+    "finding": "A small security team let agents triage and investigate alerts with read-only tools and human-approved fixes; 9% to 76% of investigations ended inconclusive depending on model and deployment, and because alerts judged benign were closed automatically, the authors advise sampling them.",
+    "topics": [
+      "security"
+    ],
+    "added": "2026-12-29T13:55:00Z",
+    "updated": "2026-12-29T13:55:00Z"
+  },
+  {
+    "id": "udrescu-et-al-arxiv-2026",
+    "title": "Udrescu et al., arXiv 2026",
+    "url": "https://arxiv.org/pdf/2612.41889",
+    "kind": "study",
+    "era": null,
+    "caveat": "preprint; public GitHub only",
+    "finding": "In 1,614 projects, removing only bot accounts left agent PRs counted as human; taking out recorded agent work cut the apparent rise in PRs merged with no second person from 3.11 to 1.77 points and the apparent rise in human PRs by 41%.",
+    "topics": [
+      "measuring",
+      "reviewing"
+    ],
+    "added": "2026-12-29T13:55:00Z",
+    "updated": "2026-12-29T13:55:00Z"
+  },
+  {
+    "id": "boyagi-atlassian-developer-experience-2026",
+    "title": "Boyagi (Atlassian), State of developer experience, 2026",
+    "url": "https://www.atlassian.com/blog/development/developer-experience-report-2026",
+    "kind": "survey",
+    "era": null,
+    "caveat": "vendor survey, self-report; full report behind a form, not read",
+    "finding": "87% of developers say AI helps them ship faster, yet only 28% report noticeably less friction than before; 60% say AI usage is treated as a productivity signal, and 41% use it more than necessary because they feel expected to.",
+    "topics": [
+      "measuring",
+      "teamwork"
+    ],
+    "added": "2026-12-29T13:55:00Z",
+    "updated": "2026-12-29T13:55:00Z"
+  },
+  {
+    "id": "liu-et-al-team-agents-arxiv-2026",
+    "title": "Liu et al. (team agents survey), arXiv 2026",
+    "url": "https://arxiv.org/abs/2612.42483",
+    "kind": "essay",
+    "era": null,
+    "caveat": "preprint; literature review with no stated search method",
+    "finding": "Argues that memory shared by several people should keep who said something, under what condition, whether it was approved and when it stopped being valid, because a proposal is not a decision.",
+    "topics": [
+      "understanding",
+      "teamwork"
+    ],
+    "added": "2026-12-29T13:55:00Z",
+    "updated": "2026-12-29T13:55:00Z"
+  },
+  {
+    "id": "vembu-ai-coding-paradox-2026",
+    "title": "Vembu (Zoho), via The Economic Times, An AI coding paradox, 2026",
+    "url": "https://economictimes.indiatimes.com/news/new-updates/zoho-founder-sridhar-vembu-spots-an-ai-coding-paradox-developers-code-faster-but-teams-still-struggle-with-productivity/articleshow/137067900.cms",
+    "kind": "essay",
+    "era": null,
+    "caveat": "opinion, no data",
+    "finding": "Sees extraordinary individual productivity but much slower team productivity, and puts at least part of the gap down to time and tokens spent on extreme, often repetitive experimentation.",
+    "topics": [
+      "understanding",
+      "measuring"
+    ],
+    "added": "2026-12-29T13:55:00Z",
+    "updated": "2026-12-29T13:55:00Z"
   }
 ]

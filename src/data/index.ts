@@ -13,7 +13,8 @@ export type Ring = 'adopt' | 'trial' | 'avoid';
 interface Item { id: string; topics: Topic[]; evidence: string[]; added: string; updated: string }
 export const mainTopic = (x: { topics: Topic[] }) => x.topics[0];
 export const topicOrder = (x: { topics: Topic[] }) => TOPICS.findIndex((t) => t.slug === mainTopic(x));
-export interface Rec extends Item { title: string; ring: Ring; summary: string; signals: string[] }
+export interface Score { payoff: number; odds: number; ease: number }
+export interface Rec extends Item { title: string; ring: Ring; score?: Score; summary: string; signals: string[] }
 export interface Challenge extends Item { title: string; summary: string }
 export interface Evidence {
   id: string; title: string; url: string; kind: string; era: string | null; caveat?: string;
@@ -63,6 +64,13 @@ export const recById = new Map(recs.map((r) => [r.id, r]));
 export const challengeById = new Map(challenges.map((c) => [c.id, c]));
 // Trials have their own page; Adopt and Avoid share the Recommendations page.
 export const recPage = (r: Rec) => (r.ring === 'trial' ? 'trials' : 'recommendations');
+
+// A trial's score out of 100. Payoff counts twice: a cheap, likely win on something minor shouldn't outrank a big one.
+export const trialScore = ({ payoff, odds, ease }: Score) => (2 * payoff + odds + ease) * 5;
+export const isPromising = (r: Rec) => r.score !== undefined && trialScore(r.score) >= 90;
+// Most promising first. Ties go to the bigger payoff, then the better odds, then topic order.
+export const trials = recs.filter((r) => r.ring === 'trial').sort((x, y) =>
+  trialScore(y.score!) - trialScore(x.score!) || y.score!.payoff - x.score!.payoff || y.score!.odds - x.score!.odds || topicOrder(x) - topicOrder(y));
 
 // The day of an `added` or `updated` time as readers see it, e.g. "4 November 2026". Pages show days only, in UTC,
 // so the day never shifts with the build machine's time zone.

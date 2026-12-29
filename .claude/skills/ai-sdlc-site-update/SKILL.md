@@ -65,14 +65,15 @@ For each qualifying source, decide what it adds:
   only, so a source that fits nowhere is dropped from the proposal (say so).
 - **Cite from an existing item** when it backs or extends what is there.
 - **New recommendation** for a practice the site lacks. Ring by strength of evidence (see the data format); most
-  single-source material is a Trial.
+  single-source material is a Trial. Give each new Trial a `score` (see the data format), and rescore an existing one when
+  new evidence changes its payoff, odds or ease.
 - **Avoid** when evidence shows a practice fails or costs more for no gain.
 - **Challenge** for a hard problem with no "stop doing this" answer, or credible sources that disagree and nothing
   settles it. If a team could avoid it by not doing something, it is an Avoid. For disagreements keep both sides,
   and extend an existing challenge on the topic rather than adding a second.
 - **Ring change** (promote or demote) only when new evidence clearly calls for it. Propose it; never apply without
   the owner's yes. Once approved, add a short clause to the summary ("Now measured in teams' own delivery data.").
-  A Trial promoted to Adopt or Avoid also gets `added` set to the promotion time.
+  A Trial promoted to Adopt or Avoid also gets `added` set to the promotion time and loses its `score`.
 
 The owner's style rules (from their corrections):
 - **Practical, not study-specific.** Summaries say what to do in your own team and why, in plain words. No study
@@ -100,6 +101,7 @@ Show one compact proposal, grouped by topic, before touching any file:
 <Area>
   + Trial   <new recommendation title>          (<source>, <kind>)
             "<summary>"   Watch for: <signal> | <signal>
+            Score: payoff <1-5>, odds <1-5>, ease <1-5>
   ~ Cite    <existing item title> + <source>
   ! Challenge <new challenge title>
 Ring changes to decide: <item: from -> to, why> or none

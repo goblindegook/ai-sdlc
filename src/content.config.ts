@@ -20,14 +20,17 @@ const item = {
   evidence: z.array(reference('evidence')),
   ...dates,
 };
+const points = z.number().int().min(1).max(5);
 
 const recommendations = defineCollection({
   loader: file('content/recommendations.json'),
   schema: z.strictObject({
     ...item,
     ring: z.enum(['adopt', 'trial', 'avoid']),
+    // Trials only: how promising each is to try. Orders the Trials page; data-format.md in the site-update skill says how to score.
+    score: z.strictObject({ payoff: points, odds: points, ease: points }).optional(),
     signals: z.array(z.string().min(1)).min(1).max(4),
-  }),
+  }).refine((r) => (r.ring === 'trial') === (r.score !== undefined), 'a trial needs a score, and only a trial has one'),
 });
 
 const challenges = defineCollection({
